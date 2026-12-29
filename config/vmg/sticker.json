@@ -1,0 +1,3450 @@
+[
+ {
+    "local": true,
+    "group_name": "sticker_0_0",
+    "previewIcon": "mipmap",
+    "displayName": "sticker_1"
+  },
+  {
+    "local": true,
+    "group_name": "sticker_gif1",
+    "previewIcon": "raw",
+    "displayName": "sticker_gif_emo"
+  },
+  {
+    "local": true,
+    "group_name": "sticker_3_2",
+    "previewIcon": "mipmap",
+    "displayName": "sticker_3"
+  },
+
+  {
+    "group_name": "love1",
+    "displayName": "love_heart",
+    "previewIcon": "love1_item_preview.pag",
+    "totalSize": "317511",
+    "path": "/pag_sticker/love1.zip",
+    "count": 15
+  },
+
+  {
+    "group_name": "christmas2",
+    "displayName": "temporary_christmas1",
+    "previewIcon": "christmas2_item_preview.pag",
+    "totalSize": "339648",
+    "path": "/pag_sticker/christmas2.zip",
+    "count": 17
+  },
+  {
+    "group_name": "christmas1",
+    "displayName": "christmas",
+    "previewIcon": "christmas1_item_preview.pag",
+    "totalSize": "422240",
+    "path": "/pag_sticker/christmas1.zip",
+    "count": 16
+  },
+  {
+    "group_name": "newyear2",
+    "displayName": "temporary_new_year1",
+    "previewIcon": "newyear2_item_preview",
+    "totalSize": "1228800",
+    "path": "/pag_sticker/newyear2.zip",
+    "count": 20
+  },
+  {
+    "group_name": "newyear1",
+    "displayName": "temporary_new_year2",
+    "previewIcon": "newyear1_item_preview",
+    "totalSize": "864256",
+    "path": "/pag_sticker/newyear1.zip",
+    "count": 16
+  },
+  {
+    "local": true,
+    "group_name": "sticker_2_1",
+    "previewIcon": "mipmap",
+    "displayName": "sticker_2"
+  },
+  {
+    "group_name": "pag_sticker2",
+    "displayName": "birthday_party",
+    "totalSize": "1132872",
+    "previewIcon": "pag_sticker2_item_preview.pag",
+    "path": "/gif/pag_sticker2.zip",
+    "count": 14
+  },
+  {
+    "group_name": "love2",
+    "displayName": "for_love",
+    "previewIcon": "love2_item_preview.pag",
+    "totalSize": "626432",
+    "path": "/pag_sticker/love2.zip",
+    "count": 14
+  },
+  {
+    "group_name": "sport1",
+    "displayName": "sports_fun",
+    "previewIcon": "sport1_item_preview.pag",
+    "totalSize": "637358",
+    "path": "/pag_sticker/sport1.zip",
+    "count": 17
+  },
+  {
+    "group_name": "food1",
+    "displayName": "food_party",
+    "previewIcon": "food1_item_preview.pag",
+    "totalSize": "344064",
+    "path": "/pag_sticker/food1.zip",
+    "count": 17
+  },
+  {
+    "group_name": "food2",
+    "displayName": "food_show",
+    "previewIcon": "food2_item_preview.pag",
+    "totalSize": "365897",
+    "path": "/pag_sticker/food2.zip",
+    "count": 21
+  },
+  {
+    "group_name": "fireworks",
+    "displayName": "fireworks",
+    "previewIcon": "fireworks_item_preview.pag",
+    "totalSize": "1911041",
+    "path": "/pag_sticker/fireworks.zip",
+    "count": 20
+  },
+  {
+    "group_name": "whiteline",
+    "displayName": "whiteline",
+    "previewIcon": "whiteline_item_preview.pag",
+    "totalSize": "555304",
+    "path": "/pag_sticker/whiteline.zip",
+    "count": 20
+  },
+  {
+    "group_name": "celebrate",
+    "displayName": "celebration",
+    "previewIcon": "celebrate_item_preview.pag",
+    "totalSize": "425143",
+    "path": "/pag_sticker/celebrate.zip",
+    "count": 17
+  },
+  {
+    "group_name": "love5",
+    "displayName": "love_heart",
+    "previewIcon": "love5_item_preview.pag",
+    "size": "515800",
+    "path": "/pag_sticker/love5.zip",
+    "count": 16
+  },
+
+  {
+    "group_name": "Travel",
+    "group_bg_url": "data/sticker/26/sticker_group_26",
+    "preview_bg_url": "data/sticker/26/sticker_preview_26",
+    "preview_d_bg_url": "data/sticker/26/sticker_preview_d_26",
+    "totalSize": "147750",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/26/sticker_26_0"
+      },
+      {
+        "url": "data/sticker/26/sticker_26_1"
+      },
+      {
+        "url": "data/sticker/26/sticker_26_2"
+      },
+      {
+        "url": "data/sticker/26/sticker_26_3"
+      },
+      {
+        "url": "data/sticker/26/sticker_26_4"
+      },
+      {
+        "url": "data/sticker/26/sticker_26_5"
+      },
+      {
+        "url": "data/sticker/26/sticker_26_6"
+      },
+      {
+        "url": "data/sticker/26/sticker_26_7"
+      },
+      {
+        "url": "data/sticker/26/sticker_26_8"
+      },
+      {
+        "url": "data/sticker/26/sticker_26_9"
+      },
+      {
+        "url": "data/sticker/26/sticker_26_10"
+      },
+      {
+        "url": "data/sticker/26/sticker_26_11"
+      },
+      {
+        "url": "data/sticker/26/sticker_26_12"
+      },
+      {
+        "url": "data/sticker/26/sticker_26_13"
+      },
+      {
+        "url": "data/sticker/26/sticker_26_14"
+      },
+      {
+        "url": "data/sticker/26/sticker_26_15"
+      },
+      {
+        "url": "data/sticker/26/sticker_26_16"
+      },
+      {
+        "url": "data/sticker/26/sticker_26_17"
+      },
+      {
+        "url": "data/sticker/26/sticker_26_18"
+      },
+      {
+        "url": "data/sticker/26/sticker_26_19"
+      },
+      {
+        "url": "data/sticker/26/sticker_26_20"
+      },
+      {
+        "url": "data/sticker/26/sticker_26_21"
+      },
+      {
+        "url": "data/sticker/26/sticker_26_22"
+      },
+      {
+        "url": "data/sticker/26/sticker_26_23"
+      },
+      {
+        "url": "data/sticker/26/sticker_26_24"
+      }
+    ]
+  },
+  {
+    "group_name": "daily",
+    "totalSize": "980904",
+    "previewIcon": "daily_item_preview.pag",
+    "displayName": "daily",
+    "path": "/pag_sticker/daily.zip",
+    "count": 30
+  },
+  {
+    "group_name": "Weather",
+    "group_bg_url": "data/sticker/27/sticker_group_27",
+    "preview_bg_url": "data/sticker/27/sticker_preview_27",
+    "preview_d_bg_url": "data/sticker/27/sticker_preview_d_27",
+    "totalSize": "99616",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/27/sticker_27_0"
+      },
+      {
+        "url": "data/sticker/27/sticker_27_1"
+      },
+      {
+        "url": "data/sticker/27/sticker_27_2"
+      },
+      {
+        "url": "data/sticker/27/sticker_27_3"
+      },
+      {
+        "url": "data/sticker/27/sticker_27_4"
+      },
+      {
+        "url": "data/sticker/27/sticker_27_5"
+      },
+      {
+        "url": "data/sticker/27/sticker_27_6"
+      },
+      {
+        "url": "data/sticker/27/sticker_27_7"
+      },
+      {
+        "url": "data/sticker/27/sticker_27_8"
+      },
+      {
+        "url": "data/sticker/27/sticker_27_9"
+      },
+      {
+        "url": "data/sticker/27/sticker_27_10"
+      },
+      {
+        "url": "data/sticker/27/sticker_27_11"
+      },
+      {
+        "url": "data/sticker/27/sticker_27_12"
+      },
+      {
+        "url": "data/sticker/27/sticker_27_13"
+      },
+      {
+        "url": "data/sticker/27/sticker_27_14"
+      },
+      {
+        "url": "data/sticker/27/sticker_27_15"
+      },
+      {
+        "url": "data/sticker/27/sticker_27_16"
+      },
+      {
+        "url": "data/sticker/27/sticker_27_17"
+      },
+      {
+        "url": "data/sticker/27/sticker_27_18"
+      },
+      {
+        "url": "data/sticker/27/sticker_27_19"
+      },
+      {
+        "url": "data/sticker/27/sticker_27_20"
+      },
+      {
+        "url": "data/sticker/27/sticker_27_21"
+      }
+    ]
+  },
+  {
+    "group_name": "Cat 2",
+    "group_bg_url": "data/sticker/28/sticker_group_28",
+    "preview_bg_url": "data/sticker/28/sticker_preview_28",
+    "preview_d_bg_url": "data/sticker/28/sticker_preview_d_28",
+    "totalSize": "72972",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/28/sticker_28_0"
+      },
+      {
+        "url": "data/sticker/28/sticker_28_1"
+      },
+      {
+        "url": "data/sticker/28/sticker_28_2"
+      },
+      {
+        "url": "data/sticker/28/sticker_28_3"
+      },
+      {
+        "url": "data/sticker/28/sticker_28_4"
+      },
+      {
+        "url": "data/sticker/28/sticker_28_5"
+      },
+      {
+        "url": "data/sticker/28/sticker_28_6"
+      },
+      {
+        "url": "data/sticker/28/sticker_28_7"
+      },
+      {
+        "url": "data/sticker/28/sticker_28_8"
+      },
+      {
+        "url": "data/sticker/28/sticker_28_9"
+      },
+      {
+        "url": "data/sticker/28/sticker_28_10"
+      },
+      {
+        "url": "data/sticker/28/sticker_28_11"
+      },
+      {
+        "url": "data/sticker/28/sticker_28_12"
+      },
+      {
+        "url": "data/sticker/28/sticker_28_13"
+      },
+      {
+        "url": "data/sticker/28/sticker_28_14"
+      },
+      {
+        "url": "data/sticker/28/sticker_28_15"
+      },
+      {
+        "url": "data/sticker/28/sticker_28_16"
+      },
+      {
+        "url": "data/sticker/28/sticker_28_17"
+      }
+    ]
+  },
+  {
+    "group_name": "pag_sticker1",
+    "displayName": "daily_life",
+    "totalSize": "1066258 ",
+    "previewIcon": "pag_sticker1_item_preview.pag",
+    "path": "/gif/pag_sticker1.zip",
+    "count": 26
+  },
+
+  {
+    "group_name": "love6",
+    "displayName": "happy_valentines",
+    "previewIcon": "love6_item_preview.pag",
+    "size": "0",
+    "path": "/pag_sticker/love6.zip",
+    "count": 15
+  },
+
+  {
+    "group_name": "pag_sticker3",
+    "displayName": "social_bubble",
+    "totalSize": "1243125 ",
+    "previewIcon": "pag_sticker3_item_preview.pag",
+    "path": "/gif/pag_sticker3.zip",
+    "count": 33
+  },
+  {
+    "group_name": "pag_sticker4",
+    "displayName": "neon_time",
+    "totalSize": "618732 ",
+    "previewIcon": "pag_sticker4_item_preview.pag",
+    "path": "/gif/pag_sticker4.zip",
+    "count": 27
+  },
+
+  {
+    "group_name": "pag_sticker5",
+    "displayName": "halloween_effect",
+    "totalSize": "2380822 ",
+    "previewIcon": "pag_sticker5_item_preview.pag",
+    "path": "/gif/pag_sticker5.zip",
+    "count": 17
+  },
+  {
+    "group_name": "Christmas Box",
+    "group_bg_url": "data/sticker/55/group",
+    "preview_bg_url": "data/sticker/55/preview",
+    "preview_d_bg_url": "data/sticker/55/preview_d",
+    "totalSize": "817905",
+    "uploadTime": 1655359556255,
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/55/55_0"
+      },
+      {
+        "url": "data/sticker/55/55_1"
+      },
+      {
+        "url": "data/sticker/55/55_2"
+      },
+      {
+        "url": "data/sticker/55/55_3"
+      },
+      {
+        "url": "data/sticker/55/55_4"
+      },
+      {
+        "url": "data/sticker/55/55_5"
+      },
+      {
+        "url": "data/sticker/55/55_6"
+      },
+      {
+        "url": "data/sticker/55/55_7"
+      },
+      {
+        "url": "data/sticker/55/55_8"
+      },
+      {
+        "url": "data/sticker/55/55_9"
+      },
+      {
+        "url": "data/sticker/55/55_10"
+      },
+      {
+        "url": "data/sticker/55/55_11"
+      },
+      {
+        "url": "data/sticker/55/55_12"
+      },
+      {
+        "url": "data/sticker/55/55_13"
+      },
+      {
+        "url": "data/sticker/55/55_14"
+      },
+      {
+        "url": "data/sticker/55/55_15"
+      },
+      {
+        "url": "data/sticker/55/55_16"
+      },
+      {
+        "url": "data/sticker/55/55_17"
+      },
+      {
+        "url": "data/sticker/55/55_18"
+      },
+      {
+        "url": "data/sticker/55/55_19"
+      },
+      {
+        "url": "data/sticker/55/55_20"
+      },
+      {
+        "url": "data/sticker/55/55_21"
+      },
+      {
+        "url": "data/sticker/55/55_22"
+      },
+      {
+        "url": "data/sticker/55/55_23"
+      },
+      {
+        "url": "data/sticker/55/55_24"
+      }
+    ]
+  },
+  {
+    "group_name": "Christmas",
+    "group_bg_url": "data/sticker/8/sticker_group_8_version_4",
+    "preview_bg_url": "data/sticker/8/sticker_preview_8_version_4",
+    "totalSize": "448984",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/8/sticker_8_8"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_9"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_10"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_11"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_12"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_13"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_14"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_15"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_16"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_17"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_18"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_19"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_20"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_21"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_22"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_23"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_24"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_25"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_26"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_27"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_28"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_29"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_30"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_31"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_32"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_33"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_34"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_35"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_36"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_0"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_1"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_2"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_3"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_4"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_5"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_6"
+      },
+      {
+        "url": "data/sticker/8/sticker_8_7"
+      }
+    ]
+  },
+  {
+    "group_name": "Christmas Gifts",
+    "group_bg_url": "data/sticker/39/sticker_group_39",
+    "preview_bg_url": "data/sticker/39/sticker_preview_39",
+    "preview_d_bg_url": "data/sticker/39/sticker_preview_d_39",
+    "totalSize": "184996",
+    "uploadTime": 1671206400000,
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/39/sticker_39_0"
+      },
+      {
+        "url": "data/sticker/39/sticker_39_1"
+      },
+      {
+        "url": "data/sticker/39/sticker_39_2"
+      },
+      {
+        "url": "data/sticker/39/sticker_39_3"
+      },
+      {
+        "url": "data/sticker/39/sticker_39_4"
+      },
+      {
+        "url": "data/sticker/39/sticker_39_5"
+      },
+      {
+        "url": "data/sticker/39/sticker_39_6"
+      },
+      {
+        "url": "data/sticker/39/sticker_39_7"
+      },
+      {
+        "url": "data/sticker/39/sticker_39_8"
+      },
+      {
+        "url": "data/sticker/39/sticker_39_9"
+      },
+      {
+        "url": "data/sticker/39/sticker_39_10"
+      },
+      {
+        "url": "data/sticker/39/sticker_39_11"
+      },
+      {
+        "url": "data/sticker/39/sticker_39_12"
+      },
+      {
+        "url": "data/sticker/39/sticker_39_13"
+      },
+      {
+        "url": "data/sticker/39/sticker_39_14"
+      },
+      {
+        "url": "data/sticker/39/sticker_39_15"
+      },
+      {
+        "url": "data/sticker/39/sticker_39_16"
+      },
+      {
+        "url": "data/sticker/39/sticker_39_17"
+      },
+      {
+        "url": "data/sticker/39/sticker_39_18"
+      },
+      {
+        "url": "data/sticker/39/sticker_39_19"
+      },
+      {
+        "url": "data/sticker/39/sticker_39_20"
+      },
+      {
+        "url": "data/sticker/39/sticker_39_21"
+      },
+      {
+        "url": "data/sticker/39/sticker_39_22"
+      }
+    ]
+  },
+  {
+    "group_name": "New Year",
+    "group_bg_url": "data/sticker/56/group",
+    "preview_bg_url": "data/sticker/56/preview",
+    "preview_d_bg_url": "data/sticker/56/preview_d",
+    "totalSize": "141353",
+    "uploadTime": 1655359556255,
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/56/56_0"
+      },
+      {
+        "url": "data/sticker/56/56_1"
+      },
+      {
+        "url": "data/sticker/56/56_2"
+      },
+      {
+        "url": "data/sticker/56/56_3"
+      },
+      {
+        "url": "data/sticker/56/56_4"
+      },
+      {
+        "url": "data/sticker/56/56_5"
+      },
+      {
+        "url": "data/sticker/56/56_6"
+      },
+      {
+        "url": "data/sticker/56/56_7"
+      },
+      {
+        "url": "data/sticker/56/56_8"
+      },
+      {
+        "url": "data/sticker/56/56_9"
+      },
+      {
+        "url": "data/sticker/56/56_10"
+      },
+      {
+        "url": "data/sticker/56/56_11"
+      },
+      {
+        "url": "data/sticker/56/56_12"
+      },
+      {
+        "url": "data/sticker/56/56_13"
+      },
+      {
+        "url": "data/sticker/56/56_14"
+      },
+      {
+        "url": "data/sticker/56/56_15"
+      },
+      {
+        "url": "data/sticker/56/56_16"
+      },
+      {
+        "url": "data/sticker/56/56_17"
+      }
+    ]
+  },
+  {
+    "group_name": "Happy New Year",
+    "group_bg_url": "data/sticker/40/sticker_group_40",
+    "preview_bg_url": "data/sticker/40/sticker_preview_40",
+    "preview_d_bg_url": "data/sticker/40/sticker_preview_d_40",
+    "totalSize": "163646",
+    "uploadTime": 1671206400000,
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/40/sticker_40_0"
+      },
+      {
+        "url": "data/sticker/40/sticker_40_1"
+      },
+      {
+        "url": "data/sticker/40/sticker_40_2"
+      },
+      {
+        "url": "data/sticker/40/sticker_40_3"
+      },
+      {
+        "url": "data/sticker/40/sticker_40_4"
+      },
+      {
+        "url": "data/sticker/40/sticker_40_5"
+      },
+      {
+        "url": "data/sticker/40/sticker_40_6"
+      },
+      {
+        "url": "data/sticker/40/sticker_40_7"
+      },
+      {
+        "url": "data/sticker/40/sticker_40_8"
+      },
+      {
+        "url": "data/sticker/40/sticker_40_9"
+      },
+      {
+        "url": "data/sticker/40/sticker_40_10"
+      },
+      {
+        "url": "data/sticker/40/sticker_40_11"
+      },
+      {
+        "url": "data/sticker/40/sticker_40_12"
+      },
+      {
+        "url": "data/sticker/40/sticker_40_13"
+      },
+      {
+        "url": "data/sticker/40/sticker_40_14"
+      },
+      {
+        "url": "data/sticker/40/sticker_40_15"
+      },
+      {
+        "url": "data/sticker/40/sticker_40_16"
+      },
+      {
+        "url": "data/sticker/40/sticker_40_17"
+      },
+      {
+        "url": "data/sticker/40/sticker_40_18"
+      },
+      {
+        "url": "data/sticker/40/sticker_40_19"
+      }
+    ]
+  },
+  {
+    "group_name": "Summer",
+    "group_bg_url": "data/sticker/4/sticker_group_4_version_2",
+    "preview_bg_url": "data/sticker/4/sticker_preview_4_version_3",
+    "totalSize": "104634",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/4/sticker_4_0"
+      },
+      {
+        "url": "data/sticker/4/sticker_4_1"
+      },
+      {
+        "url": "data/sticker/4/sticker_4_2"
+      },
+      {
+        "url": "data/sticker/4/sticker_4_3"
+      },
+      {
+        "url": "data/sticker/4/sticker_4_4"
+      },
+      {
+        "url": "data/sticker/4/sticker_4_5"
+      },
+      {
+        "url": "data/sticker/4/sticker_4_6"
+      },
+      {
+        "url": "data/sticker/4/sticker_4_7"
+      },
+      {
+        "url": "data/sticker/4/sticker_4_8"
+      }
+    ]
+  },
+  {
+    "group_name": "Panda",
+    "group_bg_url": "data/sticker/5/sticker_group_5_version_2",
+    "preview_bg_url": "data/sticker/5/sticker_preview_5_version_3",
+    "totalSize": "175652",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/5/sticker_5_0"
+      },
+      {
+        "url": "data/sticker/5/sticker_5_1"
+      },
+      {
+        "url": "data/sticker/5/sticker_5_2"
+      },
+      {
+        "url": "data/sticker/5/sticker_5_3"
+      },
+      {
+        "url": "data/sticker/5/sticker_5_4"
+      },
+      {
+        "url": "data/sticker/5/sticker_5_5"
+      },
+      {
+        "url": "data/sticker/5/sticker_5_6"
+      },
+      {
+        "url": "data/sticker/5/sticker_5_7"
+      },
+      {
+        "url": "data/sticker/5/sticker_5_8"
+      }
+    ]
+  },
+  {
+    "group_name": "Animal Family",
+    "group_bg_url": "data/sticker/6/sticker_group_6_version_4",
+    "preview_bg_url": "data/sticker/6/sticker_preview_6_version_4",
+    "preview_d_bg_url": "data/sticker/6/sticker_preview_d_6",
+    "totalSize": "258241",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/6/sticker_6_0_1"
+      },
+      {
+        "url": "data/sticker/6/sticker_6_1_1"
+      },
+      {
+        "url": "data/sticker/6/sticker_6_2_1"
+      },
+      {
+        "url": "data/sticker/6/sticker_6_3_1"
+      },
+      {
+        "url": "data/sticker/6/sticker_6_4_1"
+      },
+      {
+        "url": "data/sticker/6/sticker_6_5_1"
+      },
+      {
+        "url": "data/sticker/6/sticker_6_6_1"
+      },
+      {
+        "url": "data/sticker/6/sticker_6_7_1"
+      },
+      {
+        "url": "data/sticker/6/sticker_6_8_1"
+      },
+      {
+        "url": "data/sticker/6/sticker_6_9_1"
+      },
+      {
+        "url": "data/sticker/6/sticker_6_10_1"
+      },
+      {
+        "url": "data/sticker/6/sticker_6_11_1"
+      },
+      {
+        "url": "data/sticker/6/sticker_6_12_1"
+      },
+      {
+        "url": "data/sticker/6/sticker_6_13_1"
+      },
+      {
+        "url": "data/sticker/6/sticker_6_14_1"
+      },
+      {
+        "url": "data/sticker/6/sticker_6_15_1"
+      },
+      {
+        "url": "data/sticker/6/sticker_6_16_1"
+      },
+      {
+        "url": "data/sticker/6/sticker_6_17_1"
+      },
+      {
+        "url": "data/sticker/6/sticker_6_18_1"
+      },
+      {
+        "url": "data/sticker/6/sticker_6_19_1"
+      },
+      {
+        "url": "data/sticker/6/sticker_6_20_1"
+      }
+    ]
+  },
+  {
+    "group_name": "Birthday",
+    "group_bg_url": "data/sticker/10/sticker_group_10",
+    "preview_bg_url": "data/sticker/10/sticker_preview_10_version_2",
+    "preview_d_bg_url": "data/sticker/10/sticker_preview_d_10",
+    "totalSize": "202789",
+    "uploadTime": 1655359556255,
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/10/sticker_10_14"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_15"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_16"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_17"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_18"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_19"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_20"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_21"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_22"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_23"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_24"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_25"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_26"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_27"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_28"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_0"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_1"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_2"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_3"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_4"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_5"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_6"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_7"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_8"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_9"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_10"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_11"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_12"
+      },
+      {
+        "url": "data/sticker/10/sticker_10_13"
+      }
+    ]
+  },
+  {
+    "group_name": "Love's Gift",
+    "group_bg_url": "data/sticker/65/group",
+    "preview_bg_url": "data/sticker/65/preview",
+    "preview_d_bg_url": "data/sticker/65/preview_d",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/65/65_0"
+      },
+      {
+        "url": "data/sticker/65/65_1"
+      },
+      {
+        "url": "data/sticker/65/65_2"
+      },
+      {
+        "url": "data/sticker/65/65_3"
+      },
+      {
+        "url": "data/sticker/65/65_4"
+      },
+      {
+        "url": "data/sticker/65/65_5"
+      },
+      {
+        "url": "data/sticker/65/65_6"
+      },
+      {
+        "url": "data/sticker/65/65_7"
+      },
+      {
+        "url": "data/sticker/65/65_8"
+      },
+      {
+        "url": "data/sticker/65/65_9"
+      },
+      {
+        "url": "data/sticker/65/65_10"
+      },
+      {
+        "url": "data/sticker/65/65_11"
+      },
+      {
+        "url": "data/sticker/65/65_12"
+      },
+      {
+        "url": "data/sticker/65/65_13"
+      },
+      {
+        "url": "data/sticker/65/65_14"
+      },
+      {
+        "url": "data/sticker/65/65_15"
+      },
+      {
+        "url": "data/sticker/65/65_16"
+      },
+      {
+        "url": "data/sticker/65/65_17"
+      },
+      {
+        "url": "data/sticker/65/65_18"
+      },
+      {
+        "url": "data/sticker/65/65_19"
+      },
+      {
+        "url": "data/sticker/65/65_20"
+      },
+      {
+        "url": "data/sticker/65/65_21"
+      },
+      {
+        "url": "data/sticker/65/65_22"
+      },
+      {
+        "url": "data/sticker/65/65_23"
+      },
+      {
+        "url": "data/sticker/65/65_24"
+      }
+    ]
+  },
+  {
+    "group_name": "Heart",
+    "group_bg_url": "data/sticker/31/sticker_group_31",
+    "preview_bg_url": "data/sticker/31/sticker_preview_31",
+    "preview_d_bg_url": "data/sticker/31/sticker_preview_d_31",
+    "totalSize": "106822",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/31/sticker_31_0"
+      },
+      {
+        "url": "data/sticker/31/sticker_31_1"
+      },
+      {
+        "url": "data/sticker/31/sticker_31_2"
+      },
+      {
+        "url": "data/sticker/31/sticker_31_3"
+      },
+      {
+        "url": "data/sticker/31/sticker_31_4"
+      },
+      {
+        "url": "data/sticker/31/sticker_31_5"
+      },
+      {
+        "url": "data/sticker/31/sticker_31_6"
+      },
+      {
+        "url": "data/sticker/31/sticker_31_7"
+      },
+      {
+        "url": "data/sticker/31/sticker_31_8"
+      },
+      {
+        "url": "data/sticker/31/sticker_31_9"
+      },
+      {
+        "url": "data/sticker/31/sticker_31_10"
+      },
+      {
+        "url": "data/sticker/31/sticker_31_11"
+      },
+      {
+        "url": "data/sticker/31/sticker_31_12"
+      },
+      {
+        "url": "data/sticker/31/sticker_31_13"
+      },
+      {
+        "url": "data/sticker/31/sticker_31_14"
+      },
+      {
+        "url": "data/sticker/31/sticker_31_15"
+      },
+      {
+        "url": "data/sticker/31/sticker_31_16"
+      },
+      {
+        "url": "data/sticker/31/sticker_31_17"
+      },
+      {
+        "url": "data/sticker/31/sticker_31_18"
+      }
+    ]
+  },
+  {
+    "group_name": "I Love U",
+    "group_bg_url": "data/sticker/32/sticker_group_32",
+    "preview_bg_url": "data/sticker/32/sticker_preview_32",
+    "preview_d_bg_url": "data/sticker/32/sticker_preview_d_32",
+    "totalSize": "64480",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/32/sticker_32_0"
+      },
+      {
+        "url": "data/sticker/32/sticker_32_1"
+      },
+      {
+        "url": "data/sticker/32/sticker_32_2"
+      },
+      {
+        "url": "data/sticker/32/sticker_32_3"
+      },
+      {
+        "url": "data/sticker/32/sticker_32_4"
+      },
+      {
+        "url": "data/sticker/32/sticker_32_5"
+      },
+      {
+        "url": "data/sticker/32/sticker_32_6"
+      },
+      {
+        "url": "data/sticker/32/sticker_32_7"
+      },
+      {
+        "url": "data/sticker/32/sticker_32_8"
+      },
+      {
+        "url": "data/sticker/32/sticker_32_9"
+      },
+      {
+        "url": "data/sticker/32/sticker_32_10"
+      },
+      {
+        "url": "data/sticker/32/sticker_32_11"
+      },
+      {
+        "url": "data/sticker/32/sticker_32_12"
+      },
+      {
+        "url": "data/sticker/32/sticker_32_13"
+      },
+      {
+        "url": "data/sticker/32/sticker_32_14"
+      },
+      {
+        "url": "data/sticker/32/sticker_32_15"
+      }
+    ]
+  },
+  {
+    "group_name": "Love Diary",
+    "group_bg_url": "data/sticker/33/sticker_group_33",
+    "preview_bg_url": "data/sticker/33/sticker_preview_33",
+    "preview_d_bg_url": "data/sticker/33/sticker_preview_d_33",
+    "totalSize": "209868",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/33/sticker_33_0"
+      },
+      {
+        "url": "data/sticker/33/sticker_33_1"
+      },
+      {
+        "url": "data/sticker/33/sticker_33_2"
+      },
+      {
+        "url": "data/sticker/33/sticker_33_3"
+      },
+      {
+        "url": "data/sticker/33/sticker_33_4"
+      },
+      {
+        "url": "data/sticker/33/sticker_33_5"
+      },
+      {
+        "url": "data/sticker/33/sticker_33_6"
+      },
+      {
+        "url": "data/sticker/33/sticker_33_7"
+      },
+      {
+        "url": "data/sticker/33/sticker_33_8"
+      },
+      {
+        "url": "data/sticker/33/sticker_33_9"
+      },
+      {
+        "url": "data/sticker/33/sticker_33_10"
+      },
+      {
+        "url": "data/sticker/33/sticker_33_11"
+      },
+      {
+        "url": "data/sticker/33/sticker_33_12"
+      },
+      {
+        "url": "data/sticker/33/sticker_33_13"
+      },
+      {
+        "url": "data/sticker/33/sticker_33_14"
+      },
+      {
+        "url": "data/sticker/33/sticker_33_15"
+      },
+      {
+        "url": "data/sticker/33/sticker_33_16"
+      },
+      {
+        "url": "data/sticker/33/sticker_33_17"
+      },
+      {
+        "url": "data/sticker/33/sticker_33_18"
+      },
+      {
+        "url": "data/sticker/33/sticker_33_19"
+      },
+      {
+        "url": "data/sticker/33/sticker_33_20"
+      },
+      {
+        "url": "data/sticker/33/sticker_33_21"
+      },
+      {
+        "url": "data/sticker/33/sticker_33_22"
+      },
+      {
+        "url": "data/sticker/33/sticker_33_23"
+      },
+      {
+        "url": "data/sticker/33/sticker_33_24"
+      },
+      {
+        "url": "data/sticker/33/sticker_33_25"
+      }
+    ]
+  },
+  {
+    "group_name": "Love Latter",
+    "group_bg_url": "data/sticker/34/sticker_group_34",
+    "preview_bg_url": "data/sticker/34/sticker_preview_34",
+    "preview_d_bg_url": "data/sticker/34/sticker_preview_d_34",
+    "totalSize": "131780",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/34/sticker_34_0"
+      },
+      {
+        "url": "data/sticker/34/sticker_34_1"
+      },
+      {
+        "url": "data/sticker/34/sticker_34_2"
+      },
+      {
+        "url": "data/sticker/34/sticker_34_3"
+      },
+      {
+        "url": "data/sticker/34/sticker_34_4"
+      },
+      {
+        "url": "data/sticker/34/sticker_34_5"
+      },
+      {
+        "url": "data/sticker/34/sticker_34_6"
+      },
+      {
+        "url": "data/sticker/34/sticker_34_7"
+      },
+      {
+        "url": "data/sticker/34/sticker_34_8"
+      },
+      {
+        "url": "data/sticker/34/sticker_34_9"
+      },
+      {
+        "url": "data/sticker/34/sticker_34_10"
+      },
+      {
+        "url": "data/sticker/34/sticker_34_11"
+      },
+      {
+        "url": "data/sticker/34/sticker_34_12"
+      },
+      {
+        "url": "data/sticker/34/sticker_34_13"
+      },
+      {
+        "url": "data/sticker/34/sticker_34_14"
+      },
+      {
+        "url": "data/sticker/34/sticker_34_15"
+      },
+      {
+        "url": "data/sticker/34/sticker_34_16"
+      }
+    ]
+  },
+  {
+    "group_name": "Confession",
+    "group_bg_url": "data/sticker/15/sticker_group_15",
+    "preview_bg_url": "data/sticker/15/sticker_preview_15",
+    "totalSize": "85728",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/15/sticker_15_0"
+      },
+      {
+        "url": "data/sticker/15/sticker_15_1"
+      },
+      {
+        "url": "data/sticker/15/sticker_15_2"
+      },
+      {
+        "url": "data/sticker/15/sticker_15_3"
+      },
+      {
+        "url": "data/sticker/15/sticker_15_4"
+      },
+      {
+        "url": "data/sticker/15/sticker_15_5"
+      },
+      {
+        "url": "data/sticker/15/sticker_15_6"
+      },
+      {
+        "url": "data/sticker/15/sticker_15_7"
+      },
+      {
+        "url": "data/sticker/15/sticker_15_8"
+      },
+      {
+        "url": "data/sticker/15/sticker_15_9"
+      },
+      {
+        "url": "data/sticker/15/sticker_15_10"
+      },
+      {
+        "url": "data/sticker/15/sticker_15_11"
+      },
+      {
+        "url": "data/sticker/15/sticker_15_12"
+      }
+    ]
+  },
+  {
+    "group_name": "Jewellery Box",
+    "group_bg_url": "data/sticker/11/sticker_group_11",
+    "preview_bg_url": "data/sticker/11/sticker_preview_11",
+    "preview_d_bg_url": "data/sticker/11/sticker_preview_d_11",
+    "totalSize": "194032",
+    "uploadTime": 1655359556255,
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/11/sticker_11_10"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_11"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_12"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_13"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_14"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_15"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_16"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_17"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_18"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_19"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_20"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_21"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_22"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_23"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_24"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_25"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_26"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_27"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_28"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_29"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_0"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_1"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_2"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_3"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_4"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_5"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_6"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_7"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_8"
+      },
+      {
+        "url": "data/sticker/11/sticker_11_9"
+      }
+    ]
+  },
+  {
+    "group_name": "True Love",
+    "group_bg_url": "data/sticker/35/sticker_group_35",
+    "preview_bg_url": "data/sticker/35/sticker_preview_35",
+    "preview_d_bg_url": "data/sticker/35/sticker_preview_d_35",
+    "totalSize": "118178",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/35/sticker_35_0"
+      },
+      {
+        "url": "data/sticker/35/sticker_35_1"
+      },
+      {
+        "url": "data/sticker/35/sticker_35_2"
+      },
+      {
+        "url": "data/sticker/35/sticker_35_3"
+      },
+      {
+        "url": "data/sticker/35/sticker_35_4"
+      },
+      {
+        "url": "data/sticker/35/sticker_35_5"
+      },
+      {
+        "url": "data/sticker/35/sticker_35_6"
+      },
+      {
+        "url": "data/sticker/35/sticker_35_7"
+      },
+      {
+        "url": "data/sticker/35/sticker_35_8"
+      },
+      {
+        "url": "data/sticker/35/sticker_35_9"
+      },
+      {
+        "url": "data/sticker/35/sticker_35_10"
+      },
+      {
+        "url": "data/sticker/35/sticker_35_11"
+      },
+      {
+        "url": "data/sticker/35/sticker_35_12"
+      },
+      {
+        "url": "data/sticker/35/sticker_35_13"
+      },
+      {
+        "url": "data/sticker/35/sticker_35_14"
+      },
+      {
+        "url": "data/sticker/35/sticker_35_15"
+      },
+      {
+        "url": "data/sticker/35/sticker_35_16"
+      },
+      {
+        "url": "data/sticker/35/sticker_35_17"
+      },
+      {
+        "url": "data/sticker/35/sticker_35_18"
+      },
+      {
+        "url": "data/sticker/35/sticker_35_19"
+      },
+      {
+        "url": "data/sticker/35/sticker_35_20"
+      }
+    ]
+  },
+  {
+    "group_name": "Valentine's Day",
+    "group_bg_url": "data/sticker/36/sticker_group_36",
+    "preview_bg_url": "data/sticker/36/sticker_preview_36",
+    "preview_d_bg_url": "data/sticker/36/sticker_preview_d_36",
+    "totalSize": "117236",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/36/sticker_36_0"
+      },
+      {
+        "url": "data/sticker/36/sticker_36_1"
+      },
+      {
+        "url": "data/sticker/36/sticker_36_2"
+      },
+      {
+        "url": "data/sticker/36/sticker_36_3"
+      },
+      {
+        "url": "data/sticker/36/sticker_36_4"
+      },
+      {
+        "url": "data/sticker/36/sticker_36_5"
+      },
+      {
+        "url": "data/sticker/36/sticker_36_6"
+      },
+      {
+        "url": "data/sticker/36/sticker_36_7"
+      },
+      {
+        "url": "data/sticker/36/sticker_36_8"
+      },
+      {
+        "url": "data/sticker/36/sticker_36_9"
+      },
+      {
+        "url": "data/sticker/36/sticker_36_10"
+      },
+      {
+        "url": "data/sticker/36/sticker_36_11"
+      },
+      {
+        "url": "data/sticker/36/sticker_36_12"
+      },
+      {
+        "url": "data/sticker/36/sticker_36_13"
+      },
+      {
+        "url": "data/sticker/36/sticker_36_14"
+      },
+      {
+        "url": "data/sticker/36/sticker_36_15"
+      },
+      {
+        "url": "data/sticker/36/sticker_36_16"
+      },
+      {
+        "url": "data/sticker/36/sticker_36_17"
+      }
+    ]
+  },
+  {
+    "group_name": "Valentine",
+    "group_bg_url": "data/sticker/69/group",
+    "preview_bg_url": "data/sticker/69/preview",
+    "preview_d_bg_url": "data/sticker/69/preview_d",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/69/69_0"
+      },
+      {
+        "url": "data/sticker/69/69_1"
+      },
+      {
+        "url": "data/sticker/69/69_2"
+      },
+      {
+        "url": "data/sticker/69/69_3"
+      },
+      {
+        "url": "data/sticker/69/69_4"
+      },
+      {
+        "url": "data/sticker/69/69_5"
+      },
+      {
+        "url": "data/sticker/69/69_6"
+      },
+      {
+        "url": "data/sticker/69/69_7"
+      },
+      {
+        "url": "data/sticker/69/69_8"
+      },
+      {
+        "url": "data/sticker/69/69_9"
+      },
+      {
+        "url": "data/sticker/69/69_10"
+      },
+      {
+        "url": "data/sticker/69/69_11"
+      },
+      {
+        "url": "data/sticker/69/69_12"
+      },
+      {
+        "url": "data/sticker/69/69_13"
+      },
+      {
+        "url": "data/sticker/69/69_14"
+      },
+      {
+        "url": "data/sticker/69/69_15"
+      },
+      {
+        "url": "data/sticker/69/69_16"
+      }
+    ]
+  },
+  {
+    "group_name": "Happy Valentine's Day",
+    "group_bg_url": "data/sticker/30/sticker_group_30",
+    "preview_bg_url": "data/sticker/30/sticker_preview_30",
+    "preview_d_bg_url": "data/sticker/30/sticker_preview_d_30",
+    "totalSize": "103944",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/30/sticker_30_0"
+      },
+      {
+        "url": "data/sticker/30/sticker_30_1"
+      },
+      {
+        "url": "data/sticker/30/sticker_30_2"
+      },
+      {
+        "url": "data/sticker/30/sticker_30_3"
+      },
+      {
+        "url": "data/sticker/30/sticker_30_4"
+      },
+      {
+        "url": "data/sticker/30/sticker_30_5"
+      },
+      {
+        "url": "data/sticker/30/sticker_30_6"
+      },
+      {
+        "url": "data/sticker/30/sticker_30_7"
+      },
+      {
+        "url": "data/sticker/30/sticker_30_8"
+      },
+      {
+        "url": "data/sticker/30/sticker_30_9"
+      },
+      {
+        "url": "data/sticker/30/sticker_30_10"
+      },
+      {
+        "url": "data/sticker/30/sticker_30_11"
+      },
+      {
+        "url": "data/sticker/30/sticker_30_12"
+      },
+      {
+        "url": "data/sticker/30/sticker_30_13"
+      },
+      {
+        "url": "data/sticker/30/sticker_30_14"
+      }
+    ]
+  },
+  {
+    "group_name": "Love",
+    "group_bg_url": "data/sticker/24/sticker_group_24",
+    "preview_bg_url": "data/sticker/24/sticker_preview_24",
+    "preview_d_bg_url": "data/sticker/24/sticker_preview_d_24",
+    "totalSize": "98590",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/24/sticker_24_0"
+      },
+      {
+        "url": "data/sticker/24/sticker_24_1"
+      },
+      {
+        "url": "data/sticker/24/sticker_24_2"
+      },
+      {
+        "url": "data/sticker/24/sticker_24_3"
+      },
+      {
+        "url": "data/sticker/24/sticker_24_4"
+      },
+      {
+        "url": "data/sticker/24/sticker_24_5"
+      },
+      {
+        "url": "data/sticker/24/sticker_24_6"
+      },
+      {
+        "url": "data/sticker/24/sticker_24_7"
+      },
+      {
+        "url": "data/sticker/24/sticker_24_8"
+      },
+      {
+        "url": "data/sticker/24/sticker_24_9"
+      },
+      {
+        "url": "data/sticker/24/sticker_24_10"
+      },
+      {
+        "url": "data/sticker/24/sticker_24_11"
+      },
+      {
+        "url": "data/sticker/24/sticker_24_12"
+      },
+      {
+        "url": "data/sticker/24/sticker_24_13"
+      },
+      {
+        "url": "data/sticker/24/sticker_24_14"
+      },
+      {
+        "url": "data/sticker/24/sticker_24_15"
+      },
+      {
+        "url": "data/sticker/24/sticker_24_16"
+      },
+      {
+        "url": "data/sticker/24/sticker_24_17"
+      }
+    ]
+  },
+  {
+    "group_name": "Neon",
+    "group_bg_url": "data/sticker/12/sticker_group_12",
+    "preview_bg_url": "data/sticker/12/sticker_preview_12",
+    "preview_d_bg_url": "data/sticker/12/sticker_preview_d_12",
+    "totalSize": "237944",
+    "uploadTime": 1655359556255,
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/12/sticker_12_0"
+      },
+      {
+        "url": "data/sticker/12/sticker_12_1"
+      },
+      {
+        "url": "data/sticker/12/sticker_12_2"
+      },
+      {
+        "url": "data/sticker/12/sticker_12_3"
+      },
+      {
+        "url": "data/sticker/12/sticker_12_4"
+      },
+      {
+        "url": "data/sticker/12/sticker_12_5"
+      },
+      {
+        "url": "data/sticker/12/sticker_12_6"
+      },
+      {
+        "url": "data/sticker/12/sticker_12_7"
+      },
+      {
+        "url": "data/sticker/12/sticker_12_8"
+      },
+      {
+        "url": "data/sticker/12/sticker_12_9"
+      },
+      {
+        "url": "data/sticker/12/sticker_12_10"
+      },
+      {
+        "url": "data/sticker/12/sticker_12_11"
+      },
+      {
+        "url": "data/sticker/12/sticker_12_12"
+      },
+      {
+        "url": "data/sticker/12/sticker_12_13"
+      },
+      {
+        "url": "data/sticker/12/sticker_12_14"
+      },
+      {
+        "url": "data/sticker/12/sticker_12_15"
+      },
+      {
+        "url": "data/sticker/12/sticker_12_16"
+      },
+      {
+        "url": "data/sticker/12/sticker_12_17"
+      },
+      {
+        "url": "data/sticker/12/sticker_12_18"
+      }
+    ]
+  },
+  {
+    "group_name": "Tags",
+    "group_bg_url": "data/sticker/25/sticker_group_25",
+    "preview_bg_url": "data/sticker/25/sticker_preview_25",
+    "preview_d_bg_url": "data/sticker/25/sticker_preview_d_25",
+    "totalSize": "69438",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/25/sticker_25_0"
+      },
+      {
+        "url": "data/sticker/25/sticker_25_1"
+      },
+      {
+        "url": "data/sticker/25/sticker_25_2"
+      },
+      {
+        "url": "data/sticker/25/sticker_25_3"
+      },
+      {
+        "url": "data/sticker/25/sticker_25_4"
+      },
+      {
+        "url": "data/sticker/25/sticker_25_5"
+      },
+      {
+        "url": "data/sticker/25/sticker_25_6"
+      },
+      {
+        "url": "data/sticker/25/sticker_25_7"
+      },
+      {
+        "url": "data/sticker/25/sticker_25_8"
+      },
+      {
+        "url": "data/sticker/25/sticker_25_9"
+      },
+      {
+        "url": "data/sticker/25/sticker_25_10"
+      },
+      {
+        "url": "data/sticker/25/sticker_25_11"
+      },
+      {
+        "url": "data/sticker/25/sticker_25_12"
+      },
+      {
+        "url": "data/sticker/25/sticker_25_13"
+      },
+      {
+        "url": "data/sticker/25/sticker_25_14"
+      },
+      {
+        "url": "data/sticker/25/sticker_25_15"
+      },
+      {
+        "url": "data/sticker/25/sticker_25_16"
+      },
+      {
+        "url": "data/sticker/25/sticker_25_17"
+      },
+      {
+        "url": "data/sticker/25/sticker_25_18"
+      },
+      {
+        "url": "data/sticker/25/sticker_25_19"
+      },
+      {
+        "url": "data/sticker/25/sticker_25_20"
+      },
+      {
+        "url": "data/sticker/25/sticker_25_21"
+      },
+      {
+        "url": "data/sticker/25/sticker_25_22"
+      },
+      {
+        "url": "data/sticker/25/sticker_25_23"
+      },
+      {
+        "url": "data/sticker/25/sticker_25_24"
+      }
+    ]
+  },
+  {
+    "group_name": "Cute",
+    "group_bg_url": "data/sticker/29/sticker_group_29",
+    "preview_bg_url": "data/sticker/29/sticker_preview_29",
+    "preview_d_bg_url": "data/sticker/29/sticker_preview_d_29",
+    "totalSize": "66358",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/29/sticker_29_0"
+      },
+      {
+        "url": "data/sticker/29/sticker_29_1"
+      },
+      {
+        "url": "data/sticker/29/sticker_29_2"
+      },
+      {
+        "url": "data/sticker/29/sticker_29_3"
+      },
+      {
+        "url": "data/sticker/29/sticker_29_4"
+      },
+      {
+        "url": "data/sticker/29/sticker_29_5"
+      },
+      {
+        "url": "data/sticker/29/sticker_29_6"
+      },
+      {
+        "url": "data/sticker/29/sticker_29_7"
+      },
+      {
+        "url": "data/sticker/29/sticker_29_8"
+      },
+      {
+        "url": "data/sticker/29/sticker_29_9"
+      },
+      {
+        "url": "data/sticker/29/sticker_29_10"
+      },
+      {
+        "url": "data/sticker/29/sticker_29_11"
+      },
+      {
+        "url": "data/sticker/29/sticker_29_12"
+      },
+      {
+        "url": "data/sticker/29/sticker_29_13"
+      },
+      {
+        "url": "data/sticker/29/sticker_29_14"
+      },
+      {
+        "url": "data/sticker/29/sticker_29_15"
+      }
+    ]
+  },
+  {
+    "group_name": "Colorful World",
+    "group_bg_url": "data/sticker/13/sticker_group_13",
+    "preview_bg_url": "data/sticker/13/sticker_preview_13",
+    "preview_d_bg_url": "data/sticker/13/sticker_preview_d_13",
+    "totalSize": "74632",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/13/sticker_13_0"
+      },
+      {
+        "url": "data/sticker/13/sticker_13_1"
+      },
+      {
+        "url": "data/sticker/13/sticker_13_2"
+      },
+      {
+        "url": "data/sticker/13/sticker_13_3"
+      },
+      {
+        "url": "data/sticker/13/sticker_13_4"
+      },
+      {
+        "url": "data/sticker/13/sticker_13_5"
+      },
+      {
+        "url": "data/sticker/13/sticker_13_6"
+      },
+      {
+        "url": "data/sticker/13/sticker_13_7"
+      },
+      {
+        "url": "data/sticker/13/sticker_13_8"
+      },
+      {
+        "url": "data/sticker/13/sticker_13_9"
+      },
+      {
+        "url": "data/sticker/13/sticker_13_10"
+      },
+      {
+        "url": "data/sticker/13/sticker_13_11"
+      },
+      {
+        "url": "data/sticker/13/sticker_13_12"
+      },
+      {
+        "url": "data/sticker/13/sticker_13_13"
+      },
+      {
+        "url": "data/sticker/13/sticker_13_14"
+      }
+    ]
+  },
+  {
+    "group_name": "Comic Face",
+    "group_bg_url": "data/sticker/14/sticker_group_14",
+    "preview_bg_url": "data/sticker/14/sticker_preview_14",
+    "preview_d_bg_url": "data/sticker/14/sticker_preview_d_14",
+    "totalSize": "107407",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/14/sticker_14_0"
+      },
+      {
+        "url": "data/sticker/14/sticker_14_1"
+      },
+      {
+        "url": "data/sticker/14/sticker_14_2"
+      },
+      {
+        "url": "data/sticker/14/sticker_14_3"
+      },
+      {
+        "url": "data/sticker/14/sticker_14_4"
+      },
+      {
+        "url": "data/sticker/14/sticker_14_5"
+      },
+      {
+        "url": "data/sticker/14/sticker_14_6"
+      },
+      {
+        "url": "data/sticker/14/sticker_14_7"
+      },
+      {
+        "url": "data/sticker/14/sticker_14_8"
+      },
+      {
+        "url": "data/sticker/14/sticker_14_9"
+      },
+      {
+        "url": "data/sticker/14/sticker_14_10"
+      },
+      {
+        "url": "data/sticker/14/sticker_14_11"
+      },
+      {
+        "url": "data/sticker/14/sticker_14_12"
+      },
+      {
+        "url": "data/sticker/14/sticker_14_13"
+      },
+      {
+        "url": "data/sticker/14/sticker_14_14"
+      },
+      {
+        "url": "data/sticker/14/sticker_14_15"
+      },
+      {
+        "url": "data/sticker/14/sticker_14_16"
+      },
+      {
+        "url": "data/sticker/14/sticker_14_17"
+      },
+      {
+        "url": "data/sticker/14/sticker_14_18"
+      }
+    ]
+  },
+  {
+    "group_name": "Delicious Food",
+    "group_bg_url": "data/sticker/16/sticker_group_16",
+    "preview_bg_url": "data/sticker/16/sticker_preview_16",
+    "totalSize": "177882",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/16/sticker_16_0"
+      },
+      {
+        "url": "data/sticker/16/sticker_16_1"
+      },
+      {
+        "url": "data/sticker/16/sticker_16_2"
+      },
+      {
+        "url": "data/sticker/16/sticker_16_3"
+      },
+      {
+        "url": "data/sticker/16/sticker_16_4"
+      },
+      {
+        "url": "data/sticker/16/sticker_16_5"
+      },
+      {
+        "url": "data/sticker/16/sticker_16_6"
+      },
+      {
+        "url": "data/sticker/16/sticker_16_7"
+      },
+      {
+        "url": "data/sticker/16/sticker_16_8"
+      },
+      {
+        "url": "data/sticker/16/sticker_16_9"
+      },
+      {
+        "url": "data/sticker/16/sticker_16_10"
+      },
+      {
+        "url": "data/sticker/16/sticker_16_11"
+      },
+      {
+        "url": "data/sticker/16/sticker_16_12"
+      },
+      {
+        "url": "data/sticker/16/sticker_16_13"
+      },
+      {
+        "url": "data/sticker/16/sticker_16_14"
+      },
+      {
+        "url": "data/sticker/16/sticker_16_15"
+      },
+      {
+        "url": "data/sticker/16/sticker_16_16"
+      },
+      {
+        "url": "data/sticker/16/sticker_16_17"
+      },
+      {
+        "url": "data/sticker/16/sticker_16_18"
+      },
+      {
+        "url": "data/sticker/16/sticker_16_19"
+      }
+    ]
+  },
+  {
+    "group_name": "Emoji #2",
+    "group_bg_url": "data/sticker/17/sticker_group_17",
+    "preview_bg_url": "data/sticker/17/sticker_preview_17",
+    "preview_d_bg_url": "data/sticker/17/sticker_preview_d_17",
+    "totalSize": "108648",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/17/sticker_17_0"
+      },
+      {
+        "url": "data/sticker/17/sticker_17_1"
+      },
+      {
+        "url": "data/sticker/17/sticker_17_2"
+      },
+      {
+        "url": "data/sticker/17/sticker_17_3"
+      },
+      {
+        "url": "data/sticker/17/sticker_17_4"
+      },
+      {
+        "url": "data/sticker/17/sticker_17_5"
+      },
+      {
+        "url": "data/sticker/17/sticker_17_6"
+      },
+      {
+        "url": "data/sticker/17/sticker_17_7"
+      },
+      {
+        "url": "data/sticker/17/sticker_17_8"
+      },
+      {
+        "url": "data/sticker/17/sticker_17_9"
+      },
+      {
+        "url": "data/sticker/17/sticker_17_10"
+      },
+      {
+        "url": "data/sticker/17/sticker_17_11"
+      },
+      {
+        "url": "data/sticker/17/sticker_17_12"
+      },
+      {
+        "url": "data/sticker/17/sticker_17_13"
+      },
+      {
+        "url": "data/sticker/17/sticker_17_14"
+      },
+      {
+        "url": "data/sticker/17/sticker_17_15"
+      },
+      {
+        "url": "data/sticker/17/sticker_17_16"
+      },
+      {
+        "url": "data/sticker/17/sticker_17_17"
+      },
+      {
+        "url": "data/sticker/17/sticker_17_18"
+      },
+      {
+        "url": "data/sticker/17/sticker_17_19"
+      },
+      {
+        "url": "data/sticker/17/sticker_17_20"
+      },
+      {
+        "url": "data/sticker/17/sticker_17_21"
+      },
+      {
+        "url": "data/sticker/17/sticker_17_22"
+      },
+      {
+        "url": "data/sticker/17/sticker_17_23"
+      }
+    ]
+  },
+  {
+    "group_name": "Fireworks Show",
+    "group_bg_url": "data/sticker/18/sticker_group_18",
+    "preview_bg_url": "data/sticker/18/sticker_preview_18",
+    "preview_d_bg_url": "data/sticker/18/sticker_preview_d_18",
+    "totalSize": "210021",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/18/sticker_18_0"
+      },
+      {
+        "url": "data/sticker/18/sticker_18_1"
+      },
+      {
+        "url": "data/sticker/18/sticker_18_2"
+      },
+      {
+        "url": "data/sticker/18/sticker_18_3"
+      },
+      {
+        "url": "data/sticker/18/sticker_18_4"
+      },
+      {
+        "url": "data/sticker/18/sticker_18_5"
+      },
+      {
+        "url": "data/sticker/18/sticker_18_6"
+      },
+      {
+        "url": "data/sticker/18/sticker_18_7"
+      },
+      {
+        "url": "data/sticker/18/sticker_18_8"
+      },
+      {
+        "url": "data/sticker/18/sticker_18_9"
+      },
+      {
+        "url": "data/sticker/18/sticker_18_10"
+      },
+      {
+        "url": "data/sticker/18/sticker_18_11"
+      },
+      {
+        "url": "data/sticker/18/sticker_18_12"
+      },
+      {
+        "url": "data/sticker/18/sticker_18_13"
+      }
+    ]
+  },
+  {
+    "group_name": "Happy Day",
+    "group_bg_url": "data/sticker/19/sticker_group_19",
+    "preview_bg_url": "data/sticker/19/sticker_preview_19",
+    "totalSize": "112192",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/19/sticker_19_0"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_1"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_2"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_3"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_4"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_5"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_6"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_7"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_8"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_9"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_10"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_11"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_12"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_13"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_14"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_15"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_16"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_17"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_18"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_19"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_20"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_21"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_22"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_23"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_24"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_25"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_26"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_27"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_28"
+      },
+      {
+        "url": "data/sticker/19/sticker_19_29"
+      }
+    ]
+  },
+  {
+    "group_name": "Line",
+    "group_bg_url": "data/sticker/20/sticker_group_20",
+    "preview_bg_url": "data/sticker/20/sticker_preview_20",
+    "preview_d_bg_url": "data/sticker/20/sticker_preview_d_20",
+    "totalSize": "37924",
+    "light": 1,
+    "dataList": [
+      {
+        "url": "data/sticker/20/sticker_20_0"
+      },
+      {
+        "url": "data/sticker/20/sticker_20_1"
+      },
+      {
+        "url": "data/sticker/20/sticker_20_2"
+      },
+      {
+        "url": "data/sticker/20/sticker_20_3"
+      },
+      {
+        "url": "data/sticker/20/sticker_20_4"
+      },
+      {
+        "url": "data/sticker/20/sticker_20_5"
+      },
+      {
+        "url": "data/sticker/20/sticker_20_6"
+      },
+      {
+        "url": "data/sticker/20/sticker_20_7"
+      },
+      {
+        "url": "data/sticker/20/sticker_20_8"
+      },
+      {
+        "url": "data/sticker/20/sticker_20_9"
+      },
+      {
+        "url": "data/sticker/20/sticker_20_10"
+      },
+      {
+        "url": "data/sticker/20/sticker_20_11"
+      },
+      {
+        "url": "data/sticker/20/sticker_20_12"
+      },
+      {
+        "url": "data/sticker/20/sticker_20_13"
+      },
+      {
+        "url": "data/sticker/20/sticker_20_14"
+      },
+      {
+        "url": "data/sticker/20/sticker_20_15"
+      }
+    ]
+  },
+  {
+    "group_name": "Afternoon Tea",
+    "group_bg_url": "data/sticker/21/sticker_group_21",
+    "preview_bg_url": "data/sticker/21/sticker_preview_21",
+    "preview_d_bg_url": "data/sticker/21/sticker_preview_d_21",
+    "totalSize": "228794",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/21/sticker_21_0"
+      },
+      {
+        "url": "data/sticker/21/sticker_21_1"
+      },
+      {
+        "url": "data/sticker/21/sticker_21_2"
+      },
+      {
+        "url": "data/sticker/21/sticker_21_3"
+      },
+      {
+        "url": "data/sticker/21/sticker_21_4"
+      },
+      {
+        "url": "data/sticker/21/sticker_21_5"
+      },
+      {
+        "url": "data/sticker/21/sticker_21_6"
+      },
+      {
+        "url": "data/sticker/21/sticker_21_7"
+      },
+      {
+        "url": "data/sticker/21/sticker_21_8"
+      },
+      {
+        "url": "data/sticker/21/sticker_21_9"
+      },
+      {
+        "url": "data/sticker/21/sticker_21_10"
+      },
+      {
+        "url": "data/sticker/21/sticker_21_11"
+      },
+      {
+        "url": "data/sticker/21/sticker_21_12"
+      },
+      {
+        "url": "data/sticker/21/sticker_21_13"
+      },
+      {
+        "url": "data/sticker/21/sticker_21_14"
+      },
+      {
+        "url": "data/sticker/21/sticker_21_15"
+      },
+      {
+        "url": "data/sticker/21/sticker_21_16"
+      },
+      {
+        "url": "data/sticker/21/sticker_21_17"
+      },
+      {
+        "url": "data/sticker/21/sticker_21_18"
+      },
+      {
+        "url": "data/sticker/21/sticker_21_19"
+      },
+      {
+        "url": "data/sticker/21/sticker_21_20"
+      }
+    ]
+  },
+  {
+    "group_name": "Spring Prelude",
+    "group_bg_url": "data/sticker/22/sticker_group_22",
+    "preview_bg_url": "data/sticker/22/sticker_preview_22",
+    "preview_d_bg_url": "data/sticker/22/sticker_preview_d_22",
+    "totalSize": "318882",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/22/sticker_22_0"
+      },
+      {
+        "url": "data/sticker/22/sticker_22_1"
+      },
+      {
+        "url": "data/sticker/22/sticker_22_2"
+      },
+      {
+        "url": "data/sticker/22/sticker_22_3"
+      },
+      {
+        "url": "data/sticker/22/sticker_22_4"
+      },
+      {
+        "url": "data/sticker/22/sticker_22_5"
+      },
+      {
+        "url": "data/sticker/22/sticker_22_6"
+      },
+      {
+        "url": "data/sticker/22/sticker_22_7"
+      },
+      {
+        "url": "data/sticker/22/sticker_22_8"
+      },
+      {
+        "url": "data/sticker/22/sticker_22_9"
+      },
+      {
+        "url": "data/sticker/22/sticker_22_10"
+      },
+      {
+        "url": "data/sticker/22/sticker_22_11"
+      },
+      {
+        "url": "data/sticker/22/sticker_22_12"
+      },
+      {
+        "url": "data/sticker/22/sticker_22_13"
+      },
+      {
+        "url": "data/sticker/22/sticker_22_14"
+      },
+      {
+        "url": "data/sticker/22/sticker_22_15"
+      },
+      {
+        "url": "data/sticker/22/sticker_22_16"
+      },
+      {
+        "url": "data/sticker/22/sticker_22_17"
+      },
+      {
+        "url": "data/sticker/22/sticker_22_18"
+      },
+      {
+        "url": "data/sticker/22/sticker_22_19"
+      },
+      {
+        "url": "data/sticker/22/sticker_22_20"
+      },
+      {
+        "url": "data/sticker/22/sticker_22_21"
+      },
+      {
+        "url": "data/sticker/22/sticker_22_22"
+      },
+      {
+        "url": "data/sticker/22/sticker_22_23"
+      },
+      {
+        "url": "data/sticker/22/sticker_22_24"
+      }
+    ]
+  },
+  {
+    "group_name": "Cute Expression",
+    "group_bg_url": "data/sticker/23/sticker_group_23",
+    "preview_bg_url": "data/sticker/23/sticker_preview_23",
+    "preview_d_bg_url": "data/sticker/23/sticker_preview_d_23",
+    "totalSize": "44598",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/23/sticker_23_0"
+      },
+      {
+        "url": "data/sticker/23/sticker_23_1"
+      },
+      {
+        "url": "data/sticker/23/sticker_23_2"
+      },
+      {
+        "url": "data/sticker/23/sticker_23_3"
+      },
+      {
+        "url": "data/sticker/23/sticker_23_4"
+      },
+      {
+        "url": "data/sticker/23/sticker_23_5"
+      },
+      {
+        "url": "data/sticker/23/sticker_23_6"
+      },
+      {
+        "url": "data/sticker/23/sticker_23_7"
+      },
+      {
+        "url": "data/sticker/23/sticker_23_8"
+      },
+      {
+        "url": "data/sticker/23/sticker_23_9"
+      },
+      {
+        "url": "data/sticker/23/sticker_23_10"
+      },
+      {
+        "url": "data/sticker/23/sticker_23_11"
+      },
+      {
+        "url": "data/sticker/23/sticker_23_12"
+      },
+      {
+        "url": "data/sticker/23/sticker_23_13"
+      }
+    ]
+  },
+  {
+    "group_name": "Cat",
+    "group_bg_url": "data/sticker/0/sticker_group_0_version_2",
+    "preview_bg_url": "data/sticker/0/sticker_preview_0_version_3",
+    "totalSize": "132698",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/0/sticker_0_0"
+      },
+      {
+        "url": "data/sticker/0/sticker_0_1"
+      },
+      {
+        "url": "data/sticker/0/sticker_0_2"
+      },
+      {
+        "url": "data/sticker/0/sticker_0_3"
+      },
+      {
+        "url": "data/sticker/0/sticker_0_4"
+      },
+      {
+        "url": "data/sticker/0/sticker_0_5"
+      },
+      {
+        "url": "data/sticker/0/sticker_0_6"
+      },
+      {
+        "url": "data/sticker/0/sticker_0_7"
+      },
+      {
+        "url": "data/sticker/0/sticker_0_8"
+      },
+      {
+        "url": "data/sticker/0/sticker_0_9"
+      },
+      {
+        "url": "data/sticker/0/sticker_0_10"
+      },
+      {
+        "url": "data/sticker/0/sticker_0_11"
+      }
+    ]
+  },
+  {
+    "group_name": "Mood",
+    "group_bg_url": "data/sticker/1/sticker_group_1_version_2",
+    "preview_bg_url": "data/sticker/1/sticker_preview_1_version_3",
+    "totalSize": "95535",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/1/sticker_1_0"
+      },
+      {
+        "url": "data/sticker/1/sticker_1_1"
+      },
+      {
+        "url": "data/sticker/1/sticker_1_2"
+      },
+      {
+        "url": "data/sticker/1/sticker_1_3"
+      },
+      {
+        "url": "data/sticker/1/sticker_1_4"
+      },
+      {
+        "url": "data/sticker/1/sticker_1_5"
+      },
+      {
+        "url": "data/sticker/1/sticker_1_6"
+      },
+      {
+        "url": "data/sticker/1/sticker_1_7"
+      },
+      {
+        "url": "data/sticker/1/sticker_1_8"
+      },
+      {
+        "url": "data/sticker/1/sticker_1_9"
+      },
+      {
+        "url": "data/sticker/1/sticker_1_10"
+      },
+      {
+        "url": "data/sticker/1/sticker_1_11"
+      },
+      {
+        "url": "data/sticker/1/sticker_1_12"
+      },
+      {
+        "url": "data/sticker/1/sticker_1_13"
+      },
+      {
+        "url": "data/sticker/1/sticker_1_14"
+      },
+      {
+        "url": "data/sticker/1/sticker_1_15"
+      }
+    ]
+  },
+  {
+    "group_name": "Accessories",
+    "group_bg_url": "data/sticker/2/sticker_group_2_version_2",
+    "preview_bg_url": "data/sticker/2/sticker_preview_2_version_3",
+    "totalSize": "68295",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/2/sticker_2_0"
+      },
+      {
+        "url": "data/sticker/2/sticker_2_1"
+      },
+      {
+        "url": "data/sticker/2/sticker_2_2"
+      },
+      {
+        "url": "data/sticker/2/sticker_2_3"
+      },
+      {
+        "url": "data/sticker/2/sticker_2_4"
+      },
+      {
+        "url": "data/sticker/2/sticker_2_5"
+      },
+      {
+        "url": "data/sticker/2/sticker_2_6"
+      },
+      {
+        "url": "data/sticker/2/sticker_2_7"
+      },
+      {
+        "url": "data/sticker/2/sticker_2_8"
+      },
+      {
+        "url": "data/sticker/2/sticker_2_9"
+      },
+      {
+        "url": "data/sticker/2/sticker_2_10"
+      },
+      {
+        "url": "data/sticker/2/sticker_2_11"
+      }
+    ]
+  },
+  {
+    "group_name": "Kitten",
+    "group_bg_url": "data/sticker/3/sticker_group_3_version_2",
+    "preview_bg_url": "data/sticker/3/sticker_preview_3_version_3",
+    "totalSize": "1043193",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/3/sticker_3_0"
+      },
+      {
+        "url": "data/sticker/3/sticker_3_1"
+      },
+      {
+        "url": "data/sticker/3/sticker_3_2"
+      },
+      {
+        "url": "data/sticker/3/sticker_3_3"
+      },
+      {
+        "url": "data/sticker/3/sticker_3_4"
+      },
+      {
+        "url": "data/sticker/3/sticker_3_5"
+      },
+      {
+        "url": "data/sticker/3/sticker_3_6"
+      },
+      {
+        "url": "data/sticker/3/sticker_3_7"
+      },
+      {
+        "url": "data/sticker/3/sticker_3_8"
+      },
+      {
+        "url": "data/sticker/3/sticker_3_9"
+      },
+      {
+        "url": "data/sticker/3/sticker_3_10"
+      },
+      {
+        "url": "data/sticker/3/sticker_3_11"
+      },
+      {
+        "url": "data/sticker/3/sticker_3_12"
+      },
+      {
+        "url": "data/sticker/3/sticker_3_13"
+      },
+      {
+        "url": "data/sticker/3/sticker_3_14"
+      },
+      {
+        "url": "data/sticker/3/sticker_3_15"
+      },
+      {
+        "url": "data/sticker/3/sticker_3_16"
+      },
+      {
+        "url": "data/sticker/3/sticker_3_17"
+      }
+    ]
+  },
+  {
+    "group_name": "Sunny Doll",
+    "group_bg_url": "data/sticker/7/sticker_group_7_version_2",
+    "preview_bg_url": "data/sticker/7/sticker_preview_7_version_3",
+    "totalSize": "81208",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/7/sticker_7_0"
+      },
+      {
+        "url": "data/sticker/7/sticker_7_1"
+      },
+      {
+        "url": "data/sticker/7/sticker_7_2"
+      },
+      {
+        "url": "data/sticker/7/sticker_7_3"
+      },
+      {
+        "url": "data/sticker/7/sticker_7_4"
+      },
+      {
+        "url": "data/sticker/7/sticker_7_5"
+      },
+      {
+        "url": "data/sticker/7/sticker_7_6"
+      },
+      {
+        "url": "data/sticker/7/sticker_7_7"
+      }
+    ]
+  },
+
+
+  {
+    "group_name": "Halloween",
+    "group_bg_url": "data/sticker/9/sticker_group_9_version_4",
+    "preview_bg_url": "data/sticker/9/sticker_preview_9_version_4",
+    "preview_d_bg_url": "data/sticker/9/sticker_preview_d_9",
+    "totalSize": "84117",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/9/sticker_9_0"
+      },
+      {
+        "url": "data/sticker/9/sticker_9_1"
+      },
+      {
+        "url": "data/sticker/9/sticker_9_2"
+      },
+      {
+        "url": "data/sticker/9/sticker_9_3"
+      },
+      {
+        "url": "data/sticker/9/sticker_9_4"
+      },
+      {
+        "url": "data/sticker/9/sticker_9_5"
+      },
+      {
+        "url": "data/sticker/9/sticker_9_6"
+      },
+      {
+        "url": "data/sticker/9/sticker_9_7"
+      },
+      {
+        "url": "data/sticker/9/sticker_9_8"
+      },
+      {
+        "url": "data/sticker/9/sticker_9_9"
+      },
+      {
+        "url": "data/sticker/9/sticker_9_10"
+      },
+      {
+        "url": "data/sticker/9/sticker_9_11"
+      },
+      {
+        "url": "data/sticker/9/sticker_9_12"
+      },
+      {
+        "url": "data/sticker/9/sticker_9_13"
+      },
+      {
+        "url": "data/sticker/9/sticker_9_14"
+      },
+      {
+        "url": "data/sticker/9/sticker_9_15"
+      }
+    ]
+  },
+  {
+    "group_name": "Happy Halloween",
+    "group_bg_url": "data/sticker/37/sticker_group_37",
+    "preview_bg_url": "data/sticker/37/sticker_preview_37",
+    "preview_d_bg_url": "data/sticker/37/sticker_preview_d_37",
+    "totalSize": "164650",
+    "uploadTime": 1666245600000,
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/37/sticker_37_0"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_1"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_2"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_3"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_4"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_5"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_6"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_7"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_8"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_9"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_10"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_11"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_12"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_13"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_14"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_15"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_16"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_17"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_18"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_19"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_20"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_21"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_22"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_23"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_24"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_25"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_26"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_27"
+      },
+      {
+        "url": "data/sticker/37/sticker_37_28"
+      }
+    ]
+  },
+  {
+    "group_name": "Trick Treat",
+    "group_bg_url": "data/sticker/38/sticker_group_38",
+    "preview_bg_url": "data/sticker/38/sticker_preview_38",
+    "preview_d_bg_url": "data/sticker/38/sticker_preview_d_38",
+    "totalSize": "194850",
+    "uploadTime": 1666245600000,
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/38/sticker_38_0"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_1"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_2"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_3"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_4"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_5"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_6"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_7"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_8"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_9"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_10"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_11"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_12"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_13"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_14"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_15"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_16"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_17"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_18"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_19"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_20"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_21"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_22"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_23"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_24"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_25"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_26"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_27"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_28"
+      },
+      {
+        "url": "data/sticker/38/sticker_38_29"
+      }
+    ]
+  },
+  {
+    "group_bg_url": "data/sticker/112/group",
+    "group_name": "Thanksgiving",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/112/112_0"
+      },
+      {
+        "url": "data/sticker/112/112_1"
+      },
+      {
+        "url": "data/sticker/112/112_2"
+      },
+      {
+        "url": "data/sticker/112/112_3"
+      },
+      {
+        "url": "data/sticker/112/112_4"
+      },
+      {
+        "url": "data/sticker/112/112_5"
+      },
+      {
+        "url": "data/sticker/112/112_6"
+      },
+      {
+        "url": "data/sticker/112/112_7"
+      },
+      {
+        "url": "data/sticker/112/112_8"
+      },
+      {
+        "url": "data/sticker/112/112_9"
+      },
+      {
+        "url": "data/sticker/112/112_10"
+      },
+      {
+        "url": "data/sticker/112/112_11"
+      },
+      {
+        "url": "data/sticker/112/112_12"
+      },
+      {
+        "url": "data/sticker/112/112_13"
+      },
+      {
+        "url": "data/sticker/112/112_14"
+      },
+      {
+        "url": "data/sticker/112/112_15"
+      },
+      {
+        "url": "data/sticker/112/112_16"
+      },
+      {
+        "url": "data/sticker/112/112_17"
+      },
+      {
+        "url": "data/sticker/112/112_18"
+      },
+      {
+        "url": "data/sticker/112/112_19"
+      }
+    ],
+    "preview_bg_url": "data/sticker/112/preview",
+    "uploadTime": 1655359556255
+  },
+  {
+    "group_bg_url": "data/sticker/114/114_1",
+    "preview_d_bg_url": "data/sticker/114/preview_d",
+    "group_name": "Thanksgiving Day",
+    "light": 0,
+    "dataList": [
+      {
+        "url": "data/sticker/114/114_0"
+      },
+      {
+        "url": "data/sticker/114/114_1"
+      },
+      {
+        "url": "data/sticker/114/114_2"
+      },
+      {
+        "url": "data/sticker/114/114_3"
+      },
+      {
+        "url": "data/sticker/114/114_4"
+      },
+      {
+        "url": "data/sticker/114/114_5"
+      },
+      {
+        "url": "data/sticker/114/114_6"
+      },
+      {
+        "url": "data/sticker/114/114_7"
+      },
+      {
+        "url": "data/sticker/114/114_8"
+      },
+      {
+        "url": "data/sticker/114/114_9"
+      },
+      {
+        "url": "data/sticker/114/114_10"
+      },
+      {
+        "url": "data/sticker/114/114_11"
+      },
+      {
+        "url": "data/sticker/114/114_12"
+      },
+      {
+        "url": "data/sticker/114/114_13"
+      },
+      {
+        "url": "data/sticker/114/114_14"
+      },
+      {
+        "url": "data/sticker/114/114_15"
+      },
+      {
+        "url": "data/sticker/114/114_16"
+      },
+      {
+        "url": "data/sticker/114/114_17"
+      },
+      {
+        "url": "data/sticker/114/114_18"
+      },
+      {
+        "url": "data/sticker/114/114_19"
+      }
+    ],
+    "show_bg_url": "data/sticker/114/show",
+    "preview_bg_url": "data/sticker/114/preview"
+  }  
+
+]

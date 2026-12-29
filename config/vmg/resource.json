@@ -1,0 +1,4853 @@
+{
+  "birthday": [
+    {
+      "templateIndex": 0,
+      "templateName": "birthday1",
+      "path": "/resource_3/birthday/birthday bunting",
+      "title": {
+        "EN": "Once a Birthday",
+        "ZH": "一次生日",
+        "ZH_HK": "一次生日"
+      }
+    },
+    {
+      "templateIndex": 1,
+      "templateName": "birthday2",
+      "path": "/resource_3/birthday/pink birthday",
+      "title": {
+        "EN": "Birthday Delicious",
+        "ZH": "生日美味",
+        "ZH_HK": "生日美味"
+      }
+    },
+    {
+      "templateIndex": 2,
+      "templateName": "birthday3",
+      "path": "/resource_3/birthday/birthday parachute",
+      "title": {
+        "EN": "Memorable Birthday",
+        "ZH": "难忘生日",
+        "ZH_HK": "難忘生日"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "birthday4",
+      "path": "/resource_3/birthday/birthday fireworks",
+      "title": {
+        "EN": "Birthday Bunting",
+        "ZH": "生日彩旗",
+        "ZH_HK": "生日彩旗"
+      }
+    },
+    {
+      "templateIndex": 4,
+      "templateName": "birthday5",
+      "path": "/resource_3/birthday/birthday giftbox",
+      "title": {
+        "EN": "Birthday Bash",
+        "ZH": "生日聚会",
+        "ZH_HK": "生日聚會"
+      }
+    },
+    {
+      "templateIndex": 5,
+      "templateName": "birthday6",
+      "path": "/resource_3/birthday/birthday bash",
+      "title": {
+        "EN": "Birthday Album",
+        "ZH": "生日相册",
+        "ZH_HK": "生日相冊"
+      }
+    },
+    {
+      "templateIndex": 6,
+      "templateName": "birthday7",
+      "path": "/resource_3/birthday/birthday angel",
+      "title": {
+        "EN": "Birthday Flowers",
+        "ZH": "生日鲜花",
+        "ZH_HK": "生日鮮花"
+      }
+    },
+    {
+      "templateIndex": 7,
+      "templateName": "birthday8",
+      "path": "/resource_3/birthday/birthday gifts",
+      "title": {
+        "EN": "Birthday Fireworks",
+        "ZH": "生日烟花",
+        "ZH_HK": "生日煙花"
+      }
+    },
+    {
+      "templateIndex": 8,
+      "templateName": "birthday9",
+      "path": "/resource_3/birthday/birthdayflip",
+      "title": {
+        "EN": "Happy Birthday",
+        "ZH": "快乐生日",
+        "ZH_HK": "快樂生日"
+      }
+    },
+    {
+      "templateIndex": 9,
+      "templateName": "birthday10",
+      "path": "/resource_3/birthday/birthday night",
+      "title": {
+        "EN": "Birthday Eve",
+        "ZH": "生日的夜",
+        "ZH_HK": "生日的夜"
+      }
+    },
+    {
+      "templateIndex": 10,
+      "templateName": "birthday11",
+      "path": "/resource_3/birthday/birthday card",
+      "title": {
+        "EN": "Birthday Montage",
+        "ZH": "生日剪辑",
+        "ZH_HK": "生日剪輯"
+      }
+    },
+    {
+      "templateIndex": 11,
+      "templateName": "birthday12",
+      "path": "/resource_3/birthday/birthday ribbon",
+      "title": {
+        "EN": "Bow-Tied Birthday",
+        "ZH": "生日蝴蝶结",
+        "ZH_HK": "生日蝴蝶結"
+      }
+    },
+    {
+      "templateIndex": 12,
+      "templateName": "birthday13",
+      "path": "/resource_3/birthday/birthday party",
+      "title": {
+        "EN": "Birthday Memories",
+        "ZH": "生日回忆",
+        "ZH_HK": "生日回憶"
+      }
+    },
+    {
+      "templateIndex": 13,
+      "templateName": "birthday14",
+      "path": "/resource_3/birthday/cute cake day",
+      "title": {
+        "EN": "Fantasy Cake Day",
+        "ZH": "梦幻蛋糕日",
+        "ZH_HK": "夢幻蛋糕日"
+      }
+    },
+    {
+      "templateIndex": 14,
+      "templateName": "birthday15",
+      "path": "/resource_3/birthday/birthday love",
+      "title": {
+        "EN": "Fairytale Birthday",
+        "ZH": "生日童话",
+        "ZH_HK": "生日童話"
+      }
+    },
+    {
+      "templateIndex": 15,
+      "templateName": "birthday16",
+      "path": "/resource_3/birthday/happy birthday",
+      "title": {
+        "EN": "Cheerful Birthday",
+        "ZH": "欢快生日",
+        "ZH_HK": "歡快生日"
+      }
+    },
+    {
+      "templateIndex": 16,
+      "templateName": "birthday17",
+      "path": "/resource_3/birthday/birthday sunflower",
+      "title": {
+        "EN": "Birthday Gift",
+        "ZH": "生日礼物",
+        "ZH_HK": "生日禮物"
+      }
+    },
+    {
+      "templateIndex": 17,
+      "templateName": "birthday18",
+      "path": "/resource_3/birthday/birthday stamp",
+      "title": {
+        "EN": "Birthday Hat",
+        "ZH": "生日礼帽",
+        "ZH_HK": "生日禮帽"
+      }
+    },
+    {
+      "templateIndex": 18,
+      "templateName": "birthday19",
+      "path": "/resource_3/birthday/birthday balloon",
+      "title": {
+        "EN": "Birthday Pictureshow",
+        "ZH": "生日图片",
+        "ZH_HK": "生日圖片"
+      }
+    }
+  ],
+  "valentine": [
+    {
+      "templateIndex": 0,
+      "templateName": "valentine1",
+      "path": "/resource_3/valentine/Valentine Heart",
+      "title": {
+        "EN": "Valentine Gift",
+        "ZH": "情人节礼物",
+        "ZH_HK": "情人節禮物"
+      }
+    },
+    {
+      "templateIndex": 1,
+      "templateName": "valentine2",
+      "path": "/resource_3/valentine/Valentine Hands",
+      "title": {
+        "EN": "Affectionate Touch",
+        "ZH": "温柔之触",
+        "ZH_HK": "溫柔之觸"
+      }
+    },
+    {
+      "templateIndex": 2,
+      "templateName": "valentine3",
+      "path": "/resource_3/valentine/Valentine City",
+      "title": {
+        "EN": "Valentine Metropolis",
+        "ZH": "城市情人节",
+        "ZH_HK": "城市情人節"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "valentine4",
+      "path": "/resource_3/valentine/Valentine Love",
+      "title": {
+        "EN": "Dreamlike Valentine",
+        "ZH": "梦中情人节",
+        "ZH_HK": "夢中情人節"
+      }
+    },
+    {
+      "templateIndex": 4,
+      "templateName": "valentine5",
+      "path": "/resource_3/valentine/Valentine Rose",
+      "title": {
+        "EN": "Cupid\u0027s Rose",
+        "ZH": "丘比特玫瑰",
+        "ZH_HK": "丘比特玫瑰"
+      }
+    },
+    {
+      "templateIndex": 5,
+      "templateName": "valentine6",
+      "path": "/resource_3/valentine/Sweet Valentine",
+      "title": {
+        "EN": "Tender Valentine",
+        "ZH": "温柔情人节",
+        "ZH_HK": "溫柔情人節"
+      }
+    },
+    {
+      "templateIndex": 6,
+      "templateName": "valentine7",
+      "path": "/resource_3/valentine/Valentine Ribbon",
+      "title": {
+        "EN": "Cupid\u0027s Ribbon",
+        "ZH": "丘比特丝带",
+        "ZH_HK": "丘比特絲帶"
+      }
+    },
+    {
+      "templateIndex": 7,
+      "templateName": "valentine8",
+      "path": "/resource_3/valentine/Valentine Card",
+      "title": {
+        "EN": "Cupid\u0027s Card",
+        "ZH": "丘比特之贺卡",
+        "ZH_HK": "丘比特之賀卡"
+      }
+    },
+    {
+      "templateIndex": 8,
+      "templateName": "valentine9",
+      "path": "/resource_3/valentine/Pink Valentine",
+      "title": {
+        "EN": "Pinkish Valentine",
+        "ZH": "粉红情人节",
+        "ZH_HK": "粉紅情人節"
+      }
+    },
+    {
+      "templateIndex": 9,
+      "templateName": "valentine10",
+      "path": "/resource_3/valentine/Fantasy Valentine",
+      "title": {
+        "EN": "Fairytale Valentine",
+        "ZH": "童话情人节",
+        "ZH_HK": "童話情人節"
+      }
+    },
+    {
+      "templateIndex": 10,
+      "templateName": "valentine11",
+      "path": "/resource_3/valentine/Romantic Valentine",
+      "title": {
+        "EN": "Affectionate Valentine",
+        "ZH": "深情情人节",
+        "ZH_HK": "深情情人節"
+      }
+    },
+    {
+      "templateIndex": 11,
+      "templateName": "valentine12",
+      "path": "/resource_3/valentine/Happy Valentine",
+      "title": {
+        "EN": "Cheerful Valentine",
+        "ZH": "欢快情人节",
+        "ZH_HK": "歡快情人節"
+      }
+    },
+    {
+      "templateIndex": 12,
+      "templateName": "valentine13",
+      "path": "/resource_3/valentine/Black Valentine",
+      "title": {
+        "EN": "Shadowy Valentine",
+        "ZH": "暗影情人节",
+        "ZH_HK": "暗影情人節"
+      }
+    },
+    {
+      "templateIndex": 13,
+      "templateName": "valentine14",
+      "path": "/resource_3/valentine/Valentine Flower",
+      "title": {
+        "EN": "Romantic Petals",
+        "ZH": "浪漫花瓣",
+        "ZH_HK": "浪漫花瓣"
+      }
+    },
+    {
+      "templateIndex": 14,
+      "templateName": "valentine15",
+      "path": "/resource_3/valentine/Valentine Day",
+      "title": {
+        "EN": "Romance Day",
+        "ZH": "浪漫之日",
+        "ZH_HK": "浪漫之日"
+      }
+    },
+    {
+      "templateIndex": 15,
+      "templateName": "valentine16",
+      "path": "/resource_3/valentine/valentine16",
+      "title": {
+        "EN": "Passionate Rose",
+        "ZH": "热情玫瑰",
+        "ZH_HK": "熱情玫瑰"
+      }
+    },
+    {
+      "templateIndex": 16,
+      "templateName": "valentine17",
+      "path": "/resource_3/valentine/valentine17",
+      "title": {
+        "EN": "Love Moments",
+        "ZH": "爱的时刻",
+        "ZH_HK": "愛的時刻"
+      }
+    },
+    {
+      "templateIndex": 17,
+      "templateName": "valentine18",
+      "path": "/resource_3/valentine/valentine18",
+      "title": {
+        "EN": "Embrace Lover",
+        "ZH": "爱人拥抱",
+        "ZH_HK": "愛人擁抱"
+      }
+    },
+    {
+      "templateIndex": 18,
+      "templateName": "valentine19",
+      "path": "/resource_3/valentine/valentine19",
+      "title": {
+        "EN": "Assurance Of Love",
+        "ZH": "爱的保证",
+        "ZH_HK": "愛的保證"
+      }
+    },
+    {
+      "templateIndex": 20,
+      "templateName": "valentine20",
+      "path": "/resource_3/valentine/valentine20",
+      "title": {
+        "EN": "Valentine Sky",
+        "ZH": "情人节天空",
+        "ZH_HK": "情人節天空"
+      }
+    },
+    {
+      "templateIndex": 21,
+      "templateName": "valentine21",
+      "path": "/resource_3/valentine/valentine21",
+      "title": {
+        "EN": "Valentine Treasures",
+        "ZH": "情人节宝藏",
+        "ZH_HK": "情人節寶藏"
+      }
+    },
+    {
+      "templateIndex": 22,
+      "templateName": "valentine22",
+      "path": "/resource_3/valentine/valentine22",
+      "title": {
+        "EN": "Valentine Wings",
+        "ZH": "情人节之翼",
+        "ZH_HK": "情人節之翼"
+      }
+    },
+    {
+      "templateIndex": 23,
+      "templateName": "valentine23",
+      "path": "/resource_3/valentine/valentine23",
+      "title": {
+        "EN": "Valentine Aura",
+        "ZH": "情人节光环",
+        "ZH_HK": "情人節光環"
+      }
+    },
+    {
+      "templateIndex": 24,
+      "templateName": "valentine24",
+      "path": "/resource_3/valentine/valentine24",
+      "title": {
+        "EN": "Valentine Echoes",
+        "ZH": "情人节回声",
+        "ZH_HK": "情人節迴聲"
+      }
+    },
+    {
+      "templateIndex": 25,
+      "templateName": "valentine25",
+      "path": "/resource_3/valentine/valentine25",
+      "title": {
+        "EN": "Memories Of Love",
+        "ZH": "爱的记忆",
+        "ZH_HK": "愛的記憶"
+      }
+    },
+    {
+      "templateIndex": 26,
+      "templateName": "valentine26",
+      "path": "/resource_3/valentine/valentine26",
+      "title": {
+        "EN": "Tender Card",
+        "ZH": "温柔贺卡",
+        "ZH_HK": "溫柔賀卡"
+      }
+    },
+    {
+      "templateIndex": 27,
+      "templateName": "valentine27",
+      "path": "/resource_3/valentine/valentine27",
+      "title": {
+        "EN": "Valentine Town",
+        "ZH": "小镇情人节",
+        "ZH_HK": "小鎮情人節"
+      }
+    },
+    {
+      "templateIndex": 28,
+      "templateName": "valentine28",
+      "path": "/resource_3/valentine/valentine28",
+      "title": {
+        "EN": "True Valentine",
+        "ZH": "真爱情人节",
+        "ZH_HK": "真愛情人節"
+      }
+    },
+    {
+      "templateIndex": 29,
+      "templateName": "valentine29",
+      "path": "/resource_3/valentine/valentine29",
+      "title": {
+        "EN": "Warmth Love",
+        "ZH": "温暖的爱",
+        "ZH_HK": "溫暖的愛"
+      }
+    },
+    {
+      "templateIndex": 30,
+      "templateName": "valentine30",
+      "path": "/resource_3/valentine/valentine30",
+      "title": {
+        "EN": "Heartfelt Valentine",
+        "ZH": "衷诚情人节",
+        "ZH_HK": "衷誠情人節"
+      }
+    },
+    {
+      "templateIndex": 30,
+      "templateName": "valentine31",
+      "path": "/resource_3/valentine/valentine31",
+      "title": {
+        "EN": "Divine Love",
+        "ZH": "神圣的爱",
+        "ZH_HK": "神聖的愛"
+      }
+    },
+    {
+      "templateIndex": 32,
+      "templateName": "valentine32",
+      "path": "/resource_3/valentine/valentine32",
+      "title": {
+        "EN": "Enchant Valentine",
+        "ZH": "迷人情人节",
+        "ZH_HK": "迷人情人節"
+      }
+    },
+    {
+      "templateIndex": 33,
+      "templateName": "valentine33",
+      "path": "/resource_3/valentine/valentine33",
+      "title": {
+        "EN": "Lovely Valentine",
+        "ZH": "可爱情人节",
+        "ZH_HK": "可愛情人節"
+      }
+    },{
+      "templateIndex": 0,
+      "templateName": "valentine34",
+      "path": "/resource_3/valentine/valentine34",
+      "title": {
+        "EN": "Pure Valentine",
+        "ZH": "纯情情人节",
+        "ZH_HK": "純情情人節"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "valentine35",
+      "path": "/resource_3/valentine/valentine35",
+      "title": {
+        "EN": "Loving Valentine",
+        "ZH": "爱恋情人节",
+        "ZH_HK": "愛戀情人節"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "valentine36",
+      "path": "/resource_3/valentine/valentine36",
+      "title": {
+        "EN": "Valentine Lights",
+        "ZH": "情人节灯光",
+        "ZH_HK": "情人節燈光"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "valentine37",
+      "path": "/resource_3/valentine/valentine37",
+      "title": {
+        "EN": "Valentine Cherish",
+        "ZH": "情人节珍惜",
+        "ZH_HK": "情人節珍惜"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "valentine38",
+      "path": "/resource_3/valentine/valentine38",
+      "title": {
+        "EN": "Valentine Delight",
+        "ZH": "情人节喜悦",
+        "ZH_HK": "情人節喜悅"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "valentine39",
+      "path": "/resource_3/valentine/valentine39",
+      "title": {
+        "EN": "Valentine Moments",
+        "ZH": "情人节瞬间",
+        "ZH_HK": "情人節瞬間"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "valentine40",
+      "path": "/resource_3/valentine/valentine40",
+      "title": {
+        "EN": "Valentine Hug",
+        "ZH": "情人节拥抱",
+        "ZH_HK": "情人節擁抱"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "valentine41",
+      "path": "/resource_3/valentine/valentine41",
+      "title": {
+        "EN": "Cherished Love",
+        "ZH": "珍惜爱情",
+        "ZH_HK": "珍惜愛情"
+      }
+    }
+  ],
+  "wedding": [
+    {
+      "templateIndex": 0,
+      "templateName": "wedding1",
+      "path": "/resource_3/wedding/Happyanniversary",
+      "title": {
+        "EN": "Celebratory Anniversary",
+        "ZH": "周年庆祝",
+        "ZH_HK": "周年慶祝"
+      }
+    },
+    {
+      "templateIndex": 1,
+      "templateName": "wedding2",
+      "path": "/resource_3/wedding/Ribbon Wedding",
+      "title": {
+        "EN": "Tied-Up Wedding",
+        "ZH": "系带婚礼",
+        "ZH_HK": "系帶婚禮"
+      }
+    },
+    {
+      "templateIndex": 2,
+      "templateName": "wedding3",
+      "path": "/resource_3/wedding/Wedding card",
+      "title": {
+        "EN": "Wedding Wishes",
+        "ZH": "婚礼祝愿",
+        "ZH_HK": "婚禮祝願"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "wedding4",
+      "path": "/resource_3/wedding/Red rose wedding",
+      "title": {
+        "EN": "Red Rose Nuptial",
+        "ZH": "红玫瑰婚姻",
+        "ZH_HK": "紅玫瑰婚姻"
+      }
+    },
+    {
+      "templateIndex": 4,
+      "templateName": "wedding5",
+      "path": "/resource_3/wedding/Just married",
+      "title": {
+        "EN": "Freshly Married",
+        "ZH": "结婚啦我们",
+        "ZH_HK": "結婚啦我們"
+      }
+    },
+    {
+      "templateIndex": 5,
+      "templateName": "wedding6",
+      "path": "/resource_3/wedding/Wedding time",
+      "title": {
+        "EN": "Wedding Celebration",
+        "ZH": "婚礼庆典",
+        "ZH_HK": "婚禮慶典"
+      }
+    },
+    {
+      "templateIndex": 6,
+      "templateName": "wedding7",
+      "path": "/resource_3/wedding/Happy wedding",
+      "title": {
+        "EN": "Merry Marriage",
+        "ZH": "欢乐新婚",
+        "ZH_HK": "歡樂新婚"
+      }
+    },
+    {
+      "templateIndex": 7,
+      "templateName": "wedding8",
+      "path": "/resource_3/wedding/Wedding slide",
+      "title": {
+        "EN": "Wedding Pictureshow",
+        "ZH": "婚礼图片展",
+        "ZH_HK": "婚禮圖片展"
+      }
+    },
+    {
+      "templateIndex": 8,
+      "templateName": "wedding9",
+      "path": "/resource_3/wedding/Wedding love",
+      "title": {
+        "EN": "Wedding Romance",
+        "ZH": "婚礼浪漫",
+        "ZH_HK": "婚禮浪漫"
+      }
+    },
+    {
+      "templateIndex": 9,
+      "templateName": "wedding10",
+      "path": "/resource_3/wedding/Wedding day",
+      "title": {
+        "EN": "Nuptial Moment",
+        "ZH": "婚姻时刻",
+        "ZH_HK": "婚姻時刻"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "wedding18",
+      "path": "/resource_3/wedding/wedding18",
+      "title": {
+        "EN": "Sacred Union",
+        "ZH": "神圣结合",
+        "ZH_HK": "神聖結合"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "wedding19",
+      "path": "/resource_3/wedding/wedding19",
+      "title": {
+        "EN": "Matrimony Magic",
+        "ZH": "婚姻魔法",
+        "ZH_HK": "婚姻魔法"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "wedding20",
+      "path": "/resource_3/wedding/wedding20",
+      "title": {
+        "EN": "Wedding Dreams",
+        "ZH": "婚礼梦想",
+        "ZH_HK": "婚禮夢想"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "wedding21",
+      "path": "/resource_3/wedding/wedding21",
+      "title": {
+        "EN": "Wedded Bliss",
+        "ZH": "婚姻幸福",
+        "ZH_HK": "婚姻幸福"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "wedding22",
+      "path": "/resource_3/wedding/wedding22",
+      "title": {
+        "EN": "Love Story",
+        "ZH": "爱情故事",
+        "ZH_HK": "愛情故事"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "wedding23",
+      "path": "/resource_3/wedding/wedding23",
+      "title": {
+        "EN": "Forever Love",
+        "ZH": "永恒的爱",
+        "ZH_HK": "永恆的愛"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "wedding24",
+      "path": "/resource_3/wedding/wedding24",
+      "title": {
+        "EN": "Wedding Harmony",
+        "ZH": "婚礼和谐",
+        "ZH_HK": "婚禮和諧"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "wedding25",
+      "path": "/resource_3/wedding/wedding25",
+      "title": {
+        "EN": "Wedding Cheers",
+        "ZH": "婚礼欢呼",
+        "ZH_HK": "婚禮歡呼"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "wedding26",
+      "path": "/resource_3/wedding/wedding26",
+      "title": {
+        "EN": "Loving Union",
+        "ZH": "爱情结合",
+        "ZH_HK": "愛情結合"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "wedding27",
+      "path": "/resource_3/wedding/wedding27",
+      "title": {
+        "EN": "Wedding Fantasy",
+        "ZH": "婚礼幻想",
+        "ZH_HK": "婚禮幻想"
+      }
+    }
+  ],
+  "baby": [
+    {
+      "templateIndex": 0,
+      "templateName": "baby1",
+      "path": "/resource_3/baby/Baby Shower",
+      "title": {
+        "EN": "Baby Log",
+        "ZH": "宝宝日志",
+        "ZH_HK": "寶寶日誌"
+      }
+    },
+    {
+      "templateIndex": 1,
+      "templateName": "baby2",
+      "path": "/resource_3/baby/My Baby",
+      "title": {
+        "EN": "Baby Bash",
+        "ZH": "宝宝派对",
+        "ZH_HK": "寶寶派對"
+      }
+    },
+    {
+      "templateIndex": 2,
+      "templateName": "baby3",
+      "path": "/resource_3/baby/Growth Diary",
+      "title": {
+        "EN": "Baby Memoir",
+        "ZH": "宝宝回忆",
+        "ZH_HK": "寶寶回憶"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "baby4",
+      "path": "/resource_3/baby/Star Baby",
+      "title": {
+        "EN": "Cloud Baby",
+        "ZH": "云朵宝宝",
+        "ZH_HK": "雲朵寶寶"
+      }
+    },
+    {
+      "templateIndex": 4,
+      "templateName": "baby5",
+      "path": "/resource_3/baby/Bulloon Baby",
+      "title": {
+        "EN": "Happy Baby",
+        "ZH": "开心宝宝",
+        "ZH_HK": "開心寶寶"
+      }
+    },
+    {
+      "templateIndex": 5,
+      "templateName": "baby6",
+      "path": "/resource_3/baby/Teddy Baby",
+      "title": {
+        "EN": "Joyful Baby",
+        "ZH": "欢乐宝宝",
+        "ZH_HK": "歡樂寶寶"
+      }
+    },
+    {
+      "templateIndex": 6,
+      "templateName": "baby7",
+      "path": "/resource_3/baby/Car Baby",
+      "title": {
+        "EN": "Enchanting Baby",
+        "ZH": "迷人宝宝",
+        "ZH_HK": "迷人寶寶"
+      }
+    },
+    {
+      "templateIndex": 8,
+      "templateName": "baby8",
+      "path": "/resource_3/baby/baby8",
+      "title": {
+        "EN": "Baby Choir",
+        "ZH": "宝宝合唱团",
+        "ZH_HK": "寶寶合唱團"
+      }
+    },
+    {
+      "templateIndex": 9,
+      "templateName": "baby9",
+      "path": "/resource_3/baby/baby9",
+      "title": {
+        "EN": "Angelic Smile",
+        "ZH": "天使微笑",
+        "ZH_HK": "天使微笑"
+      }
+    },
+    {
+      "templateIndex": 10,
+      "templateName": "baby10",
+      "path": "/resource_3/baby/baby10",
+      "title": {
+        "EN": "Baby Bubbles",
+        "ZH": "婴儿泡泡",
+        "ZH_HK": "嬰兒泡泡"
+      }
+    },
+    {
+      "templateIndex": 11,
+      "templateName": "baby11",
+      "path": "/resource_3/baby/baby11",
+      "title": {
+        "EN": "Baby Wonderland",
+        "ZH": "宝贝仙境",
+        "ZH_HK": "寶貝仙境"
+      }
+    },
+    {
+      "templateIndex": 12,
+      "templateName": "baby12",
+      "path": "/resource_3/baby/baby12",
+      "title": {
+        "EN": "Baby Magic",
+        "ZH": "魔法宝贝",
+        "ZH_HK": "魔法寶貝"
+      }
+    },
+    {
+      "templateIndex": 13,
+      "templateName": "baby13",
+      "path": "/resource_3/baby/baby13",
+      "title": {
+        "EN": "Baby Adventures",
+        "ZH": "宝宝冒险",
+        "ZH_HK": "寶寶冒險"
+      }
+    },
+    {
+      "templateIndex": 14,
+      "templateName": "baby14",
+      "path": "/resource_3/baby/baby14",
+      "title": {
+        "EN": "Darling Baby",
+        "ZH": "亲爱宝贝",
+        "ZH_HK": "親愛寶貝"
+      }
+    },
+    {
+      "templateIndex": 15,
+      "templateName": "baby15",
+      "path": "/resource_3/baby/baby15",
+      "title": {
+        "EN": "Baby Snuggles",
+        "ZH": "婴儿依偎",
+        "ZH_HK": "嬰兒依偎"
+      }
+    },
+    {
+      "templateIndex": 16,
+      "templateName": "baby16",
+      "path": "/resource_3/baby/baby16",
+      "title": {
+        "EN": "Baby Days",
+        "ZH": "婴儿日",
+        "ZH_HK": "嬰兒日"
+      }
+    },
+    {
+      "templateIndex": 17,
+      "templateName": "baby17",
+      "path": "/resource_3/baby/baby17",
+      "title": {
+        "EN": "Baby Shower",
+        "ZH": "宝宝浴",
+        "ZH_HK": "寶寶浴"
+      }
+    },
+    {
+      "templateIndex": 18,
+      "templateName": "baby18",
+      "path": "/resource_3/baby/baby18",
+      "title": {
+        "EN": "Baby Laughs",
+        "ZH": "宝宝笑了",
+        "ZH_HK": "寶寶笑了"
+      }
+    },
+    {
+      "templateIndex": 19,
+      "templateName": "baby19",
+      "path": "/resource_3/baby/baby19",
+      "title": {
+        "EN": "Bright Baby",
+        "ZH": "闪亮宝贝",
+        "ZH_HK": "閃亮寶貝"
+      }
+    },
+    {
+      "templateIndex": 20,
+      "templateName": "baby20",
+      "path": "/resource_3/baby/baby20",
+      "title": {
+        "EN": "Baby Dream",
+        "ZH": "宝宝梦",
+        "ZH_HK": "寶寶夢"
+      }
+    },
+    {
+      "templateIndex": 21,
+      "templateName": "baby21",
+      "path": "/resource_3/baby/baby21",
+      "title": {
+        "EN": "Plane Baby",
+        "ZH": "飞行宝宝",
+        "ZH_HK": "飛行寶寶"
+      }
+    }
+  ],
+  "holiday": [
+    {
+      "templateIndex": 0,
+      "templateName": "holiday1",
+      "path": "/resource_3/holiday/MerryChristmas",
+      "title": {
+        "EN": "Jolly Christmas",
+        "ZH": "圣诞节愉快",
+        "ZH_HK": "耶誕節愉快"
+      }
+    },
+    {
+      "templateIndex": 1,
+      "templateName": "holiday2",
+      "path": "/resource_3/holiday/Christmas Santa",
+      "title": {
+        "EN": "Saint Nick",
+        "ZH": "圣诞老人",
+        "ZH_HK": "聖誕老人"
+      }
+    },
+    {
+      "templateIndex": 2,
+      "templateName": "holiday3",
+      "path": "/resource_3/holiday/Christmas hat",
+      "title": {
+        "EN": "Santa Hat",
+        "ZH": "圣诞帽",
+        "ZH_HK": "聖誕帽"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "holiday4",
+      "path": "/resource_3/holiday/Helloween night",
+      "title": {
+        "EN": "Halloween Gathering",
+        "ZH": "万圣节聚会",
+        "ZH_HK": "萬聖節聚會"
+      }
+    },
+    {
+      "templateIndex": 4,
+      "templateName": "holiday5",
+      "path": "/resource_3/holiday/Happy halloween",
+      "title": {
+        "EN": "Halloween Hope",
+        "ZH": "万圣节希冀",
+        "ZH_HK": "萬聖節希冀"
+      }
+    },
+    {
+      "templateIndex": 5,
+      "templateName": "holiday6",
+      "path": "/resource_3/holiday/Newyear wish",
+      "title": {
+        "EN": "New Year Blessing",
+        "ZH": "新年祝愿",
+        "ZH_HK": "新年祝願"
+      }
+    },
+    {
+      "templateIndex": 6,
+      "templateName": "holiday7",
+      "path": "/resource_3/holiday/New year party",
+      "title": {
+        "EN": "New Year Bash",
+        "ZH": "新年派对",
+        "ZH_HK": "新年派對"
+      }
+    },
+    {
+      "templateIndex": 7,
+      "templateName": "holiday8",
+      "path": "/resource_3/holiday/Newyear night",
+      "title": {
+        "EN": "New Year Midnight",
+        "ZH": "新年午夜",
+        "ZH_HK": "新年午夜"
+      }
+    },
+    {
+      "templateIndex": 8,
+      "templateName": "holiday9",
+      "path": "/resource_3/holiday/NewYearStar",
+      "title": {
+        "EN": "New Year Shining",
+        "ZH": "闪亮新年",
+        "ZH_HK": "閃亮新年"
+      }
+    },
+    {
+      "templateIndex": 9,
+      "templateName": "holiday10",
+      "path": "/resource_3/holiday/Summertime",
+      "title": {
+        "EN": "Hot Summer",
+        "ZH": "火热夏天",
+        "ZH_HK": "火熱夏天"
+      }
+    },
+    {
+      "templateIndex": 10,
+      "templateName": "holiday11",
+      "path": "/resource_3/holiday/Hello winter",
+      "title": {
+        "EN": "Winter Salutation",
+        "ZH": "致以冬天",
+        "ZH_HK": "致以冬天"
+      }
+    },
+    {
+      "templateIndex": 11,
+      "templateName": "holiday12",
+      "path": "/resource_3/holiday/Winter time",
+      "title": {
+        "EN": "Cold Winter",
+        "ZH": "冷酷冬日",
+        "ZH_HK": "冷酷冬日"
+      }
+    },
+    {
+      "templateIndex": 12,
+      "templateName": "holiday13",
+      "path": "/resource_3/holiday/Graduation season",
+      "title": {
+        "EN": "Graduation",
+        "ZH": "毕业庆贺",
+        "ZH_HK": "畢業慶賀"
+      }
+    },
+    {
+      "templateIndex": 13,
+      "templateName": "holiday14",
+      "path": "/resource_3/holiday/Father day",
+      "title": {
+        "EN": "Best Father",
+        "ZH": "最好的父亲",
+        "ZH_HK": "最好的父親"
+      }
+    },
+    {
+      "templateIndex": 15,
+      "templateName": "holiday15",
+      "path": "/resource_3/holiday/Carnival Halloween",
+      "title": {
+        "EN": "Halloween Mask",
+        "ZH": "万圣节面具",
+        "ZH_HK": "萬聖節面具"
+      }
+    },
+    {
+      "templateIndex": 16,
+      "templateName": "holiday16",
+      "path": "/resource_3/holiday/Halloween Party",
+      "title": {
+        "EN": "Thanksgiving Celebration",
+        "ZH": "庆祝万圣节",
+        "ZH_HK": "慶祝萬聖節"
+      }
+    },
+    {
+      "templateIndex": 17,
+      "templateName": "holiday17",
+      "path": "/resource_3/holiday/Halloween Pumpkin",
+      "title": {
+        "EN": "Spider Halloween",
+        "ZH": "玩乐万圣节",
+        "ZH_HK": "玩樂萬聖節"
+      }
+    },
+    {
+      "templateIndex": 18,
+      "templateName": "holiday18",
+      "path": "/resource_3/holiday/Ghost Halloween",
+      "title": {
+        "EN": "Monster Halloween",
+        "ZH": "万圣节鬼怪",
+        "ZH_HK": "萬聖節鬼怪"
+      }
+    },
+    {
+      "templateIndex": 19,
+      "templateName": "holiday19",
+      "path": "/resource_3/holiday/Halloween Time",
+      "title": {
+        "EN": "Time For Halloween",
+        "ZH": "万圣节时间",
+        "ZH_HK": "萬聖節時間"
+      }
+    },
+    {
+      "templateIndex": 20,
+      "templateName": "holiday20",
+      "path": "/resource_3/holiday/Celebrate Halloween",
+      "title": {
+        "EN": "Halloween Together",
+        "ZH": "共度万圣节",
+        "ZH_HK": "共度萬聖節"
+      }
+    },
+    {
+      "templateIndex": 21,
+      "templateName": "holiday21",
+      "path": "/resource_3/holiday/Halloween Card",
+      "title": {
+        "EN": "Halloween Note",
+        "ZH": "万圣节笔记",
+        "ZH_HK": "萬聖節筆記"
+      }
+    },
+    {
+      "templateIndex": 22,
+      "templateName": "holiday22",
+      "path": "/resource_3/holiday/Hello halloween",
+      "title": {
+        "EN": "Halloween Howdy",
+        "ZH": "万圣节问候",
+        "ZH_HK": "萬聖節問候"
+      }
+    },
+    {
+      "templateIndex": 23,
+      "templateName": "holiday23",
+      "path": "/resource_3/holiday/Thanksgiving Card",
+      "title": {
+        "EN": "Thanksgiving Note",
+        "ZH": "感恩节笔记",
+        "ZH_HK": "感恩節筆記"
+      }
+    },
+    {
+      "templateIndex": 24,
+      "templateName": "holiday24",
+      "path": "/resource_3/holiday/Thanksgiving Night",
+      "title": {
+        "EN": "Thanksgiving Evening",
+        "ZH": "感恩节之晚",
+        "ZH_HK": "感恩節之晚"
+      }
+    },
+    {
+      "templateIndex": 25,
+      "templateName": "holiday25",
+      "path": "/resource_3/holiday/Carnival Thanksgiving",
+      "title": {
+        "EN": "Carnival Of Thanks",
+        "ZH": "感恩节狂欢",
+        "ZH_HK": "感恩節狂歡"
+      }
+    },
+    {
+      "templateIndex": 26,
+      "templateName": "holiday26",
+      "path": "/resource_3/holiday/Thanksgiving Party",
+      "title": {
+        "EN": "Thanksgiving Celebration",
+        "ZH": "庆祝感恩节",
+        "ZH_HK": "慶祝感恩節"
+      }
+    },
+    {
+      "templateIndex": 27,
+      "templateName": "holiday27",
+      "path": "/resource_3/holiday/Thanksgiving Time",
+      "title": {
+        "EN": "Thanksgiving Period",
+        "ZH": "感恩节时期",
+        "ZH_HK": "感恩節時期"
+      }
+    },
+    {
+      "templateIndex": 28,
+      "templateName": "holiday28",
+      "path": "/resource_3/holiday/Thanksgiving Coming",
+      "title": {
+        "EN": "Thanksgiving Approaching",
+        "ZH": "感恩节将至",
+        "ZH_HK": "感恩節將至"
+      }
+    },
+    {
+      "templateIndex": 29,
+      "templateName": "holiday29",
+      "path": "/resource_3/holiday/Happy Thanksgiving",
+      "title": {
+        "EN": "Thanksgiving Blessings",
+        "ZH": "感恩节祝福",
+        "ZH_HK": "感恩節祝福"
+      }
+    },
+    {
+      "templateIndex": 30,
+      "templateName": "holiday30",
+      "path": "/resource_3/holiday/Celebrate Thanksgiving",
+      "title": {
+        "EN": "Thanksgiving Together",
+        "ZH": "共度感恩节",
+        "ZH_HK": "共度感恩節"
+      }
+    },
+    {
+      "templateIndex": 31,
+      "templateName": "holiday31",
+      "path": "/resource_3/holiday/Thanksgiving Day",
+      "title": {
+        "EN": "Happy Thanksgiving",
+        "ZH": "欢度感恩节",
+        "ZH_HK": "歡度感恩節"
+      }
+    },
+    {
+      "templateIndex": 32,
+      "templateName": "holiday32",
+      "path": "/resource_3/holiday/Hello Thanksgiving",
+      "title": {
+        "EN": "Thanksgiving Howdy",
+        "ZH": "问候感恩节",
+        "ZH_HK": "問候感恩節"
+      }
+    },
+    {
+      "templateIndex": 33,
+      "templateName": "holiday33",
+      "path": "/resource_3/holiday/Welcome Thanksgiving",
+      "title": {
+        "EN": "Thanksgiving Now",
+        "ZH": "感恩节到了",
+        "ZH_HK": "感恩節到了"
+      }
+    },
+    {
+      "templateIndex": 34,
+      "templateName": "motherday0",
+      "path": "/resource_3/holiday/motherday0",
+      "title": {
+        "EN": "Love You Mother",
+        "ZH": "我爱你妈妈",
+        "ZH_HK": "我愛你媽媽"
+      }
+    },
+    {
+      "templateIndex": 35,
+      "templateName": "motherday1",
+      "path": "/resource_3/holiday/motherday1",
+      "title": {
+        "EN": "Mom\u0027s Day",
+        "ZH": "最棒的母亲节",
+        "ZH_HK": "最棒的母親節"
+      }
+    },
+    {
+      "templateIndex": 36,
+      "templateName": "motherday2",
+      "path": "/resource_3/holiday/motherday2",
+      "title": {
+        "EN": "Adored Mom",
+        "ZH": "爱戴的妈妈",
+        "ZH_HK": "愛戴的媽媽"
+      }
+    },
+    {
+      "templateIndex": 37,
+      "templateName": "motherday3",
+      "path": "/resource_3/holiday/motherday3",
+      "title": {
+        "EN": "Thankful For Mom",
+        "ZH": "感谢母亲节",
+        "ZH_HK": "感謝母親節"
+      }
+    },
+    {
+      "templateIndex": 38,
+      "templateName": "motherday4",
+      "path": "/resource_3/holiday/motherday4",
+      "title": {
+        "EN": "Stunning Mom",
+        "ZH": "惊艳的妈妈",
+        "ZH_HK": "驚豔的媽媽"
+      }
+    },
+    {
+      "templateIndex": 39,
+      "templateName": "motherday5",
+      "path": "/resource_3/holiday/motherday5",
+      "title": {
+        "EN": "Mom, My Hero",
+        "ZH": "英雄妈咪",
+        "ZH_HK": "英雄媽咪"
+      }
+    },
+    {
+      "templateIndex": 40,
+      "templateName": "childrenday0",
+      "path": "/resource_3/holiday/childrenday0",
+      "title": {
+        "EN": "Playful Childhood",
+        "ZH": "活泼童年",
+        "ZH_HK": "活潑童年"
+      }
+    },
+    {
+      "templateIndex": 41,
+      "templateName": "childrenday1",
+      "path": "/resource_3/holiday/childrenday1",
+      "title": {
+        "EN": "Happy Dream",
+        "ZH": "开心梦想",
+        "ZH_HK": "開心夢想"
+      }
+    },
+    {
+      "templateIndex": 42,
+      "templateName": "childrenday2",
+      "path": "/resource_3/holiday/childrenday2",
+      "title": {
+        "EN": "Children\u0027s Day Imminent",
+        "ZH": "儿童节来临",
+        "ZH_HK": "兒童節來臨"
+      }
+    },
+    {
+      "templateIndex": 43,
+      "templateName": "childrenday3",
+      "path": "/resource_3/holiday/childrenday3",
+      "title": {
+        "EN": "Pleasant Children\u0027s Day",
+        "ZH": "愉悦儿童节",
+        "ZH_HK": "愉悅兒童節"
+      }
+    },
+    {
+      "templateIndex": 44,
+      "templateName": "childrenday4",
+      "path": "/resource_3/holiday/childrenday4",
+      "title": {
+        "EN": "Wonderful Childhood",
+        "ZH": "完美童年",
+        "ZH_HK": "完美童年"
+      }
+    },
+    {
+      "templateIndex": 45,
+      "templateName": "teacherday3",
+      "path": "/resource_3/holiday/teacherday3",
+      "title": {
+        "EN": "Teachers' Day",
+        "ZH": "教师节",
+        "ZH_HK": "教師節"
+      }
+    },
+    {
+      "templateIndex": 46,
+      "templateName": "teacherday4",
+      "path": "/resource_3/holiday/teacherday4",
+      "title": {
+        "EN": "Teacher's Day moments",
+        "ZH": "教师节瞬间",
+        "ZH_HK": "教師節瞬間"
+      }
+    },
+    {
+      "templateIndex": 47,
+      "templateName": "teacherday5",
+      "path": "/resource_3/holiday/teacherday5",
+      "title": {
+        "EN": "To the teacher",
+        "ZH": "致教师",
+        "ZH_HK": "致教師"
+      }
+    },
+    {
+      "templateIndex": 48,
+      "templateName": "teacherday6",
+      "path": "/resource_3/holiday/teacherday6",
+      "title": {
+        "EN": "Teacher's Day greetings",
+        "ZH": "教师节祝福",
+        "ZH_HK": "教師節祝福"
+      }
+    },
+    {
+      "templateIndex": 49,
+      "templateName": "teacherday11",
+      "path": "/resource_3/holiday/teacherday11",
+      "title": {
+        "EN": "Teacher's Day activities",
+        "ZH": "教师节活动",
+        "ZH_HK": "教師節活動"
+      }
+    },
+    {
+      "templateIndex": 50,
+      "templateName": "halloween0",
+      "path": "/resource_3/holiday/halloween0",
+      "title": {
+        "EN": "Trick Halloween",
+        "ZH": "捣乱万圣节",
+        "ZH_HK": "搗亂萬聖節"
+      }
+    },
+    {
+      "templateIndex": 51,
+      "templateName": "halloween1",
+      "path": "/resource_3/holiday/halloween1",
+      "title": {
+        "EN": "Party Of Halloween",
+        "ZH": "万圣节晚会",
+        "ZH_HK": "萬聖節晚會"
+      }
+    },
+    {
+      "templateIndex": 52,
+      "templateName": "halloween2",
+      "path": "/resource_3/holiday/halloween2",
+      "title": {
+        "EN": "Costume Halloween",
+        "ZH": "万圣节装扮",
+        "ZH_HK": "萬聖節裝扮"
+      }
+    },
+    {
+      "templateIndex": 53,
+      "templateName": "halloween3",
+      "path": "/resource_3/holiday/halloween3",
+      "title": {
+        "EN": "Halloween Candy",
+        "ZH": "万圣节糖果",
+        "ZH_HK": "萬聖節糖果"
+      }
+    },
+    {
+      "templateIndex": 54,
+      "templateName": "halloween4",
+      "path": "/resource_3/holiday/halloween4",
+      "title": {
+        "EN": "Halloween Moment",
+        "ZH": "万圣节时刻",
+        "ZH_HK": "萬聖節時刻"
+      }
+    },
+    {
+      "templateIndex": 55,
+      "templateName": "halloween5",
+      "path": "/resource_3/holiday/halloween5",
+      "title": {
+        "EN": "Halloween Parade",
+        "ZH": "万圣节游行",
+        "ZH_HK": "萬聖節遊行"
+      }
+    },
+    {
+      "templateIndex": 56,
+      "templateName": "halloween6",
+      "path": "/resource_3/holiday/halloween6",
+      "title": {
+        "EN": "Halloween Greeting",
+        "ZH": "万圣节问候",
+        "ZH_HK": "萬聖節問候"
+      }
+    },
+    {
+      "templateIndex": 57,
+      "templateName": "halloween7",
+      "path": "/resource_3/holiday/halloween7",
+      "title": {
+        "EN": "Halloween Welcome",
+        "ZH": "欢迎万圣节",
+        "ZH_HK": "歡迎萬聖節"
+      }
+    },
+    {
+      "templateIndex": 58,
+      "templateName": "halloween8",
+      "path": "/resource_3/holiday/halloween8",
+      "title": {
+        "EN": "Halloween Party",
+        "ZH": "万圣节聚会",
+        "ZH_HK": "萬聖節聚會"
+      }
+    },
+    {
+      "templateIndex": 59,
+      "templateName": "halloween9",
+      "path": "/resource_3/holiday/halloween9",
+      "title": {
+        "EN": "Horror Halloween",
+        "ZH": "恐怖万圣节",
+        "ZH_HK": "恐怖萬聖節"
+      }
+    },
+    {
+      "templateIndex": 60,
+      "templateName": "halloween10",
+      "path": "/resource_3/holiday/halloween10",
+      "title": {
+        "EN": "Halloween Carnival",
+        "ZH": "万圣节狂欢",
+        "ZH_HK": "萬聖節狂歡"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "halloween11",
+      "path": "/resource_3/holiday/halloween11",
+      "title": {
+        "EN": "Frightful Halloween",
+        "ZH": "惊悚万圣节",
+        "ZH_HK": "恐怖萬聖節"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "halloween12",
+      "path": "/resource_3/holiday/halloween12",
+      "title": {
+        "EN": "Haunted House",
+        "ZH": "万圣节鬼屋",
+        "ZH_HK": "萬聖節鬼屋"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "halloween13",
+      "path": "/resource_3/holiday/halloween13",
+      "title": {
+        "EN": "Halloween Market",
+        "ZH": "万圣节集市",
+        "ZH_HK": "萬聖節市集"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "halloween14",
+      "path": "/resource_3/holiday/halloween14",
+      "title": {
+        "EN": "Pumpkin Lantern",
+        "ZH": "南瓜灯节",
+        "ZH_HK": "南瓜燈節"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "halloween15",
+      "path": "/resource_3/holiday/halloween15",
+      "title": {
+        "EN": "Halloween Bonfire",
+        "ZH": "万圣节篝火",
+        "ZH_HK": "萬聖節篝火"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "halloween16",
+      "path": "/resource_3/holiday/halloween16",
+      "title": {
+        "EN": "Magical Halloween",
+        "ZH": "魔法万圣节",
+        "ZH_HK": "魔法萬聖節"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "halloween17",
+      "path": "/resource_3/holiday/halloween17",
+      "title": {
+        "EN": "Dark Halloween",
+        "ZH": "暗黑万圣节",
+        "ZH_HK": "黑暗萬聖節"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "halloween18",
+      "path": "/resource_3/holiday/halloween18",
+      "title": {
+        "EN": "Halloween Treasures",
+        "ZH": "万圣节寻宝",
+        "ZH_HK": "萬聖節尋寶"
+      }
+    },
+    {
+      "templateIndex": 61,
+      "templateName": "womenday0",
+      "path": "/resource_3/holiday/womenday0",
+      "title": {
+        "EN": "Happy 8 March",
+        "ZH": "三八妇女节",
+        "ZH_HK": "三八婦女節"
+      }
+    },
+    {
+      "templateIndex": 62,
+      "templateName": "womenday1",
+      "path": "/resource_3/holiday/womenday1",
+      "title": {
+        "EN": "World Women's Day",
+        "ZH": "国际妇女节",
+        "ZH_HK": "國際婦女節"
+      }
+    },
+    {
+      "templateIndex": 63,
+      "templateName": "womenday2",
+      "path": "/resource_3/holiday/womenday2",
+      "title": {
+        "EN": "Women Unite",
+        "ZH": "女性团结",
+        "ZH_HK": "女性團結"
+      }
+    },
+    {
+      "templateIndex": 64,
+      "templateName": "womenday3",
+      "path": "/resource_3/holiday/womenday3",
+      "title": {
+        "EN": "Women Rising",
+        "ZH": "女性崛起",
+        "ZH_HK": "女性崛起"
+      }
+    },
+    {
+      "templateIndex": 65,
+      "templateName": "womenday4",
+      "path": "/resource_3/holiday/womenday4",
+      "title": {
+        "EN": "Shine Women",
+        "ZH": "闪耀女性",
+        "ZH_HK": "閃耀女性"
+      }
+    },
+    {
+      "templateIndex": 66,
+      "templateName": "holi13",
+      "path": "/resource_3/holiday/holi13",
+      "title": {
+        "EN": "Holi Delicacies",
+        "ZH": "洒红节美食",
+        "ZH_HK": "灑紅節美食"
+      }
+    },
+    {
+      "templateIndex": 67,
+      "templateName": "holi14",
+      "path": "/resource_3/holiday/holi14",
+      "title": {
+        "EN": "Indian Holi",
+        "ZH": "印度洒红节",
+        "ZH_HK": "印度灑紅節"
+      }
+    },
+    {
+      "templateIndex": 68,
+      "templateName": "holi15",
+      "path": "/resource_3/holiday/holi15",
+      "title": {
+        "EN": "Holi Festival",
+        "ZH": "洒红节",
+        "ZH_HK": "灑紅節"
+      }
+    },
+    {
+      "templateIndex": 69,
+      "templateName": "holi16",
+      "path": "/resource_3/holiday/holi16",
+      "title": {
+        "EN": "Holi Revelry",
+        "ZH": "洒红节狂欢",
+        "ZH_HK": "灑紅節狂歡"
+      }
+    },
+    {
+      "templateIndex": 70,
+      "templateName": "easter0",
+      "path": "/resource_3/holiday/easter0",
+      "title": {
+        "EN": "Happy Easter",
+        "ZH": "复活节快乐",
+        "ZH_HK": "復活節快樂"
+      }
+    },
+    {
+      "templateIndex": 71,
+      "templateName": "easter1",
+      "path": "/resource_3/holiday/easter1",
+      "title": {
+        "EN": "Easter Celebration",
+        "ZH": "复活节庆祝",
+        "ZH_HK": "復活節慶祝"
+      }
+    },
+    {
+      "templateIndex": 72,
+      "templateName": "easter2",
+      "path": "/resource_3/holiday/easter2",
+      "title": {
+        "EN": "Easter Tradition",
+        "ZH": "复活节传统",
+        "ZH_HK": "復活節傳統"
+      }
+    },
+    {
+      "templateIndex": 73,
+      "templateName": "easter3",
+      "path": "/resource_3/holiday/easter3",
+      "title": {
+        "EN": "Easter Wishes",
+        "ZH": "复活节祝福",
+        "ZH_HK": "復活節祝福"
+      }
+    },
+    {
+      "templateIndex": 74,
+      "templateName": "easter4",
+      "path": "/resource_3/holiday/easter4",
+      "title": {
+        "EN": "Easter Lily",
+        "ZH": "复活节百合",
+        "ZH_HK": "復活節百合"
+      }
+    },
+    {
+      "templateIndex": 75,
+      "templateName": "easter5",
+      "path": "/resource_3/holiday/easter5",
+      "title": {
+        "EN": "Easter Greetings",
+        "ZH": "复活节问候",
+        "ZH_HK": "復活節問候"
+      }
+    },
+    {
+      "templateIndex": 76,
+      "templateName": "easter6",
+      "path": "/resource_3/holiday/easter6",
+      "title": {
+        "EN": "Easter Egg",
+        "ZH": "复活节彩蛋",
+        "ZH_HK": "復活節彩蛋"
+      }
+    },
+    {
+      "templateIndex": 77,
+      "templateName": "motherday6",
+      "path": "/resource_3/holiday/motherday6",
+      "title": {
+        "EN": "Mother\u0027s Pride",
+        "ZH": "母亲的骄傲",
+        "ZH_HK": "母親的驕傲"
+      }
+    },
+    {
+      "templateIndex": 78,
+      "templateName": "motherday7",
+      "path": "/resource_3/holiday/motherday7",
+      "title": {
+        "EN": "Mom‘s Album",
+        "ZH": "妈妈的相册",
+        "ZH_HK": "媽媽的相簿"
+      }
+    },
+    {
+      "templateIndex": 79,
+      "templateName": "motherday8",
+      "path": "/resource_3/holiday/motherday8",
+      "title": {
+        "EN": "Love You Mommy",
+        "ZH": "妈妈，我爱你",
+        "ZH_HK": "媽媽，我愛你"
+      }
+    },
+    {
+      "templateIndex": 80,
+      "templateName": "motherday9",
+      "path": "/resource_3/holiday/motherday9",
+      "title": {
+        "EN": "Happy Mothers\u0027 Day",
+        "ZH": "快乐母亲节",
+        "ZH_HK": "快樂母親節"
+      }
+    },
+    {
+      "templateIndex": 81,
+      "templateName": "motherday10",
+      "path": "/resource_3/holiday/motherday10",
+      "title": {
+        "EN": "Dearly Loved Mom",
+        "ZH": "深爱的妈妈",
+        "ZH_HK": "深愛的媽媽"
+      }
+    },
+    {
+      "templateIndex": 82,
+      "templateName": "motherday11",
+      "path": "/resource_3/holiday/motherday11",
+      "title": {
+        "EN": "Mom\u0027s Warmth",
+        "ZH": "妈妈的温暖",
+        "ZH_HK": "媽媽的溫暖"
+      }
+    },
+    {
+      "templateIndex": 83,
+      "templateName": "motherday12",
+      "path": "/resource_3/holiday/motherday12",
+      "title": {
+        "EN": "Lovely Mom",
+        "ZH": "可爱的妈妈",
+        "ZH_HK": "可愛的媽媽"
+      }
+    },
+    {
+      "templateIndex": 84,
+      "templateName": "motherday13",
+      "path": "/resource_3/holiday/motherday13",
+      "title": {
+        "EN": "Greatest Mom",
+        "ZH": "伟大的妈妈",
+        "ZH_HK": "偉大的媽媽"
+      }
+    },
+    {
+      "templateIndex": 85,
+      "templateName": "motherday14",
+      "path": "/resource_3/holiday/motherday14",
+      "title": {
+        "EN": "Thanksgiving Mom",
+        "ZH": "感恩母亲",
+        "ZH_HK": "感恩母親"
+      }
+    },
+    {
+      "templateIndex": 86,
+      "templateName": "motherday15",
+      "path": "/resource_3/holiday/motherday15",
+      "title": {
+        "EN": "Mother\u0027s Love",
+        "ZH": "母亲的爱",
+        "ZH_HK": "母親的愛"
+      }
+    },
+    {
+      "templateIndex": 87,
+      "templateName": "motherday16",
+      "path": "/resource_3/holiday/motherday16",
+      "title": {
+        "EN": "Mom\u0027s Flower",
+        "ZH": "妈妈的鲜花",
+        "ZH_HK": "媽媽的花"
+      }
+    },
+    {
+      "templateIndex": 88,
+      "templateName": "motherday17",
+      "path": "/resource_3/holiday/motherday17",
+      "title": {
+        "EN": "Mom\u0027s Hug",
+        "ZH": "妈妈的拥抱",
+        "ZH_HK": "媽媽的擁抱"
+      }
+    },
+    {
+      "templateIndex": 89,
+      "templateName": "motherday18",
+      "path": "/resource_3/holiday/motherday18",
+      "title": {
+        "EN": "Grateful For Mom",
+        "ZH": "感激母亲节",
+        "ZH_HK": "感激母親節"
+      }
+    },
+    {
+      "templateIndex": 90,
+      "templateName": "motherday19",
+      "path": "/resource_3/holiday/motherday19",
+      "title": {
+        "EN": "Mom\u0027s Joy",
+        "ZH": "妈妈的喜悦",
+        "ZH_HK": "媽媽的喜悅"
+      }
+    },
+    {
+      "templateIndex": 91,
+      "templateName": "motherday20",
+      "path": "/resource_3/holiday/motherday20",
+      "title": {
+        "EN": "Mother\u0027s Care",
+        "ZH": "母亲的关怀",
+        "ZH_HK": "母親的關懷"
+      }
+    },
+    {
+      "templateIndex": 92,
+      "templateName": "motherday21",
+      "path": "/resource_3/holiday/motherday21",
+      "title": {
+        "EN": "Mom\u0027s Heart",
+        "ZH": "妈妈的心",
+        "ZH_HK": "媽媽的心"
+      }
+    },
+    {
+      "templateIndex": 93,
+      "templateName": "motherday22",
+      "path": "/resource_3/holiday/motherday22",
+      "title": {
+        "EN": "Mom\u0027s Smile",
+        "ZH": "妈妈的微笑",
+        "ZH_HK": "媽媽的微笑"
+      }
+    },
+    {
+      "templateIndex": 94,
+      "templateName": "motherday23",
+      "path": "/resource_3/holiday/motherday23",
+      "title": {
+        "EN": "Radiant Mom",
+        "ZH": "灿烂的妈妈",
+        "ZH_HK": "燦爛的媽媽"
+      }
+    },
+    {
+      "templateIndex": 95,
+      "templateName": "motherday24",
+      "path": "/resource_3/holiday/motherday24",
+      "title": {
+        "EN": "The Best Mom",
+        "ZH": "最棒的妈妈",
+        "ZH_HK": "最棒的媽媽"
+      }
+    },
+    {
+      "templateIndex": 96,
+      "templateName": "motherday25",
+      "path": "/resource_3/holiday/motherday25",
+      "title": {
+        "EN": "Loving Kindness",
+        "ZH": "慈爱",
+        "ZH_HK": "慈愛"
+      }
+    },
+    {
+      "templateIndex": 97,
+      "templateName": "motherday26",
+      "path": "/resource_3/holiday/motherday26",
+      "title": {
+        "EN": "Infinite Love",
+        "ZH": "无限的爱",
+        "ZH_HK": "無限的愛"
+      }
+    },
+    {
+      "templateIndex": 98,
+      "templateName": "motherday27",
+      "path": "/resource_3/holiday/motherday27",
+      "title": {
+        "EN": "Selfless Sacrifice",
+        "ZH": "无私牺牲",
+        "ZH_HK": "無私犧牲"
+      }
+    },
+    {
+      "templateIndex": 99,
+      "templateName": "childrenday6",
+      "path": "/resource_3/holiday/childrenday6",
+      "title": {
+        "EN": "Dreamy Days",
+        "ZH": "梦幻时光",
+        "ZH_HK": "夢幻時光"
+      }
+    },
+    {
+      "templateIndex": 100,
+      "templateName": "childrenday7",
+      "path": "/resource_3/holiday/childrenday7",
+      "title": {
+        "EN": "Childhood Bliss",
+        "ZH": "童年幸福",
+        "ZH_HK": "童年幸福"
+      }
+    },
+    {
+      "templateIndex": 101,
+      "templateName": "childrenday8",
+      "path": "/resource_3/holiday/childrenday8",
+      "title": {
+        "EN": "Sweet Memories",
+        "ZH": "甜蜜回忆",
+        "ZH_HK": "甜蜜回憶"
+      }
+    },
+    {
+      "templateIndex": 102,
+      "templateName": "childrenday9",
+      "path": "/resource_3/holiday/childrenday9",
+      "title": {
+        "EN": "Little Heroes",
+        "ZH": "小小英雄",
+        "ZH_HK": "小小英雄"
+      }
+    },
+    {
+      "templateIndex": 103,
+      "templateName": "childrenday10",
+      "path": "/resource_3/holiday/childrenday10",
+      "title": {
+        "EN": "Kids\u0027 Magic",
+        "ZH": "儿童魔法",
+        "ZH_HK": "兒童魔法"
+      }
+    },
+    {
+      "templateIndex": 104,
+      "templateName": "childrenday11",
+      "path": "/resource_3/holiday/childrenday11",
+      "title": {
+        "EN": "Kids\u0027 Paradise",
+        "ZH": "儿童乐园",
+        "ZH_HK": "兒童樂園"
+      }
+    },
+    {
+      "templateIndex": 105,
+      "templateName": "fatherday0",
+      "path": "/resource_3/holiday/fatherday0",
+      "title": {
+        "EN": "Happy Father's Day",
+        "ZH": "父亲节快乐",
+        "ZH_HK": "父親節快樂"
+      }
+    },
+    {
+      "templateIndex": 106,
+      "templateName": "fatherday1",
+      "path": "/resource_3/holiday/fatherday1",
+      "title": {
+        "EN": "Dad's Smile",
+        "ZH": "爸爸的微笑",
+        "ZH_HK": "爸爸的微笑"
+      }
+    },
+    {
+      "templateIndex": 107,
+      "templateName": "fatherday2",
+      "path": "/resource_3/holiday/fatherday2",
+      "title": {
+        "EN": "Beloved Dad",
+        "ZH": "亲爱的爸爸",
+        "ZH_HK": "親愛的爸爸"
+      }
+    },
+    {
+      "templateIndex": 108,
+      "templateName": "fatherday3",
+      "path": "/resource_3/holiday/fatherday3",
+      "title": {
+        "EN": "Strong Dad",
+        "ZH": "坚强的爸爸",
+        "ZH_HK": "堅強的爸爸"
+      }
+    },
+    {
+      "templateIndex": 109,
+      "templateName": "fatherday4",
+      "path": "/resource_3/holiday/fatherday4",
+      "title": {
+        "EN": "Dad's Honor",
+        "ZH": "爸爸的荣誉",
+        "ZH_HK": "爸爸的榮譽"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "obon1",
+      "path": "/resource_3/holiday/obon1",
+      "title": {
+        "EN": "Obon Journey",
+        "ZH": "御盆节旅程",
+        "ZH_HK": "禦盆節旅程"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "obon2",
+      "path": "/resource_3/holiday/obon2",
+      "title": {
+        "EN": "Obon Night",
+        "ZH": "御盆节之夜",
+        "ZH_HK": "禦盆節之夜"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "obon3",
+      "path": "/resource_3/holiday/obon3",
+      "title": {
+        "EN": "Obon Mukaebi",
+        "ZH": "御盆节迎火",
+        "ZH_HK": "禦盆節迎火"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "obon4",
+      "path": "/resource_3/holiday/obon4",
+      "title": {
+        "EN": "Obon Greeting",
+        "ZH": "御盆节团聚",
+        "ZH_HK": "禦盆節團聚"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "obon5",
+      "path": "/resource_3/holiday/obon5",
+      "title": {
+        "EN": "Ancestor Tribute",
+        "ZH": "祖先致敬",
+        "ZH_HK": "祖先致敬"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "thanksgiving1",
+      "path": "/resource_3/holiday/thanksgiving1",
+      "title": {
+        "EN": "Thanksgiving Baking",
+        "ZH": "感恩节烘焙",
+        "ZH_HK": "感恩節烘焙"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "thanksgiving2",
+      "path": "/resource_3/holiday/thanksgiving2",
+      "title": {
+        "EN": "Thanksgiving Story",
+        "ZH": "感恩节故事",
+        "ZH_HK": "感恩節故事"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "thanksgiving3",
+      "path": "/resource_3/holiday/thanksgiving3",
+      "title": {
+        "EN": "Thanksgiving Family",
+        "ZH": "感恩节家庭",
+        "ZH_HK": "感恩節家庭"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "thanksgiving4",
+      "path": "/resource_3/holiday/thanksgiving4",
+      "title": {
+        "EN": "Thanksgiving Spirit",
+        "ZH": "感恩节精神",
+        "ZH_HK": "感恩精神"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "thanksgiving5",
+      "path": "/resource_3/holiday/thanksgiving5",
+      "title": {
+        "EN": "Thanksgiving Surprise",
+        "ZH": "感恩节惊喜",
+        "ZH_HK": "感恩節驚喜"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "thanksgiving6",
+      "path": "/resource_3/holiday/thanksgiving6",
+      "title": {
+        "EN": "Thanksgiving Meal",
+        "ZH": "感恩节大餐",
+        "ZH_HK": "感恩節大餐"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "thanksgiving7",
+      "path": "/resource_3/holiday/thanksgiving7",
+      "title": {
+        "EN": "Thanksgiving Blessings",
+        "ZH": "感恩节祝福",
+        "ZH_HK": "感恩節祝福"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "thanksgiving8",
+      "path": "/resource_3/holiday/thanksgiving8",
+      "title": {
+        "EN": "Thanksgiving Dessert",
+        "ZH": "感恩节甜点",
+        "ZH_HK": "感恩節甜點"
+      }
+    }
+  ],
+  "greeting": [
+    {
+      "templateIndex": 0,
+      "templateName": "greeting1",
+      "path": "/resource_3/greeting/thanks giving",
+      "title": {
+        "EN": "Day Of Thanksgiving",
+        "ZH": "感恩节之日",
+        "ZH_HK": "感恩節之日"
+      }
+    },
+    {
+      "templateIndex": 1,
+      "templateName": "greeting2",
+      "path": "/resource_3/greeting/HBD",
+      "title": {
+        "EN": "HBD Greeting",
+        "ZH": "生日庆祝",
+        "ZH_HK": "生日慶祝"
+      }
+    },
+    {
+      "templateIndex": 2,
+      "templateName": "greeting3",
+      "path": "/resource_3/greeting/happygraduation",
+      "title": {
+        "EN": "Graduation Greeting",
+        "ZH": "毕业庆祝",
+        "ZH_HK": "畢業慶祝"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "greeting4",
+      "path": "/resource_3/greeting/congratutionrose",
+      "title": {
+        "EN": "Rose Congratulations",
+        "ZH": "玫瑰庆贺",
+        "ZH_HK": "玫瑰慶賀"
+      }
+    },
+    {
+      "templateIndex": 4,
+      "templateName": "greeting5",
+      "path": "/resource_3/greeting/congratulation tree",
+      "title": {
+        "EN": "Tree Congratulations",
+        "ZH": "树之庆贺",
+        "ZH_HK": "樹之慶賀"
+      }
+    },
+    {
+      "templateIndex": 5,
+      "templateName": "greeting6",
+      "path": "/resource_3/greeting/congratulation tree",
+      "title": {
+        "EN": "Tree Congratulations",
+        "ZH": "树之庆贺",
+        "ZH_HK": "樹之慶賀"
+      }
+    },
+    {
+      "templateIndex": 6,
+      "templateName": "greeting7",
+      "path": "/resource_3/greeting/congratulation tree",
+      "title": {
+        "EN": "Tree Congratulations",
+        "ZH": "树之庆贺",
+        "ZH_HK": "樹之慶賀"
+      }
+    },
+    {
+      "templateIndex": 7,
+      "templateName": "greeting8",
+      "path": "/resource_3/greeting/congratulation tree",
+      "title": {
+        "EN": "Tree Congratulations",
+        "ZH": "树之庆贺",
+        "ZH_HK": "樹之慶賀"
+      }
+    },
+    {
+      "templateIndex": 8,
+      "templateName": "greeting9",
+      "path": "/resource_3/greeting/congratulation tree",
+      "title": {
+        "EN": "Tree Congratulations",
+        "ZH": "树之庆贺",
+        "ZH_HK": "樹之慶賀"
+      }
+    },
+    {
+      "templateIndex": 9,
+      "templateName": "greeting10",
+      "path": "/resource_3/greeting/congratulation tree",
+      "title": {
+        "EN": "Tree Congratulations",
+        "ZH": "树之庆贺",
+        "ZH_HK": "樹之慶賀"
+      }
+    },
+    {
+      "templateIndex": 10,
+      "templateName": "greeting11",
+      "path": "/resource_3/greeting/greeting11",
+      "title": {
+        "EN": "Thanksgiving Letter",
+        "ZH": "感恩节贺信",
+        "ZH_HK": "感恩節賀信"
+      }
+    },
+    {
+      "templateIndex": 11,
+      "templateName": "greeting12",
+      "path": "/resource_3/greeting/greeting12",
+      "title": {
+        "EN": "Thanksgiving Eve",
+        "ZH": "感恩节晚夜",
+        "ZH_HK": "感恩節晚夜"
+      }
+    },
+    {
+      "templateIndex": 12,
+      "templateName": "greeting13",
+      "path": "/resource_3/greeting/greeting13",
+      "title": {
+        "EN": "Thanksgiving Festival",
+        "ZH": "感恩节庆典",
+        "ZH_HK": "感恩節慶典"
+      }
+    },
+    {
+      "templateIndex": 13,
+      "templateName": "greeting14",
+      "path": "/resource_3/greeting/greeting14",
+      "title": {
+        "EN": "Thanksgiving Gathering",
+        "ZH": "感恩节聚会",
+        "ZH_HK": "感恩節聚會"
+      }
+    },
+    {
+      "templateIndex": 14,
+      "templateName": "greeting15",
+      "path": "/resource_3/greeting/greeting15",
+      "title": {
+        "EN": "Thanksgiving Occasion",
+        "ZH": "感恩节场合",
+        "ZH_HK": "感恩節場合"
+      }
+    },
+    {
+      "templateIndex": 15,
+      "templateName": "greeting16",
+      "path": "/resource_3/greeting/greeting16",
+      "title": {
+        "EN": "Thanksgiving Soon",
+        "ZH": "感恩节临近",
+        "ZH_HK": "感恩節臨近"
+      }
+    },
+    {
+      "templateIndex": 16,
+      "templateName": "greeting17",
+      "path": "/resource_3/greeting/greeting17",
+      "title": {
+        "EN": "Cheerful Thanksgiving",
+        "ZH": "愉悦感恩节",
+        "ZH_HK": "愉悅感恩節"
+      }
+    },
+    {
+      "templateIndex": 17,
+      "templateName": "greeting18",
+      "path": "/resource_3/greeting/greeting18",
+      "title": {
+        "EN": "Celebration Of Thanksgiving",
+        "ZH": "感恩节庆祝",
+        "ZH_HK": "感恩節慶祝"
+      }
+    },
+    {
+      "templateIndex": 18,
+      "templateName": "greeting19",
+      "path": "/resource_3/greeting/greeting19",
+      "title": {
+        "EN": "National Day Of Thanksgiving",
+        "ZH": "全国感恩节",
+        "ZH_HK": "全國感恩節"
+      }
+    },
+    {
+      "templateIndex": 19,
+      "templateName": "greeting20",
+      "path": "/resource_3/greeting/greeting20",
+      "title": {
+        "EN": "Thanksgiving Salutations",
+        "ZH": "感恩节祝愿",
+        "ZH_HK": "感恩節祝願"
+      }
+    }
+  ],
+  "celebration": [
+    {
+      "templateIndex": 0,
+      "templateName": "celebration1",
+      "path": "/resource_3/celebration/easter night",
+      "title": {
+        "EN": "Easter Eve",
+        "ZH": "复活节前夜",
+        "ZH_HK": "復活節前夜"
+      }
+    },
+    {
+      "templateIndex": 1,
+      "templateName": "celebration2",
+      "path": "/resource_3/celebration/easter eggs",
+      "title": {
+        "EN": "Joyful Easter",
+        "ZH": "欢乐复活节",
+        "ZH_HK": "歡樂復活節"
+      }
+    },
+    {
+      "templateIndex": 2,
+      "templateName": "celebration3",
+      "path": "/resource_3/celebration/03_HappyHoli",
+      "title": {
+        "EN": "Cheerful  Holi",
+        "ZH": "欢快洒红节",
+        "ZH_HK": "歡快灑紅節"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "celebration4",
+      "path": "/resource_3/celebration/04_ColorHoli",
+      "title": {
+        "EN": "Bright Holi",
+        "ZH": "鲜艳洒红节",
+        "ZH_HK": "鮮豔灑紅節"
+      }
+    },
+    {
+      "templateIndex": 4,
+      "templateName": "celebration5",
+      "path": "/resource_3/celebration/05_HappyDiwali",
+      "title": {
+        "EN": "Pleasant Diwali",
+        "ZH": "愉悦排灯节",
+        "ZH_HK": "愉悅排燈節"
+      }
+    },
+    {
+      "templateIndex": 5,
+      "templateName": "celebration6",
+      "path": "/resource_3/celebration/06_RamadanKareen",
+      "title": {
+        "EN": "Blessed Ramadan",
+        "ZH": "祝福斋月",
+        "ZH_HK": "祝福齋月"
+      }
+    },
+    {
+      "templateIndex": 6,
+      "templateName": "celebration7",
+      "path": "/resource_3/celebration/07_RakshaBandhan",
+      "title": {
+        "EN": "Ramadan Kareen",
+        "ZH": "愉悦兄妹节",
+        "ZH_HK": "愉悅兄妹節"
+      }
+    },
+    {
+      "templateIndex": 7,
+      "templateName": "celebration8",
+      "path": "/resource_3/celebration/house warming party",
+      "title": {
+        "EN": "Housewarming Ceremony",
+        "ZH": "乔迁仪式",
+        "ZH_HK": "喬遷儀式"
+      }
+    },
+    {
+      "templateIndex": 8,
+      "templateName": "celebration9",
+      "path": "/resource_3/celebration/housewaarming invitation",
+      "title": {
+        "EN": "Housewarming Card",
+        "ZH": "乔迁贺卡",
+        "ZH_HK": "喬遷賀卡"
+      }
+    }
+  ],
+  "love": [
+    {
+      "templateIndex": 0,
+      "templateName": "love1",
+      "path": "/resource_3/love/promiseday",
+      "title": {
+        "EN": "Pledge Day",
+        "ZH": "许诺日",
+        "ZH_HK": "許諾日"
+      }
+    },
+    {
+      "templateIndex": 1,
+      "templateName": "love2",
+      "path": "/resource_3/love/happyvalentine\u0027sday",
+      "title": {
+        "EN": "Cheerful Valentine\u0027s Day",
+        "ZH": "欢快情人节",
+        "ZH_HK": "歡快情人節"
+      }
+    },
+    {
+      "templateIndex": 2,
+      "templateName": "love3",
+      "path": "/resource_3/love/roseday",
+      "title": {
+        "EN": "Love Day",
+        "ZH": "爱之日",
+        "ZH_HK": "愛之日"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "love4",
+      "path": "/resource_3/love/bestfriend",
+      "title": {
+        "EN": "Best Pal",
+        "ZH": "最好的伙伴",
+        "ZH_HK": "最好的夥伴"
+      }
+    },
+    {
+      "templateIndex": 4,
+      "templateName": "love5",
+      "path": "/resource_3/love/friendshipday",
+      "title": {
+        "EN": "International Friendship Day",
+        "ZH": "国际友谊日",
+        "ZH_HK": "國際友誼日"
+      }
+    },
+    {
+      "templateIndex": 5,
+      "templateName": "love6",
+      "path": "/resource_3/love/teddyday",
+      "title": {
+        "EN": "Love Teddy",
+        "ZH": "爱泰迪",
+        "ZH_HK": "愛泰迪"
+      }
+    },
+    {
+      "templateIndex": 6,
+      "templateName": "love7",
+      "path": "/resource_3/love/lovestory",
+      "title": {
+        "EN": "Love You",
+        "ZH": "爱你",
+        "ZH_HK": "愛你"
+      }
+    },
+    {
+      "templateIndex": 7,
+      "templateName": "love8",
+      "path": "/resource_3/love/valentine",
+      "title": {
+        "EN": "Day Of Romance",
+        "ZH": "浪漫日子",
+        "ZH_HK": "浪漫日子"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "love17",
+      "path": "/resource_3/love/love17",
+      "title": {
+        "EN": "For Love",
+        "ZH": "为了爱",
+        "ZH_HK": "為了愛"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "love18",
+      "path": "/resource_3/love/love18",
+      "title": {
+        "EN": "Simple Love",
+        "ZH": "简单的爱",
+        "ZH_HK": "簡單的愛"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "love19",
+      "path": "/resource_3/love/love19",
+      "title": {
+        "EN": "Love Pulse",
+        "ZH": "愛情脉搏",
+        "ZH_HK": "愛情脉搏"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "love20",
+      "path": "/resource_3/love/love20",
+      "title": {
+        "EN": "Love Vibes",
+        "ZH": "爱的氛围",
+        "ZH_HK": "愛的氛圍"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "love21",
+      "path": "/resource_3/love/love21",
+      "title": {
+        "EN": "Love Memory",
+        "ZH": "爱的记忆",
+        "ZH_HK": "愛的記憶"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "love22",
+      "path": "/resource_3/love/love22",
+      "title": {
+        "EN": "Love Magic",
+        "ZH": "爱的魔法",
+        "ZH_HK": "愛的魔法"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "love23",
+      "path": "/resource_3/love/love23",
+      "title": {
+        "EN": "Love Promise",
+        "ZH": "爱的承诺",
+        "ZH_HK": "愛的承諾"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "love24",
+      "path": "/resource_3/love/love24",
+      "title": {
+        "EN": "Love Bond",
+        "ZH": "爱的纽带",
+        "ZH_HK": "愛的紐帶"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "love25",
+      "path": "/resource_3/love/love25",
+      "title": {
+        "EN": "Love Bloom",
+        "ZH": "爱的绽放",
+        "ZH_HK": "愛的綻放"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "love26",
+      "path": "/resource_3/love/love26",
+      "title": {
+        "EN": "Love Time",
+        "ZH": "爱的时间",
+        "ZH_HK": "愛的時間"
+      }
+    }
+  ],
+  "travel": [
+    {
+      "templateIndex": 0,
+      "templateName": "travel1",
+      "path": "/resource_3/travel/01_HappyTravel",
+      "title": {
+        "EN": "Delightful Excursion",
+        "ZH": "快乐之旅",
+        "ZH_HK": "快樂之旅"
+      }
+    },
+    {
+      "templateIndex": 1,
+      "templateName": "travel2",
+      "path": "/resource_3/travel/02_CarnivalParty",
+      "title": {
+        "EN": "Vibrant Party",
+        "ZH": "活力派对",
+        "ZH_HK": "活力派對"
+      }
+    },
+    {
+      "templateIndex": 2,
+      "templateName": "travel3",
+      "path": "/resource_3/travel/03_TimeToTravel",
+      "title": {
+        "EN": "Time To Discover",
+        "ZH": "发现时光",
+        "ZH_HK": "發現時光"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "travel4",
+      "path": "/resource_3/travel/04_TravelParty",
+      "title": {
+        "EN": "Tour Party",
+        "ZH": "旅行派对",
+        "ZH_HK": "旅行派對"
+      }
+    },
+    {
+      "templateIndex": 4,
+      "templateName": "travel5",
+      "path": "/resource_3/travel/05_DrivingTravel",
+      "title": {
+        "EN": "Drive Vacation",
+        "ZH": "自驾之旅",
+        "ZH_HK": "自駕之旅"
+      }
+    },
+    {
+      "templateIndex": 5,
+      "templateName": "travel6",
+      "path": "/resource_3/travel/06_TravelDiscovery",
+      "title": {
+        "EN": "Journey Exploration",
+        "ZH": "旅行探索",
+        "ZH_HK": "旅行探索"
+      }
+    },
+    {
+      "templateIndex": 6,
+      "templateName": "travel7",
+      "path": "/resource_3/travel/07_GoTravel",
+      "title": {
+        "EN": "Travel Now",
+        "ZH": "出发旅行",
+        "ZH_HK": "出發旅行"
+      }
+    },
+    {
+      "templateIndex": 7,
+      "templateName": "travel8",
+      "path": "/resource_3/travel/08_SunsetTime",
+      "title": {
+        "EN": "Dusk Moment",
+        "ZH": "黄昏时刻",
+        "ZH_HK": "黃昏時刻"
+      }
+    },
+    {
+      "templateIndex": 8,
+      "templateName": "travel9",
+      "path": "/resource_3/travel/09_SeasideTravel",
+      "title": {
+        "EN": "Seashore Travel",
+        "ZH": "海岸之旅",
+        "ZH_HK": "海岸之旅"
+      }
+    },
+    {
+      "templateIndex": 9,
+      "templateName": "travel10",
+      "path": "/resource_3/travel/10_WorldTourismDay",
+      "title": {
+        "EN": "Tourism Day",
+        "ZH": "国际旅游日",
+        "ZH_HK": "國際旅遊日"
+      }
+    },
+    {
+      "templateIndex": 10,
+      "templateName": "travel11",
+      "path": "/resource_3/travel/11_TravelPostCard",
+      "title": {
+        "EN": "Vacation Post Card",
+        "ZH": "旅行贺卡",
+        "ZH_HK": "旅行賀卡"
+      }
+    },
+    {
+      "templateIndex": 11,
+      "templateName": "travel12",
+      "path": "/resource_3/travel/12_TravelTogether",
+      "title": {
+        "EN": "Travel Diary",
+        "ZH": "旅行日记",
+        "ZH_HK": "旅行日記"
+      }
+    },
+    {
+      "templateIndex": 12,
+      "templateName": "travel13",
+      "path": "/resource_3/travel/13_CityTravel",
+      "title": {
+        "EN": "City Excursion",
+        "ZH": "城市探索",
+        "ZH_HK": "城市探索"
+      }
+    },
+    {
+      "templateIndex": 13,
+      "templateName": "travel14",
+      "path": "/resource_3/travel/14_travel",
+      "title": {
+        "EN": "Touring Memoirs",
+        "ZH": "旅行回忆",
+        "ZH_HK": "旅行回憶"
+      }
+    },
+    {
+      "templateIndex": 14,
+      "templateName": "travel15",
+      "path": "/resource_3/travel/travel15",
+      "title": {
+        "EN": "Spring Season",
+        "ZH": "踏青时节",
+        "ZH_HK": "踏青時節"
+      }
+    },
+    {
+      "templateIndex": 15,
+      "templateName": "travel16",
+      "path": "/resource_3/travel/travel16",
+      "title": {
+        "EN": "Spring Blooming",
+        "ZH": "春日盛放",
+        "ZH_HK": "春日盛放"
+      }
+    },
+    {
+      "templateIndex": 16,
+      "templateName": "travel17",
+      "path": "/resource_3/travel/travel17",
+      "title": {
+        "EN": "Pretty Spring",
+        "ZH": "精美春天",
+        "ZH_HK": "精美春天"
+      }
+    },
+    {
+      "templateIndex": 17,
+      "templateName": "travel18",
+      "path": "/resource_3/travel/travel18",
+      "title": {
+        "EN": "Pleasant Summer",
+        "ZH": "宜人夏日",
+        "ZH_HK": "宜人夏日"
+      }
+    },
+    {
+      "templateIndex": 18,
+      "templateName": "travel19",
+      "path": "/resource_3/travel/travel19",
+      "title": {
+        "EN": "Spring Arrival",
+        "ZH": "春天到了",
+        "ZH_HK": "春天到了"
+      }
+    },
+    {
+      "templateIndex": 19,
+      "templateName": "travel20",
+      "path": "/resource_3/travel/travel20",
+      "title": {
+        "EN": "Autumnal Splendor",
+        "ZH": "秋日之美",
+        "ZH_HK": "秋日之美"
+      }
+    },
+    {
+      "templateIndex": 20,
+      "templateName": "travel21",
+      "path": "/resource_3/travel/travel21",
+      "title": {
+        "EN": "Spring Welcoming",
+        "ZH": "迎接春天",
+        "ZH_HK": "迎接春天"
+      }
+    },
+    {
+      "templateIndex": 21,
+      "templateName": "travel22",
+      "path": "/resource_3/travel/travel22",
+      "title": {
+        "EN": "Leafy Spring",
+        "ZH": "春日绿意",
+        "ZH_HK": "春日綠意"
+      }
+    },
+    {
+      "templateIndex": 22,
+      "templateName": "travel23",
+      "path": "/resource_3/travel/travel23",
+      "title": {
+        "EN": "Warm Time",
+        "ZH": "温暖夏日",
+        "ZH_HK": "溫暖夏日"
+      }
+    },
+    {
+      "templateIndex": 23,
+      "templateName": "travel24",
+      "path": "/resource_3/travel/travel24",
+      "title": {
+        "EN": "Cool Summertime",
+        "ZH": "清夏时光",
+        "ZH_HK": "清夏時光"
+      }
+    },
+    {
+      "templateIndex": 24,
+      "templateName": "travel25",
+      "path": "/resource_3/travel/travel25",
+      "title": {
+        "EN": "Sunny Celebration",
+        "ZH": "夏日狂欢",
+        "ZH_HK": "夏日狂歡"
+      }
+    },
+    {
+      "templateIndex": 26,
+      "templateName": "travel26",
+      "path": "/resource_3/travel/travel26",
+      "title": {
+        "EN": "Seaside Expedition",
+        "ZH": "海滨旅行",
+        "ZH_HK": "海濱旅行"
+      }
+    },
+    {
+      "templateIndex": 27,
+      "templateName": "travel27",
+      "path": "/resource_3/travel/travel27",
+      "title": {
+        "EN": "World Tourism",
+        "ZH": "世界旅游",
+        "ZH_HK": "世界旅遊"
+      }
+    },
+    {
+      "templateIndex": 24,
+      "templateName": "travel28",
+      "path": "/resource_3/travel/travel28",
+      "title": {
+        "EN": "Travel Postcard",
+        "ZH": "旅行明信片",
+        "ZH_HK": "旅行明信片"
+      }
+    },
+    {
+      "templateIndex": 24,
+      "templateName": "travel29",
+      "path": "/resource_3/travel/travel29",
+      "title": {
+        "EN": "Travel Together",
+        "ZH": "一起旅行",
+        "ZH_HK": "一起旅行"
+      }
+    },
+    {
+      "templateIndex": 24,
+      "templateName": "travel30",
+      "path": "/resource_3/travel/travel30",
+      "title": {
+        "EN": "City Expedition",
+        "ZH": "城市旅行",
+        "ZH_HK": "城市旅行"
+      }
+    },
+    {
+      "templateIndex": 24,
+      "templateName": "travel31",
+      "path": "/resource_3/travel/travel31",
+      "title": {
+        "EN": "Journey Gems",
+        "ZH": "宝石之旅",
+        "ZH_HK": "寶石之旅"
+      }
+    },
+    {
+      "templateIndex": 24,
+      "templateName": "travel32",
+      "path": "/resource_3/travel/travel32",
+      "title": {
+        "EN": "Festival Trek",
+        "ZH": "节日徒步",
+        "ZH_HK": "節日徒步"
+      }
+    },
+    {
+      "templateIndex": 24,
+      "templateName": "travel33",
+      "path": "/resource_3/travel/travel33",
+      "title": {
+        "EN": "Roaming Within",
+        "ZH": "漫游其中",
+        "ZH_HK": "漫遊其中"
+      }
+    },
+    {
+      "templateIndex": 24,
+      "templateName": "travel34",
+      "path": "/resource_3/travel/travel34",
+      "title": {
+        "EN": "Adventure Trail",
+        "ZH": "冒险小径",
+        "ZH_HK": "冒險小徑"
+      }
+    },
+    {
+      "templateIndex": 24,
+      "templateName": "travel35",
+      "path": "/resource_3/travel/travel35",
+      "title": {
+        "EN": "Explore Life",
+        "ZH": "探索生活",
+        "ZH_HK": "探索生活"
+      }
+    },
+    {
+      "templateIndex": 24,
+      "templateName": "travel36",
+      "path": "/resource_3/travel/travel36",
+      "title": {
+        "EN": "Journey Joy",
+        "ZH": "旅程喜悦",
+        "ZH_HK": "旅程喜悅"
+      }
+    },
+    {
+      "templateIndex": 24,
+      "templateName": "travel37",
+      "path": "/resource_3/travel/travel37",
+      "title": {
+        "EN": "Go Travel",
+        "ZH": "去旅行",
+        "ZH_HK": "去旅行"
+      }
+    }
+  ],
+  "common": [
+    {
+      "templateIndex": 4,
+      "templateName": "common5",
+      "path": "/resource_3/common/i am perfect",
+      "title": {
+        "EN": "Love Me",
+        "ZH": "爱上我",
+        "ZH_HK": "愛上我"
+      }
+    },
+    {
+      "templateIndex": 8,
+      "templateName": "common9",
+      "path": "/resource_3/common/nice day",
+      "title": {
+        "EN": "Happy Day",
+        "ZH": "快乐每一天",
+        "ZH_HK": "快樂每一天"
+      }
+    },
+    {
+      "templateIndex": 12,
+      "templateName": "common13",
+      "path": "/resource_3/common/say love",
+      "title": {
+        "EN": "Full Of Love",
+        "ZH": "充满爱",
+        "ZH_HK": "充滿愛"
+      }
+    },
+    {
+      "templateIndex": 18,
+      "templateName": "common19",
+      "path": "/resource_3/common/star star",
+      "title": {
+        "EN": "Shining Star",
+        "ZH": "闪亮之星",
+        "ZH_HK": "闪亮之星"
+      }
+    },
+    {
+      "templateIndex": 5,
+      "templateName": "common6",
+      "path": "/resource_3/common/cool beat",
+      "title": {
+        "EN": "Fashion Beat",
+        "ZH": "时尚节奏",
+        "ZH_HK": "時尚節奏"
+      }
+    },
+    {
+      "templateIndex": 16,
+      "templateName": "common17",
+      "path": "/resource_3/common/rainbow",
+      "title": {
+        "EN": "Rainbow Story",
+        "ZH": "彩虹物语",
+        "ZH_HK": "彩虹物语"
+      }
+    },
+    {
+      "templateIndex": 20,
+      "templateName": "common21",
+      "path": "/resource_3/common/my life be like",
+      "title": {
+        "EN": "Show Life",
+        "ZH": "展示生活",
+        "ZH_HK": "展示生活"
+      }
+    },
+    {
+      "templateIndex": 9,
+      "templateName": "common10",
+      "path": "/resource_3/common/shakebeats",
+      "title": {
+        "EN": "Happy Rocking",
+        "ZH": "快乐摇摆",
+        "ZH_HK": "快樂搖擺"
+      }
+    },
+    {
+      "templateIndex": 30,
+      "templateName": "common30",
+      "path": "/resource_3/common/you are sweet",
+      "title": {
+        "EN": "You are Beautiful",
+        "ZH": "最美的你",
+        "ZH_HK": "最美的你"
+      }
+    },
+    {
+      "templateIndex": 21,
+      "templateName": "common22",
+      "path": "/resource_3/common/get ready",
+      "title": {
+        "EN": "A New Day",
+        "ZH": "新的一天",
+        "ZH_HK": "新的一天"
+      }
+    },
+    {
+      "templateIndex": 27,
+      "templateName": "common27",
+      "path": "/resource_3/common/shine",
+      "title": {
+        "EN": "Best You",
+        "ZH": "最好的你",
+        "ZH_HK": "最好的你"
+      }
+    },
+    {
+      "templateIndex": 33,
+      "templateName": "common33",
+      "path": "/resource_3/common/cheerful day",
+      "title": {
+        "EN": "Happy Time",
+        "ZH": "快乐时光",
+        "ZH_HK": "快樂時光"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "common1",
+      "path": "/resource_3/common/trending",
+      "title": {
+        "EN": "Hot",
+        "ZH": "热门",
+        "ZH_HK": "热门"
+      }
+    },
+    {
+      "templateIndex": 1,
+      "templateName": "common2",
+      "path": "/resource_3/common/behappy",
+      "title": {
+        "EN": "Happiness",
+        "ZH": "高兴",
+        "ZH_HK": "高興"
+      }
+    },
+    {
+      "templateIndex": 2,
+      "templateName": "common3",
+      "path": "/resource_3/common/beat effect",
+      "title": {
+        "EN": "Rhythm Effect",
+        "ZH": "韵律效果",
+        "ZH_HK": "韻律效果"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "common4",
+      "path": "/resource_3/common/like a star",
+      "title": {
+        "EN": "Movie Star",
+        "ZH": "电影明星",
+        "ZH_HK": "電影明星"
+      }
+    },
+    {
+      "templateIndex": 6,
+      "templateName": "common7",
+      "path": "/resource_3/common/love me",
+      "title": {
+        "EN": "I\u0027m Perfect",
+        "ZH": "完美如我",
+        "ZH_HK": "美丽如我"
+      }
+    },
+    {
+      "templateIndex": 7,
+      "templateName": "common8",
+      "path": "/resource_3/common/like the beats",
+      "title": {
+        "EN": "Cool Beat",
+        "ZH": "炫酷節奏",
+        "ZH_HK": "酷炫效果"
+      }
+    },
+    {
+      "templateIndex": 10,
+      "templateName": "common11",
+      "path": "/resource_3/common/heart is pumping",
+      "title": {
+        "EN": "Get Excited",
+        "ZH": "兴奋起来",
+        "ZH_HK": "兴奋起来"
+      }
+    },
+    {
+      "templateIndex": 11,
+      "templateName": "common12",
+      "path": "/resource_3/common/focus on",
+      "title": {
+        "EN": "Like Me",
+        "ZH": "喜欢我",
+        "ZH_HK": "喜歡我"
+      }
+    },
+    {
+      "templateIndex": 13,
+      "templateName": "common14",
+      "path": "/resource_3/common/oh baby",
+      "title": {
+        "EN": "Lovely Baby",
+        "ZH": "可爱宝贝",
+        "ZH_HK": "可愛寶貝"
+      }
+    },
+    {
+      "templateIndex": 14,
+      "templateName": "common15",
+      "path": "/resource_3/common/boom",
+      "title": {
+        "EN": "Bang",
+        "ZH": "轰",
+        "ZH_HK": "轟"
+      }
+    },
+    {
+      "templateIndex": 15,
+      "templateName": "common16",
+      "path": "/resource_3/common/memories",
+      "title": {
+        "EN": "Old Times",
+        "ZH": "旧日时光",
+        "ZH_HK": "舊日時光"
+      }
+    },
+    {
+      "templateIndex": 17,
+      "templateName": "common18",
+      "path": "/resource_3/common/funny",
+      "title": {
+        "EN": "Funny Time",
+        "ZH": "趣味时光",
+        "ZH_HK": "趣味时光"
+      }
+    },
+    {
+      "templateIndex": 19,
+      "templateName": "common20",
+      "path": "/resource_3/common/for you",
+      "title": {
+        "EN": "Only You",
+        "ZH": "只有你",
+        "ZH_HK": "只有你"
+      }
+    },
+    {
+      "templateIndex": 22,
+      "templateName": "common23",
+      "path": "/resource_3/common/hello",
+      "title": {
+        "EN": "Meet You",
+        "ZH": "遇见你",
+        "ZH_HK": "遇見你"
+      }
+    },
+    {
+      "templateIndex": 23,
+      "templateName": "common24",
+      "path": "/resource_3/common/dream",
+      "title": {
+        "EN": "Have a Dream",
+        "ZH": "做个梦",
+        "ZH_HK": "做個夢"
+      }
+    },
+    {
+      "templateIndex": 24,
+      "templateName": "common25",
+      "path": "/resource_3/common/luck day",
+      "title": {
+        "EN": "Good Day",
+        "ZH": "好日子",
+        "ZH_HK": "好日子"
+      }
+    },
+    {
+      "templateIndex": 28,
+      "templateName": "common28",
+      "path": "/resource_3/common/see my love",
+      "title": {
+        "EN": "Love You",
+        "ZH": "爱上",
+        "ZH_HK": "愛上"
+      }
+    },
+    {
+      "templateIndex": 29,
+      "templateName": "common29",
+      "path": "/resource_3/common/cute u",
+      "title": {
+        "EN": "You are Cute",
+        "ZH": "可爱的你",
+        "ZH_HK": "可愛的你"
+      }
+    },
+    {
+      "templateIndex": 31,
+      "templateName": "common31",
+      "path": "/resource_3/common/common31",
+      "title": {
+        "EN": "New Year Plan",
+        "ZH": "新年计划",
+        "ZH_HK": "新年計劃"
+      }
+    },
+    {
+      "templateIndex": 32,
+      "templateName": "common32",
+      "path": "/resource_3/common/nice one",
+      "title": {
+        "EN": "I\u0027m Perfect",
+        "ZH": "完美如我",
+        "ZH_HK": "完美如我"
+      }
+    }
+  ],
+  "christmas": [
+    {
+      "templateIndex": 0,
+      "templateName": "christmas0",
+      "path": "/resource_3/christmas/christmas0",
+      "title": {
+        "EN": "Christmas Time",
+        "ZH": "圣诞节时光",
+        "ZH_HK": "聖誕節時光"
+      }
+    },
+    {
+      "templateIndex": 1,
+      "templateName": "christmas1",
+      "path": "/resource_3/christmas/christmas1",
+      "title": {
+        "EN": "Christmas Wreath",
+        "ZH": "圣诞花环",
+        "ZH_HK": "聖誕花環"
+      }
+    },
+    {
+      "templateIndex": 2,
+      "templateName": "christmas2",
+      "path": "/resource_3/christmas/christmas2",
+      "title": {
+        "EN": "Christmas Present",
+        "ZH": "圣诞节礼物",
+        "ZH_HK": "聖誕節禮物"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "christmas3",
+      "path": "/resource_3/christmas/christmas3",
+      "title": {
+        "EN": "Christmas Tree",
+        "ZH": "圣诞树",
+        "ZH_HK": "聖誕樹"
+      }
+    },
+    {
+      "templateIndex": 4,
+      "templateName": "christmas4",
+      "path": "/resource_3/christmas/christmas4",
+      "title": {
+        "EN": "christmas4",
+        "ZH": "",
+        "ZH_HK": ""
+      }
+    },
+    {
+      "templateIndex": 5,
+      "templateName": "christmas5",
+      "path": "/resource_3/christmas/christmas5",
+      "title": {
+        "EN": "Christmas Snowman",
+        "ZH": "圣诞节雪人",
+        "ZH_HK": "聖誕節雪人"
+      }
+    },
+    {
+      "templateIndex": 6,
+      "templateName": "christmas6",
+      "path": "/resource_3/christmas/christmas6",
+      "title": {
+        "EN": "Christmas Snowflakes",
+        "ZH": "圣诞节雪花",
+        "ZH_HK": "聖誕節雪花"
+      }
+    },
+    {
+      "templateIndex": 7,
+      "templateName": "christmas7",
+      "path": "/resource_3/christmas/christmas7",
+      "title": {
+        "EN": "Christmas Lights",
+        "ZH": "圣诞彩灯",
+        "ZH_HK": "聖誕彩燈"
+      }
+    },
+    {
+      "templateIndex": 8,
+      "templateName": "christmas8",
+      "path": "/resource_3/christmas/christmas8",
+      "title": {
+        "EN": "Christmas is Coming",
+        "ZH": "圣诞节来了",
+        "ZH_HK": "聖誕節來了"
+      }
+    },
+    {
+      "templateIndex": 9,
+      "templateName": "christmas9",
+      "path": "/resource_3/christmas/christmas9",
+      "title": {
+        "EN": "Celebrate Christmas",
+        "ZH": "庆祝圣诞节",
+        "ZH_HK": "慶祝聖誕節"
+      }
+    },
+    {
+      "templateIndex": 10,
+      "templateName": "christmas10",
+      "path": "/resource_3/christmas/christmas10",
+      "title": {
+        "EN": "Christmas Night",
+        "ZH": "圣诞之夜",
+        "ZH_HK": "聖誕夜"
+      }
+    },
+    {
+      "templateIndex": 11,
+      "templateName": "christmas11",
+      "path": "/resource_3/christmas/christmas11",
+      "title": {
+        "EN": "Christmas Card",
+        "ZH": "圣诞贺卡",
+        "ZH_HK": "聖誕卡"
+      }
+    },
+    {
+      "templateIndex": 12,
+      "templateName": "christmas12",
+      "path": "/resource_3/christmas/christmas12",
+      "title": {
+        "EN": "Christmas Blessing",
+        "ZH": "圣诞祝福",
+        "ZH_HK": "聖誕祝福"
+      }
+    },
+    {
+      "templateIndex": 13,
+      "templateName": "christmas13",
+      "path": "/resource_3/christmas/christmas13",
+      "title": {
+        "EN": "Christmas Bells",
+        "ZH": "圣诞铃铛",
+        "ZH_HK": "聖誕鈴鐺"
+      }
+    },
+    {
+      "templateIndex": 14,
+      "templateName": "christmas14",
+      "path": "/resource_3/christmas/christmas14",
+      "title": {
+        "EN": "Christmas Cookies",
+        "ZH": "圣诞饼干",
+        "ZH_HK": "聖誕餅乾"
+      }
+    },
+    {
+      "templateIndex": 15,
+      "templateName": "christmas15",
+      "path": "/resource_3/christmas/christmas15",
+      "title": {
+        "EN": "Christmas Greeting",
+        "ZH": "圣诞问候",
+        "ZH_HK": "聖誕問候"
+      }
+    },
+    {
+      "templateIndex": 16,
+      "templateName": "christmas16",
+      "path": "/resource_3/christmas/christmas16",
+      "title": {
+        "EN": "Christmas Moment",
+        "ZH": "圣诞时刻",
+        "ZH_HK": "耶誕節時刻"
+      }
+    },
+    {
+      "templateIndex": 17,
+      "templateName": "christmas17",
+      "path": "/resource_3/christmas/christmas17",
+      "title": {
+        "EN": "Christmas Eggnog",
+        "ZH": "圣诞蛋酒",
+        "ZH_HK": "聖誕蛋酒"
+      }
+    },
+    {
+      "templateIndex": 18,
+      "templateName": "christmas18",
+      "path": "/resource_3/christmas/christmas18",
+      "title": {
+        "EN": "Christmas Earols",
+        "ZH": "圣诞颂歌",
+        "ZH_HK": "聖誕頌歌"
+      }
+    },
+    {
+      "templateIndex": 19,
+      "templateName": "christmas19",
+      "path": "/resource_3/christmas/christmas19",
+      "title": {
+        "EN": "Christmas Party",
+        "ZH": "圣诞聚会",
+        "ZH_HK": "聖誕聚會"
+      }
+    },
+    {
+      "templateIndex": 20,
+      "templateName": "christmas20",
+      "path": "/resource_3/christmas/christmas20",
+      "title": {
+        "EN": "Hello Christmas",
+        "ZH": "你好圣诞节",
+        "ZH_HK": "你好聖誕節"
+      }
+    },
+    {
+      "templateIndex": 21,
+      "templateName": "christmas21",
+      "path": "/resource_3/christmas/christmas21",
+      "title": {
+        "EN": "Warm Christmas",
+        "ZH": "温馨圣诞节",
+        "ZH_HK": "溫馨聖誕節"
+      }
+    },
+    {
+      "templateIndex": 22,
+      "templateName": "christmas22",
+      "path": "/resource_3/christmas/christmas22",
+      "title": {
+        "EN": "Christmas Ornament",
+        "ZH": "圣诞节饰品",
+        "ZH_HK": "耶誕節飾品"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "christmas23",
+      "path": "/resource_3/christmas/christmas23",
+      "title": {
+        "EN": "Christmas Dreams",
+        "ZH": "圣诞梦想",
+        "ZH_HK": "聖誕夢想"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "christmas24",
+      "path": "/resource_3/christmas/christmas24",
+      "title": {
+        "EN": "Christmas Stories",
+        "ZH": "圣诞故事",
+        "ZH_HK": "聖誕故事"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "christmas25",
+      "path": "/resource_3/christmas/christmas25",
+      "title": {
+        "EN": "Christmas Stars",
+        "ZH": "圣诞星光",
+        "ZH_HK": "聖誕星光"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "christmas26",
+      "path": "/resource_3/christmas/christmas26",
+      "title": {
+        "EN": "Christmas Cheer",
+        "ZH": "圣诞欢呼",
+        "ZH_HK": "聖誕歡呼"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "christmas27",
+      "path": "/resource_3/christmas/christmas27",
+      "title": {
+        "EN": "Christmas Parade",
+        "ZH": "圣诞游行",
+        "ZH_HK": "聖誕遊行"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "christmas28",
+      "path": "/resource_3/christmas/christmas28",
+      "title": {
+        "EN": "Christmas Surprise",
+        "ZH": "圣诞惊喜",
+        "ZH_HK": "聖誕驚喜"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "christmas29",
+      "path": "/resource_3/christmas/christmas29",
+      "title": {
+        "EN": "Christmas Gift",
+        "ZH": "圣诞礼物",
+        "ZH_HK": "聖誕禮物"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "christmas30",
+      "path": "/resource_3/christmas/christmas30",
+      "title": {
+        "EN": "Christmas Celebration",
+        "ZH": "圣诞庆典",
+        "ZH_HK": "聖誕慶典"
+      }
+    }
+  ],
+  "newyear": [
+    {
+      "templateIndex": 0,
+      "templateName": "newyear0",
+      "path": "/resource_3/newyear/newyear0",
+      "title": {
+        "EN": "New Year Greeting",
+        "ZH": "新年问候",
+        "ZH_HK": "新年問候"
+      }
+    },
+    {
+      "templateIndex": 1,
+      "templateName": "newyear1",
+      "path": "/resource_3/newyear/newyear1",
+      "title": {
+        "EN": "New Year Eve",
+        "ZH": "新年之夜",
+        "ZH_HK": "新年之夜"
+      }
+    },
+    {
+      "templateIndex": 2,
+      "templateName": "newyear2",
+      "path": "/resource_3/newyear/newyear2",
+      "title": {
+        "EN": "New Year Twinkle",
+        "ZH": "新年闪耀",
+        "ZH_HK": "新年閃耀"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "newyear3",
+      "path": "/resource_3/newyear/newyear3",
+      "title": {
+        "EN": "New Year Celebration",
+        "ZH": "庆祝新年",
+        "ZH_HK": "慶祝新年"
+      }
+    },
+    {
+      "templateIndex": 4,
+      "templateName": "newyear4",
+      "path": "/resource_3/newyear/newyear4",
+      "title": {
+        "EN": "New Year Scenes",
+        "ZH": "新年氛围",
+        "ZH_HK": "新年氛圍"
+      }
+    },
+    {
+      "templateIndex": 5,
+      "templateName": "newyear5",
+      "path": "/resource_3/newyear/newyear5",
+      "title": {
+        "EN": "Happy New Year",
+        "ZH": "新年快乐",
+        "ZH_HK": "新年快樂"
+      }
+    },
+    {
+      "templateIndex": 6,
+      "templateName": "newyear6",
+      "path": "/resource_3/newyear/newyear6",
+      "title": {
+        "EN": "New Year Fireworks",
+        "ZH": "新年烟花",
+        "ZH_HK": "新年煙火"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "newyear7",
+      "path": "/resource_3/newyear/newyear7",
+      "title": {
+        "EN": "New Year Countdown",
+        "ZH": "新年倒计时",
+        "ZH_HK": "新年倒計時"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "newyear8",
+      "path": "/resource_3/newyear/newyear8",
+      "title": {
+        "EN": "New Year Reunion",
+        "ZH": "新年团聚",
+        "ZH_HK": "新年團聚"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "newyear9",
+      "path": "/resource_3/newyear/newyear9",
+      "title": {
+        "EN": "New Year Music",
+        "ZH": "新年音乐",
+        "ZH_HK": "新年音樂"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "newyear10",
+      "path": "/resource_3/newyear/newyear10",
+      "title": {
+        "EN": "New Year is Coming",
+        "ZH": "新年来了",
+        "ZH_HK": "新年來了"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "newyear11",
+      "path": "/resource_3/newyear/newyear11",
+      "title": {
+        "EN": "New Year\u0027s Eve",
+        "ZH": "新年之夜",
+        "ZH_HK": "新年之夜"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "newyear12",
+      "path": "/resource_3/newyear/newyear12",
+      "title": {
+        "EN": "Hello New Year",
+        "ZH": "你好新年",
+        "ZH_HK": "你好新年"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "newyear13",
+      "path": "/resource_3/newyear/newyear13",
+      "title": {
+        "EN": "New Year Decoration",
+        "ZH": "新年装饰",
+        "ZH_HK": "新年裝飾"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "newyear14",
+      "path": "/resource_3/newyear/newyear14",
+      "title": {
+        "EN": "New Year Together",
+        "ZH": "共度新年",
+        "ZH_HK": "共度新年"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "newyear15",
+      "path": "/resource_3/newyear/newyear15",
+      "title": {
+        "EN": "New Year Blessing",
+        "ZH": "新年祝愿",
+        "ZH_HK": "新年祝愿"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "newyear16",
+      "path": "/resource_3/newyear/newyear16",
+      "title": {
+        "EN": "New Year Celebration",
+        "ZH": "新年庆祝",
+        "ZH_HK": "新年慶祝"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "newyear17",
+      "path": "/resource_3/newyear/newyear17_1",
+      "title": {
+        "EN": "Beautiful 2025",
+        "ZH": "美好2025",
+        "ZH_HK": "美好2025"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "newyear18",
+      "path": "/resource_3/newyear/newyear18_1",
+      "title": {
+        "EN": "Hello 2025",
+        "ZH": "你好2025",
+        "ZH_HK": "你好2025"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "newyear19",
+      "path": "/resource_3/newyear/newyear19_1",
+      "title": {
+        "EN": "New Year Food",
+        "ZH": "新年美食",
+        "ZH_HK": "新年美食"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "newyear20",
+      "path": "/resource_3/newyear/newyear20_1",
+      "title": {
+        "EN": "New Year Twinkle",
+        "ZH": "新年闪耀",
+        "ZH_HK": "新年閃耀"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "newyear21",
+      "path": "/resource_3/newyear/newyear21_1",
+      "title": {
+        "EN": "Welcome 2025",
+        "ZH": "喜迎2025",
+        "ZH_HK": "喜迎2025"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "newyear22",
+      "path": "/resource_3/newyear/newyear22_1",
+      "title": {
+        "EN": "Happy 2025",
+        "ZH": "2025快乐",
+        "ZH_HK": "2025快樂"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "newyear23",
+      "path": "/resource_3/newyear/newyear23_1",
+      "title": {
+        "EN": "New Year Music",
+        "ZH": "新年音乐",
+        "ZH_HK": "新年音樂"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "newyear24",
+      "path": "/resource_3/newyear/newyear24_1",
+      "title": {
+        "EN": "Record 2025",
+        "ZH": "记录2025",
+        "ZH_HK": "記錄2025"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "newyear25",
+      "path": "/resource_3/newyear/newyear25",
+      "title": {
+        "EN": "2025 Dreams",
+        "ZH": "2025梦想",
+        "ZH_HK": "2025夢想"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "newyear26",
+      "path": "/resource_3/newyear/newyear26",
+      "title": {
+        "EN": "New Year Lights",
+        "ZH": "新年灯光",
+        "ZH_HK": "新年燈光"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "newyear27",
+      "path": "/resource_3/newyear/newyear27",
+      "title": {
+        "EN": "2025 Sparkle",
+        "ZH": "2025闪耀",
+        "ZH_HK": "2025閃耀"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "newyear28",
+      "path": "/resource_3/newyear/newyear28",
+      "title": {
+        "EN": "New Year Bliss",
+        "ZH": "新年幸福",
+        "ZH_HK": "新年幸福"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "newyear29",
+      "path": "/resource_3/newyear/newyear29",
+      "title": {
+        "EN": "New Year Spark",
+        "ZH": "新年火花",
+        "ZH_HK": "新年火花"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "newyear30",
+      "path": "/resource_3/newyear/newyear30",
+      "title": {
+        "EN": "2025 Celebration",
+        "ZH": "2025庆典",
+        "ZH_HK": "2025慶典"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "newyear31",
+      "path": "/resource_3/newyear/newyear31",
+      "title": {
+        "EN": "New Year Charm",
+        "ZH": "新年魅力",
+        "ZH_HK": "新年魅力"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "newyear32",
+      "path": "/resource_3/newyear/newyear32",
+      "title": {
+        "EN": "Magic 2025 ",
+        "ZH": "神奇2025",
+        "ZH_HK": "神奇2025"
+      }
+    }
+  ],
+  "food": [
+    {
+      "templateIndex": 0,
+      "templateName": "food0",
+      "path": "/resource_3/food/food0",
+      "title": {
+        "EN": "Share Food",
+        "ZH": "分享美食",
+        "ZH_HK": "分享美食"
+      }
+    },
+    {
+      "templateIndex": 1,
+      "templateName": "food1",
+      "path": "/resource_3/food/food1",
+      "title": {
+        "EN": "Cooking  Log",
+        "ZH": "厨艺日志",
+        "ZH_HK": "廚藝日誌"
+      }
+    },
+    {
+      "templateIndex": 2,
+      "templateName": "food2",
+      "path": "/resource_3/food/food2",
+      "title": {
+        "EN": "Tasty Record",
+        "ZH": "记录美食",
+        "ZH_HK": "記錄美食"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "food3",
+      "path": "/resource_3/food/food3",
+      "title": {
+        "EN": "Food Love",
+        "ZH": "美食的爱",
+        "ZH_HK": "美食的愛"
+      }
+    },
+    {
+      "templateIndex": 4,
+      "templateName": "food4",
+      "path": "/resource_3/food/food4",
+      "title": {
+        "EN": "Gourmet Life",
+        "ZH": "美食生活",
+        "ZH_HK": "美食生活"
+      }
+    },
+    {
+      "templateIndex": 5,
+      "templateName": "food5",
+      "path": "/resource_3/food/food5",
+      "title": {
+        "EN": "Taste Of Happiness",
+        "ZH": "幸福味道",
+        "ZH_HK": "幸福味道"
+      }
+    },
+    {
+      "templateIndex": 6,
+      "templateName": "food6",
+      "path": "/resource_3/food/food6",
+      "title": {
+        "EN": "Gourmet Show",
+        "ZH": "美食秀",
+        "ZH_HK": "美食秀"
+      }
+    },
+    {
+      "templateIndex": 7,
+      "templateName": "food7",
+      "path": "/resource_3/food/food7",
+      "title": {
+        "EN": "Tasty Moment",
+        "ZH": "美味瞬间",
+        "ZH_HK": "美味瞬間"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "food8",
+      "path": "/resource_3/food/food8",
+      "title": {
+        "EN": "Taste Haven",
+        "ZH": "味觉天堂",
+        "ZH_HK": "味覺天堂"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "food9",
+      "path": "/resource_3/food/food9",
+      "title": {
+        "EN": "Gourmet Adventure",
+        "ZH": "美食历险",
+        "ZH_HK": "美食歷險"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "food10",
+      "path": "/resource_3/food/food10",
+      "title": {
+        "EN": "Food Fantasy",
+        "ZH": "美食奇遇",
+        "ZH_HK": "美食奇遇"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "food11",
+      "path": "/resource_3/food/food11",
+      "title": {
+        "EN": "Cooking Show",
+        "ZH": "烹饪节目",
+        "ZH_HK": "烹飪節目"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "food12",
+      "path": "/resource_3/food/food12",
+      "title": {
+        "EN": "Food Movie",
+        "ZH": "美食电影",
+        "ZH_HK": "美食電影"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "food13",
+      "path": "/resource_3/food/food13",
+      "title": {
+        "EN": "Food Log",
+        "ZH": "美食日志",
+        "ZH_HK": "美食日誌"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "food14",
+      "path": "/resource_3/food/food14",
+      "title": {
+        "EN": "Taste Dreams",
+        "ZH": "品味梦想",
+        "ZH_HK": "品味夢想"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "food15",
+      "path": "/resource_3/food/food15",
+      "title": {
+        "EN": "Happy & Tasty",
+        "ZH": "快乐美味",
+        "ZH_HK": "快樂美味"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "food16",
+      "path": "/resource_3/food/food16",
+      "title": {
+        "EN": "Food Theater",
+        "ZH": "美食剧场",
+        "ZH_HK": "美食劇場"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "food17",
+      "path": "/resource_3/food/food17",
+      "title": {
+        "EN": "Food Power",
+        "ZH": "美食力量",
+        "ZH_HK": "美食力量"
+      }
+    }
+  ],
+  "daily": [
+    {
+      "templateIndex": 0,
+      "templateName": "daily0",
+      "path": "/resource_3/daily/daily0",
+      "title": {
+        "EN": "Good Luck",
+        "ZH": "好运",
+        "ZH_HK": "好運"
+      }
+    },
+    {
+      "templateIndex": 1,
+      "templateName": "daily1",
+      "path": "/resource_3/daily/daily1",
+      "title": {
+        "EN": "Best Time",
+        "ZH": "最好时光",
+        "ZH_HK": "最好時光"
+      }
+    },
+    {
+      "templateIndex": 2,
+      "templateName": "daily2",
+      "path": "/resource_3/daily/daily2",
+      "title": {
+        "EN": "With Sunshine",
+        "ZH": "陪伴阳光",
+        "ZH_HK": "陪伴陽光"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "daily3",
+      "path": "/resource_3/daily/daily3",
+      "title": {
+        "EN": "Happy Start",
+        "ZH": "快乐开始",
+        "ZH_HK": "快樂開始"
+      }
+    },
+    {
+      "templateIndex": 4,
+      "templateName": "daily4",
+      "path": "/resource_3/daily/daily4",
+      "title": {
+        "EN": "Daily Life",
+        "ZH": "每日生活",
+        "ZH_HK": "日常生活"
+      }
+    },
+    {
+      "templateIndex": 5,
+      "templateName": "daily5",
+      "path": "/resource_3/daily/daily5",
+      "title": {
+        "EN": "Bloom Flowers",
+        "ZH": "盛开的花",
+        "ZH_HK": "盛開的花"
+      }
+    },
+    {
+      "templateIndex": 6,
+      "templateName": "daily6",
+      "path": "/resource_3/daily/daily6",
+      "title": {
+        "EN": "Meet Rainbow",
+        "ZH": "遇见彩虹",
+        "ZH_HK": "遇見彩虹"
+      }
+    },
+    {
+      "templateIndex": 7,
+      "templateName": "daily7",
+      "path": "/resource_3/daily/daily7",
+      "title": {
+        "EN": "Happy Day",
+        "ZH": "快乐每一天",
+        "ZH_HK": "快樂每一天"
+      }
+    },
+    {
+      "templateIndex": 8,
+      "templateName": "daily8",
+      "path": "/resource_3/daily/daily8",
+      "title": {
+        "EN": "Dream Life",
+        "ZH": "理想生活",
+        "ZH_HK": "理想生活"
+      }
+    },
+    {
+      "templateIndex": 9,
+      "templateName": "daily9",
+      "path": "/resource_3/daily/daily9",
+      "title": {
+        "EN": "Memorable Time",
+        "ZH": "难忘时光",
+        "ZH_HK": "難忘時光"
+      }
+    },
+    {
+      "templateIndex": 10,
+      "templateName": "daily10",
+      "path": "/resource_3/daily/daily10",
+      "title": {
+        "EN": "Pet Companion",
+        "ZH": "宠物陪伴",
+        "ZH_HK": "宠物陪伴"
+      }
+    },
+    {
+      "templateIndex": 11,
+      "templateName": "daily11",
+      "path": "/resource_3/daily/daily11",
+      "title": {
+        "EN": "Enchanting Hours",
+        "ZH": "迷人时光",
+        "ZH_HK": "迷人時光"
+      }
+    },
+    {
+      "templateIndex": 12,
+      "templateName": "daily12",
+      "path": "/resource_3/daily/daily12",
+      "title": {
+        "EN": "Heartfelt Smiles",
+        "ZH": "内心微笑",
+        "ZH_HK": "內心微笑"
+      }
+    },
+    {
+      "templateIndex": 13,
+      "templateName": "daily13",
+      "path": "/resource_3/daily/daily13",
+      "title": {
+        "EN": "Mirthful Moments",
+        "ZH": "欢乐时刻",
+        "ZH_HK": "歡樂時刻"
+      }
+    },
+    {
+      "templateIndex": 14,
+      "templateName": "daily14",
+      "path": "/resource_3/daily/daily14",
+      "title": {
+        "EN": "Serene Sunshine",
+        "ZH": "静谧阳光",
+        "ZH_HK": "靜謐陽光"
+      }
+    },
+    {
+      "templateIndex": 15,
+      "templateName": "daily15",
+      "path": "/resource_3/daily/daily15",
+      "title": {
+        "EN": "Color Burst",
+        "ZH": "色彩爆发",
+        "ZH_HK": "色彩爆發"
+      }
+    },
+    {
+      "templateIndex": 16,
+      "templateName": "daily16",
+      "path": "/resource_3/daily/daily16",
+      "title": {
+        "EN": "Blissful Trails",
+        "ZH": "幸福之路",
+        "ZH_HK": "幸福之路"
+      }
+    },
+    {
+      "templateIndex": 17,
+      "templateName": "daily17",
+      "path": "/resource_3/daily/daily17",
+      "title": {
+        "EN": "Happy Harmony",
+        "ZH": "幸福和谐",
+        "ZH_HK": "幸福和諧"
+      }
+    },
+    {
+      "templateIndex": 18,
+      "templateName": "daily18",
+      "path": "/resource_3/daily/daily18",
+      "title": {
+        "EN": "Sparkling Life",
+        "ZH": "闪耀人生",
+        "ZH_HK": "閃耀人生"
+      }
+    },
+    {
+      "templateIndex": 19,
+      "templateName": "daily19",
+      "path": "/resource_3/daily/daily19",
+      "title": {
+        "EN": "Gleam and Glow",
+        "ZH": "闪闪发光",
+        "ZH_HK": "閃閃發光"
+      }
+    },
+    {
+      "templateIndex": 20,
+      "templateName": "daily20",
+      "path": "/resource_3/daily/daily20",
+      "title": {
+        "EN": "Happy Vibes",
+        "ZH": "快乐氛围",
+        "ZH_HK": "快樂氛圍"
+      }
+    },
+    {
+      "templateIndex": 21,
+      "templateName": "daily21",
+      "path": "/resource_3/daily/daily21",
+      "title": {
+        "EN": "Joyful Chapters",
+        "ZH": "欢乐篇章",
+        "ZH_HK": "歡樂篇章"
+      }
+    }
+  ],
+  "sport": [
+    {
+      "templateIndex": 0,
+      "templateName": "sport0",
+      "path": "/resource_3/sport/sport0",
+      "title": {
+        "EN": "Start to Exercise",
+        "ZH": "开始运动",
+        "ZH_HK": "開始運動"
+      }
+    },
+    {
+      "templateIndex": 1,
+      "templateName": "sport1",
+      "path": "/resource_3/sport/sport1",
+      "title": {
+        "EN": "Football Game",
+        "ZH": "足球比赛",
+        "ZH_HK": "足球比賽"
+      }
+    },
+    {
+      "templateIndex": 2,
+      "templateName": "sport2",
+      "path": "/resource_3/sport/sport2",
+      "title": {
+        "EN": "Like a Marathon",
+        "ZH": "就像马拉松",
+        "ZH_HK": "就像馬拉松"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "sport3",
+      "path": "/resource_3/sport/sport3",
+      "title": {
+        "EN": "Sportive Life",
+        "ZH": "运动生活",
+        "ZH_HK": "運動生活"
+      }
+    },
+    {
+      "templateIndex": 4,
+      "templateName": "sport4",
+      "path": "/resource_3/sport/sport4",
+      "title": {
+        "EN": "Fit Together",
+        "ZH": "共同健身",
+        "ZH_HK": "共同健身"
+      }
+    },
+    {
+      "templateIndex": 5,
+      "templateName": "sport5",
+      "path": "/resource_3/sport/sport5",
+      "title": {
+        "EN": "Playful Day",
+        "ZH": "欢乐时光",
+        "ZH_HK": "歡樂時光"
+      }
+    },
+    {
+      "templateIndex": 6,
+      "templateName": "sport6",
+      "path": "/resource_3/sport/sport6",
+      "title": {
+        "EN": "Athletic Bliss",
+        "ZH": "运动之福",
+        "ZH_HK": "運動之福"
+      }
+    },
+    {
+      "templateIndex": 7,
+      "templateName": "sport7",
+      "path": "/resource_3/sport/sport7",
+      "title": {
+        "EN": "Sprint Life",
+        "ZH": "冲刺人生",
+        "ZH_HK": "衝刺人生"
+      }
+    },
+    {
+      "templateIndex": 8,
+      "templateName": "sport8",
+      "path": "/resource_3/sport/sport8",
+      "title": {
+        "EN": "Fitness Beat",
+        "ZH": "健身韵律",
+        "ZH_HK": "健身韻律"
+      }
+    },
+    {
+      "templateIndex": 9,
+      "templateName": "sport9",
+      "path": "/resource_3/sport/sport9",
+      "title": {
+        "EN": "Game Harmony",
+        "ZH": "比赛和谐",
+        "ZH_HK": "比賽和諧"
+      }
+    },
+    {
+      "templateIndex": 10,
+      "templateName": "sport10",
+      "path": "/resource_3/sport/sport10",
+      "title": {
+        "EN": "Run Joyfully",
+        "ZH": "欢乐奔跑",
+        "ZH_HK": "歡樂奔跑"
+      }
+    },
+    {
+      "templateIndex": 11,
+      "templateName": "sport11",
+      "path": "/resource_3/sport/sport11",
+      "title": {
+        "EN": "Sporty Spirit",
+        "ZH": "运动精神",
+        "ZH_HK": "運動精神"
+      }
+    },
+    {
+      "templateIndex": 12,
+      "templateName": "sport12",
+      "path": "/resource_3/sport/sport12",
+      "title": {
+        "EN": "Jump Into Fun",
+        "ZH": "享受乐趣",
+        "ZH_HK": "享受樂趣"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "sport13",
+      "path": "/resource_3/sport/sport13",
+      "title": {
+        "EN": "Speed Serve",
+        "ZH": "快速发球",
+        "ZH_HK": "快速發球"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "sport14",
+      "path": "/resource_3/sport/sport14",
+      "title": {
+        "EN": "Medal Hunt",
+        "ZH": "奖牌争夺",
+        "ZH_HK": "獎牌爭奪"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "sport15",
+      "path": "/resource_3/sport/sport15",
+      "title": {
+        "EN": "Champion Moments",
+        "ZH": "冠军时刻",
+        "ZH_HK": "冠軍時刻"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "sport16",
+      "path": "/resource_3/sport/sport16",
+      "title": {
+        "EN": "Winning Spirit",
+        "ZH": "胜利精神",
+        "ZH_HK": "勝利精神"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "sport17",
+      "path": "/resource_3/sport/sport17",
+      "title": {
+        "EN": "Game On",
+        "ZH": "比赛开始",
+        "ZH_HK": "比賽開始"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "sport18",
+      "path": "/resource_3/sport/sport18",
+      "title": {
+        "EN": "Court Dominance",
+        "ZH": "球场统治",
+        "ZH_HK": "球場統治"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "sport19",
+      "path": "/resource_3/sport/sport19",
+      "title": {
+        "EN": "Move Fast",
+        "ZH": "快速移动",
+        "ZH_HK": "快速移動"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "sport20",
+      "path": "/resource_3/sport/sport20",
+      "title": {
+        "EN": "Header Glory",
+        "ZH": "头球荣耀",
+        "ZH_HK": "頭球榮耀"
+      }
+    },
+    {
+      "templateIndex": 0,
+      "templateName": "sport21",
+      "path": "/resource_3/sport/sport21",
+      "title": {
+        "EN": "Run To Win",
+        "ZH": "奔跑取胜",
+        "ZH_HK": "奔跑取勝"
+      }
+    }
+  ],
+  "life": [
+    {
+      "templateIndex": 1,
+      "templateName": "life1",
+      "path": "/resource_3/life/life1",
+      "title": {
+        "EN": "Memory Lane",
+        "ZH": "记忆小巷",
+        "ZH_HK": "記憶小巷"
+      }
+    },
+    {
+      "templateIndex": 2,
+      "templateName": "life2",
+      "path": "/resource_3/life/life2",
+      "title": {
+        "EN": "Life's Snapshot",
+        "ZH": "生活快照",
+        "ZH_HK": "生活快照"
+      }
+    },
+    {
+      "templateIndex": 3,
+      "templateName": "life3",
+      "path": "/resource_3/life/life3",
+      "title": {
+        "EN": "Living Impress",
+        "ZH": "生活印象",
+        "ZH_HK": "生活印象"
+      }
+    },
+    {
+      "templateIndex": 4,
+      "templateName": "life4",
+      "path": "/resource_3/life/life4",
+      "title": {
+        "EN": "Time's Whispers",
+        "ZH": "时间低语",
+        "ZH_HK": "時間低語"
+      }
+    },
+    {
+      "templateIndex": 6,
+      "templateName": "life6",
+      "path": "/resource_3/life/life6",
+      "title": {
+        "EN": "Life's Symphony",
+        "ZH": "生命交响曲",
+        "ZH_HK": "生命交響曲"
+      }
+    },
+    {
+      "templateIndex": 7,
+      "templateName": "life7",
+      "path": "/resource_3/life/life7",
+      "title": {
+        "EN": "Moments Captured",
+        "ZH": "精彩瞬间",
+        "ZH_HK": "精彩瞬間"
+      }
+    },
+    {
+      "templateIndex": 8,
+      "templateName": "life8",
+      "path": "/resource_3/life/life8",
+      "title": {
+        "EN": "Life's Palette",
+        "ZH": "生活调色板",
+        "ZH_HK": "生活調色板"
+      }
+    },
+    {
+      "templateIndex": 10,
+      "templateName": "life10",
+      "path": "/resource_3/life/life10",
+      "title": {
+        "EN": "Living Letters",
+        "ZH": "生活信件",
+        "ZH_HK": "生活信件"
+      }
+    },
+    {
+      "templateIndex": 11,
+      "templateName": "life11",
+      "path": "/resource_3/life/life11",
+      "title": {
+        "EN": "Life's Fragments",
+        "ZH": "生活碎片",
+        "ZH_HK": "生活碎片"
+      }
+    }
+  ]
+}

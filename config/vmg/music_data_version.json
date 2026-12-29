@@ -1,0 +1,11 @@
+{
+  "code": "400",
+  "interval": "48",
+  "limits": [
+    {
+      "maxAppVersion": 310,
+      "minAppVersion": 0,
+      "strategy": "keep-sdcard"
+    }
+  ]
+}

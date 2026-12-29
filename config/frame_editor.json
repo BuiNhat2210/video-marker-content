@@ -1,0 +1,1314 @@
+{
+  "types": [
+    {
+      "type": "Simple",
+      "priority": 1
+    },
+    {
+      "type": "Polaroid",
+      "priority": 2,
+      "promotion": "Polaroid Frames",
+      "emoji": "\uD83D\uDCF8"
+    },
+    {
+      "type": "Campus",
+      "priority": 2,
+      "promotion": "Campus Moments",
+      "emoji": "\uD83C\uDF93"
+    },
+    {
+      "type": "Summer",
+      "priority": 1
+    },
+    {
+      "type": "Groovy",
+      "priority": 1
+    },
+    {
+      "type": "Valentine",
+      "priority": 0,
+      "promotion": "Happy Valentine's Day"
+    },
+    {
+      "type": "Festival"
+    },
+    {
+      "type": "Father's Day",
+      "priority": 0,
+      "promotion": "Happy Father's Day",
+      "emoji": "🏀"
+    },
+    {
+      "type": "Children's Day",
+      "priority": 0,
+      "promotion": "Happy Children's Day",
+      "emoji": "🏀"
+    },
+    {
+      "type": "Mother's Day",
+      "priority": 0,
+      "promotion": "Love you, Mom",
+      "emoji": "💖"
+    },
+    {
+      "type": "Thanksgiving"
+    },
+    {
+      "type": "Christmas"
+    },
+    {
+      "type": "Welcome 2025",
+      "priority": 0,
+      "promotion": "Happy New Year 2025"
+    },
+    {
+      "type": "Women's Day",
+      "priority": 0,
+      "promotion": "Happy Women's Day"
+    },
+    {
+      "type": "Easter Day",
+      "priority": 0,
+      "promotion": "Happy Easter Day",
+      "emoji": "🎊"
+    }
+  ],
+  "frames": [
+    {
+      "type": "Simple",
+      "preview": "data/frame/135/preview",
+      "frame": "frame/frame15"
+    },
+    {
+      "type": "Simple",
+      "preview": "data/frame/136/preview",
+      "frame": "frame/frame16"
+    },
+    {
+      "type": "Simple",
+      "preview": "data/frame/137/preview",
+      "frame": "frame/frame17"
+    },
+    {
+      "type": "Simple",
+      "preview": "data/frame/138/preview",
+      "frame": "frame/frame18"
+    },
+    {
+      "type": "Simple",
+      "preview": "data/frame/120/preview",
+      "frame": "0"
+    },
+    {
+      "type": "Simple",
+      "preview": "data/frame/122/preview",
+      "frame": "2"
+    },
+    {
+      "type": "Simple",
+      "preview": "data/frame/124/preview",
+      "frame": "4"
+    },
+    {
+      "type": "Simple",
+      "preview": "data/frame/130/preview",
+      "frame": "frame/frame10"
+    },
+    {
+      "type": "Simple",
+      "preview": "data/frame/132/preview",
+      "frame": "frame/frame12"
+    },
+    {
+      "type": "Simple",
+      "preview": "data/frame/134/preview",
+      "frame": "frame/frame14"
+    },
+    {
+      "type": "Simple",
+      "preview": "data/frame/112/preview",
+      "frame": "data/frame/112/112.zip"
+    },
+    {
+      "type": "Simple",
+      "preview": "data/frame/113/preview",
+      "frame": "data/frame/113/113.zip"
+    },
+    {
+      "type": "Simple",
+      "preview": "data/frame/114/preview",
+      "frame": "data/frame/114/114.zip"
+    },
+    {
+      "type": "Simple",
+      "preview": "data/frame/115/preview",
+      "frame": "data/frame/115/115.zip"
+    },
+    {
+      "type": "Simple",
+      "preview": "data/frame/101/preview",
+      "frame": "data/frame/101/101.zip"
+    },
+    {
+      "type": "Simple",
+      "preview": "data/frame/103/preview",
+      "frame": "data/frame/103/103.zip"
+    },
+    {
+      "type": "Simple",
+      "preview": "data/frame/109/preview",
+      "frame": "data/frame/109/109.zip"
+    },
+    {
+      "type": "Simple",
+      "preview": "data/frame/111/preview",
+      "frame": "data/frame/111/111.zip"
+    },
+    {
+      "type": "Simple",
+      "preview": "data/frame/151/preview",
+      "frame": "data/frame/151/151.zip"
+    },
+    {
+      "type": "Welcome 2025",
+      "preview": "data/frame/581/preview",
+      "frame": "data/frame/581/581.zip"
+    },
+    {
+      "type": "Welcome 2025",
+      "preview": "data/frame/586/preview",
+      "frame": "data/frame/586/586.zip"
+    },
+    {
+      "type": "Welcome 2025",
+      "preview": "data/frame/587/preview",
+      "frame": "data/frame/587/587.zip"
+    },
+    {
+      "type": "Welcome 2025",
+      "preview": "data/frame/588/preview",
+      "frame": "data/frame/588/588.zip"
+    },
+    {
+      "type": "Welcome 2025",
+      "preview": "data/frame/589/preview",
+      "frame": "data/frame/589/589.zip"
+    },
+    {
+      "type": "Welcome 2025",
+      "preview": "data/frame/378/preview",
+      "frame": "data/frame/378/378.zip"
+    },
+    {
+      "type": "Welcome 2025",
+      "preview": "data/frame/379/preview",
+      "frame": "data/frame/379/379.zip"
+    },
+    {
+      "type": "Welcome 2025",
+      "preview": "data/frame/380/preview",
+      "frame": "data/frame/380/380.zip"
+    },
+    {
+      "type": "Welcome 2025",
+      "preview": "data/frame/381/preview",
+      "frame": "data/frame/381/381.zip"
+    },
+    {
+      "type": "Welcome 2025",
+      "preview": "data/frame/382/preview",
+      "frame": "data/frame/382/382.zip"
+    },
+    {
+      "type": "Welcome 2025",
+      "preview": "data/frame/383/preview",
+      "frame": "data/frame/383/383.zip"
+    },
+    {
+      "type": "Welcome 2025",
+      "preview": "data/frame/302/preview",
+      "frame": "data/frame/302/302.zip"
+    },
+    {
+      "type": "Welcome 2025",
+      "preview": "data/frame/303/preview",
+      "frame": "data/frame/303/303.zip"
+    },
+    {
+      "type": "Welcome 2025",
+      "preview": "data/frame/305/preview",
+      "frame": "data/frame/305/305.zip"
+    },
+    {
+      "type": "Welcome 2025",
+      "preview": "data/frame/306/preview",
+      "frame": "data/frame/306/306.zip"
+    },
+    {
+      "type": "Welcome 2025",
+      "preview": "data/frame/308/preview",
+      "frame": "data/frame/308/308.zip"
+    },
+    {
+      "type": "Polaroid",
+      "preview": "data/frame/60/preview",
+      "frame": "data/frame/60/60.zip"
+    },
+    {
+      "type": "Polaroid",
+      "preview": "data/frame/62/preview",
+      "frame": "data/frame/62/62.zip"
+    },
+    {
+      "type": "Polaroid",
+      "preview": "data/frame/64/preview",
+      "frame": "data/frame/64/64.zip"
+    },
+    {
+      "type": "Polaroid",
+      "preview": "data/frame/70/preview",
+      "frame": "data/frame/70/70.zip"
+    },
+    {
+      "type": "Polaroid",
+      "preview": "data/frame/72/preview",
+      "frame": "data/frame/72/72.zip"
+    },
+    {
+      "type": "Polaroid",
+      "preview": "data/frame/153/preview",
+      "frame": "data/frame/153/153.zip"
+    },
+    {
+      "type": "Polaroid",
+      "preview": "data/frame/154/preview",
+      "frame": "data/frame/154/154.zip"
+    },
+    {
+      "type": "Polaroid",
+      "preview": "data/frame/155/preview",
+      "frame": "data/frame/155/155.zip"
+    },
+    {
+      "type": "Polaroid",
+      "preview": "data/frame/156/preview",
+      "frame": "data/frame/156/156.zip"
+    },
+    {
+      "type": "Polaroid",
+      "preview": "data/frame/73/preview",
+      "frame": "data/frame/73/73.zip"
+    },
+    {
+      "type": "Polaroid",
+      "preview": "data/frame/74/preview",
+      "frame": "data/frame/74/74.zip"
+    },
+    {
+      "type": "Polaroid",
+      "preview": "data/frame/75/preview",
+      "frame": "data/frame/75/75.zip"
+    },
+    {
+      "type": "Polaroid",
+      "preview": "data/frame/76/preview",
+      "frame": "data/frame/76/76.zip"
+    },
+    {
+      "type": "Christmas",
+      "preview": "data/frame/568/preview",
+      "frame": "data/frame/568/568.zip"
+    },
+    {
+      "type": "Christmas",
+      "preview": "data/frame/569/preview",
+      "frame": "data/frame/569/569.zip"
+    },
+    {
+      "type": "Christmas",
+      "preview": "data/frame/570/preview",
+      "frame": "data/frame/570/570.zip"
+    },
+    {
+      "type": "Christmas",
+      "preview": "data/frame/571/preview",
+      "frame": "data/frame/571/571.zip"
+    },
+    {
+      "type": "Christmas",
+      "preview": "data/frame/370/preview",
+      "frame": "data/frame/370/370.zip"
+    },
+    {
+      "type": "Christmas",
+      "preview": "data/frame/371/preview",
+      "frame": "data/frame/371/371.zip"
+    },
+    {
+      "type": "Christmas",
+      "preview": "data/frame/278/preview",
+      "frame": "data/frame/278/278.zip"
+    },
+    {
+      "type": "Christmas",
+      "preview": "data/frame/280/preview",
+      "frame": "data/frame/280/280.zip"
+    },
+    {
+      "type": "Christmas",
+      "preview": "data/frame/284/preview",
+      "frame": "data/frame/284/284.zip"
+    },
+    {
+      "type": "Christmas",
+      "preview": "data/frame/285/preview",
+      "frame": "data/frame/285/285.zip"
+    },
+    {
+      "type": "Christmas",
+      "preview": "data/frame/286/preview",
+      "frame": "data/frame/286/286.zip"
+    },
+    {
+      "type": "Christmas",
+      "preview": "data/frame/289/preview",
+      "frame": "data/frame/289/289.zip"
+    },
+    {
+      "type": "Christmas",
+      "preview": "data/frame/290/preview",
+      "frame": "data/frame/290/290.zip"
+    },
+    {
+      "type": "Christmas",
+      "preview": "data/frame/293/preview",
+      "frame": "data/frame/293/293.zip"
+    },
+    {
+      "type": "Christmas",
+      "preview": "data/frame/294/preview",
+      "frame": "data/frame/294/294.zip"
+    },
+    {
+      "type": "Valentine",
+      "preview": "data/frame/603/preview",
+      "frame": "data/frame/603/603.zip"
+    },
+    {
+      "type": "Valentine",
+      "preview": "data/frame/604/preview",
+      "frame": "data/frame/604/604.zip"
+    },
+    {
+      "type": "Valentine",
+      "preview": "data/frame/605/preview",
+      "frame": "data/frame/605/605.zip"
+    },
+    {
+      "type": "Valentine",
+      "preview": "data/frame/606/preview",
+      "frame": "data/frame/606/606.zip"
+    },
+    {
+      "type": "Valentine",
+      "preview": "data/frame/607/preview",
+      "frame": "data/frame/607/607.zip"
+    },
+    {
+      "type": "Valentine",
+      "preview": "data/frame/372/preview",
+      "frame": "data/frame/372/372.zip"
+    },
+    {
+      "type": "Valentine",
+      "preview": "data/frame/373/preview",
+      "frame": "data/frame/373/373.zip"
+    },
+    {
+      "type": "Valentine",
+      "preview": "data/frame/374/preview",
+      "frame": "data/frame/374/374.zip"
+    },
+    {
+      "type": "Valentine",
+      "preview": "data/frame/375/preview",
+      "frame": "data/frame/375/375.zip"
+    },
+    {
+      "type": "Valentine",
+      "preview": "data/frame/376/preview",
+      "frame": "data/frame/376/376.zip"
+    },
+    {
+      "type": "Valentine",
+      "preview": "data/frame/377/preview",
+      "frame": "data/frame/377/377.zip"
+    },
+    {
+      "type": "Valentine",
+      "preview": "data/frame/315/preview",
+      "frame": "data/frame/315/315.zip"
+    },
+    {
+      "type": "Valentine",
+      "preview": "data/frame/316/preview",
+      "frame": "data/frame/316/316.zip"
+    },
+    {
+      "type": "Valentine",
+      "preview": "data/frame/319/preview",
+      "frame": "data/frame/319/319.zip"
+    },
+    {
+      "type": "Valentine",
+      "preview": "data/frame/322/preview",
+      "frame": "data/frame/322/322.zip"
+    },
+    {
+      "type": "Valentine",
+      "preview": "data/frame/332/preview",
+      "frame": "data/frame/332/332.zip"
+    },
+    {
+      "type": "Valentine",
+      "preview": "data/frame/337/preview",
+      "frame": "data/frame/337/337.zip"
+    },
+    {
+      "type": "Valentine",
+      "preview": "data/frame/339/preview",
+      "frame": "data/frame/339/339.zip"
+    },
+    {
+      "type": "Groovy",
+      "preview": "data/frame/36/preview",
+      "frame": "data/frame/36/36.zip"
+    },
+    {
+      "type": "Groovy",
+      "preview": "data/frame/37/preview",
+      "frame": "data/frame/37/37.zip"
+    },
+    {
+      "type": "Groovy",
+      "preview": "data/frame/38/preview",
+      "frame": "data/frame/38/38.zip"
+    },
+    {
+      "type": "Groovy",
+      "preview": "data/frame/39/preview",
+      "frame": "data/frame/39/39.zip"
+    },
+    {
+      "type": "Groovy",
+      "preview": "data/frame/150/preview",
+      "frame": "data/frame/150/150.zip"
+    },
+    {
+      "type": "Groovy",
+      "preview": "data/frame/21/preview",
+      "frame": "data/frame/21/21.zip"
+    },
+    {
+      "type": "Groovy",
+      "preview": "data/frame/23/preview",
+      "frame": "data/frame/23/23.zip"
+    },
+    {
+      "type": "Groovy",
+      "preview": "data/frame/25/preview",
+      "frame": "data/frame/25/25.zip"
+    },
+    {
+      "type": "Groovy",
+      "preview": "data/frame/32/preview",
+      "frame": "data/frame/32/32.zip"
+    },
+    {
+      "type": "Groovy",
+      "preview": "data/frame/34/preview",
+      "frame": "data/frame/34/34.zip"
+    },
+    {
+      "type": "Groovy",
+      "preview": "data/frame/92/preview",
+      "frame": "data/frame/92/92.zip"
+    },
+    {
+      "type": "Groovy",
+      "preview": "data/frame/93/preview",
+      "frame": "data/frame/93/93.zip"
+    },
+    {
+      "type": "Groovy",
+      "preview": "data/frame/94/preview",
+      "frame": "data/frame/94/94.zip"
+    },
+    {
+      "type": "Groovy",
+      "preview": "data/frame/95/preview",
+      "frame": "data/frame/95/95.zip"
+    },
+    {
+      "type": "Groovy",
+      "preview": "data/frame/81/preview",
+      "frame": "data/frame/81/81.zip"
+    },
+    {
+      "type": "Groovy",
+      "preview": "data/frame/83/preview",
+      "frame": "data/frame/83/83.zip"
+    },
+    {
+      "type": "Groovy",
+      "preview": "data/frame/89/preview",
+      "frame": "data/frame/89/89.zip"
+    },
+    {
+      "type": "Groovy",
+      "preview": "data/frame/91/preview",
+      "frame": "data/frame/91/91.zip"
+    },
+    {
+      "type": "Groovy",
+      "preview": "data/frame/152/preview",
+      "frame": "data/frame/152/152.zip"
+    },
+    {
+      "type": "Campus",
+      "preview": "data/frame/503/preview",
+      "frame": "data/frame/503/503.zip"
+    },
+    {
+      "type": "Campus",
+      "preview": "data/frame/504/preview",
+      "frame": "data/frame/504/504.zip"
+    },
+    {
+      "type": "Campus",
+      "preview": "data/frame/505/preview",
+      "frame": "data/frame/505/505.zip"
+    },
+    {
+      "type": "Campus",
+      "preview": "data/frame/506/preview",
+      "frame": "data/frame/506/506.zip"
+    },
+    {
+      "type": "Summer",
+      "preview": "data/frame/514/preview",
+      "frame": "data/frame/514/514.zip"
+    },
+    {
+      "type": "Summer",
+      "preview": "data/frame/519/preview",
+      "frame": "data/frame/519/519.zip"
+    },
+    {
+      "type": "Summer",
+      "preview": "data/frame/520/preview",
+      "frame": "data/frame/520/520.zip"
+    },
+    {
+      "type": "Summer",
+      "preview": "data/frame/521/preview",
+      "frame": "data/frame/521/521.zip"
+    },
+    {
+      "type": "Summer",
+      "preview": "data/frame/522/preview",
+      "frame": "data/frame/522/522.zip"
+    },
+    {
+      "type": "Women's Day",
+      "preview": "data/frame/340/preview",
+      "frame": "data/frame/340/340.zip"
+    },
+    {
+      "type": "Women's Day",
+      "preview": "data/frame/341/preview",
+      "frame": "data/frame/341/341.zip"
+    },
+    {
+      "type": "Women's Day",
+      "preview": "data/frame/342/preview",
+      "frame": "data/frame/342/342.zip"
+    },
+    {
+      "type": "Women's Day",
+      "preview": "data/frame/343/preview",
+      "frame": "data/frame/343/343.zip"
+    },
+    {
+      "type": "Women's Day",
+      "preview": "data/frame/45/preview",
+      "frame": "data/frame/45/45.zip"
+    },
+    {
+      "real_name": "Father's Day",
+      "type": "Father's Day",
+      "preview": "data/frame/655/preview",
+      "frame": "data/frame/655/655.zip"
+    },
+    {
+      "real_name": "Father's Day",
+      "type": "Father's Day",
+      "preview": "data/frame/656/preview",
+      "frame": "data/frame/656/656.zip"
+    },
+    {
+      "real_name": "Father's Day",
+      "type": "Father's Day",
+      "preview": "data/frame/657/preview",
+      "frame": "data/frame/657/657.zip"
+    },
+    {
+      "real_name": "Father's Day",
+      "type": "Father's Day",
+      "preview": "data/frame/172/preview",
+      "frame": "data/frame/172/172.zip"
+    },
+    {
+      "real_name": "Father's Day",
+      "type": "Father's Day",
+      "preview": "data/frame/173/preview",
+      "frame": "data/frame/173/173.zip"
+    },
+    {
+      "real_name": "Father's Day",
+      "type": "Father's Day",
+      "preview": "data/frame/174/preview",
+      "frame": "data/frame/174/174.zip"
+    },
+    {
+      "real_name": "Father's Day",
+      "type": "Father's Day",
+      "preview": "data/frame/175/preview",
+      "frame": "data/frame/175/175.zip"
+    },
+    {
+      "real_name": "Father's Day",
+      "type": "Father's Day",
+      "preview": "data/frame/180/preview",
+      "frame": "data/frame/180/180.zip"
+    },
+    {
+      "real_name": "Father's Day",
+      "type": "Father's Day",
+      "preview": "data/frame/181/preview",
+      "frame": "data/frame/181/181.zip"
+    },
+    {
+      "real_name": "Father's Day",
+      "type": "Father's Day",
+      "preview": "data/frame/182/preview",
+      "frame": "data/frame/182/182.zip"
+    },
+    {
+      "real_name": "Father's Day",
+      "type": "Father's Day",
+      "preview": "data/frame/160/preview",
+      "frame": "data/frame/160/160.zip"
+    },
+    {
+      "real_name": "Father's Day",
+      "type": "Father's Day",
+      "preview": "data/frame/161/preview",
+      "frame": "data/frame/161/161.zip"
+    },
+    {
+      "real_name": "Father's Day",
+      "type": "Father's Day",
+      "preview": "data/frame/162/preview",
+      "frame": "data/frame/162/162.zip"
+    },
+    {
+      "real_name": "Father's Day",
+      "type": "Father's Day",
+      "preview": "data/frame/40/preview",
+      "frame": "data/frame/40/40.zip"
+    },
+    {
+      "real_name": "Father's Day",
+      "type": "Father's Day",
+      "preview": "data/frame/42/preview",
+      "frame": "data/frame/42/42.zip"
+    },
+    {
+      "real_name": "Father's Day",
+      "type": "Father's Day",
+      "preview": "data/frame/415/preview",
+      "frame": "data/frame/415/415.zip"
+    },
+    {
+      "real_name": "Father's Day",
+      "type": "Father's Day",
+      "preview": "data/frame/416/preview",
+      "frame": "data/frame/416/416.zip"
+    },
+    {
+      "real_name": "Father's Day",
+      "type": "Father's Day",
+      "preview": "data/frame/417/preview",
+      "frame": "data/frame/417/417.zip"
+    },
+    {
+      "real_name": "Father's Day",
+      "type": "Father's Day",
+      "preview": "data/frame/418/preview",
+      "frame": "data/frame/418/418.zip"
+    },
+    {
+      "real_name": "Easter Day",
+      "preview": "data/frame/623/preview",
+      "type": "Easter Day",
+      "frame": "data/frame/623/623.zip"
+    },
+    {
+      "real_name": "Easter Day",
+      "preview": "data/frame/624/preview",
+      "type": "Easter Day",
+      "frame": "data/frame/624/624.zip"
+    },
+    {
+      "real_name": "Easter Day",
+      "preview": "data/frame/625/preview",
+      "type": "Easter Day",
+      "frame": "data/frame/625/625.zip"
+    },
+    {
+      "real_name": "Mother's Day",
+      "preview": "data/frame/632/preview",
+      "type": "Mother's Day",
+      "frame": "data/frame/632/632.zip"
+    },
+    {
+      "real_name": "Mother's Day",
+      "preview": "data/frame/633/preview",
+      "type": "Mother's Day",
+      "frame": "data/frame/633/633.zip"
+    },
+    {
+      "real_name": "Mother's Day",
+      "preview": "data/frame/390/preview",
+      "type": "Mother's Day",
+      "frame": "data/frame/390/390.zip"
+    },
+    {
+      "real_name": "Mother's Day",
+      "preview": "data/frame/391/preview",
+      "type": "Mother's Day",
+      "frame": "data/frame/391/391.zip"
+    },
+    {
+      "real_name": "Mother's Day",
+      "preview": "data/frame/392/preview",
+      "type": "Mother's Day",
+      "frame": "data/frame/392/392.zip"
+    },
+    {
+      "real_name": "Mother's Day",
+      "preview": "data/frame/394/preview",
+      "type": "Mother's Day",
+      "frame": "data/frame/394/394.zip"
+    },
+    {
+      "real_name": "Children's Day",
+      "preview": "data/frame/643/preview",
+      "type": "Children's Day",
+      "frame": "data/frame/643/643.zip"
+    },
+    {
+      "real_name": "Children's Day",
+      "preview": "data/frame/644/preview",
+      "type": "Children's Day",
+      "frame": "data/frame/644/644.zip"
+    },
+    {
+      "real_name": "Children's Day",
+      "preview": "data/frame/645/preview",
+      "type": "Children's Day",
+      "frame": "data/frame/645/645.zip"
+    },
+    {
+      "real_name": "Children's Day",
+      "preview": "data/frame/399/preview",
+      "type": "Children's Day",
+      "frame": "data/frame/399/399.zip"
+    },
+    {
+      "real_name": "Children's Day",
+      "preview": "data/frame/400/preview",
+      "type": "Children's Day",
+      "frame": "data/frame/400/400.zip"
+    },
+    {
+      "real_name": "Children's Day",
+      "preview": "data/frame/401/preview",
+      "type": "Children's Day",
+      "frame": "data/frame/401/401.zip"
+    },
+    {
+      "real_name": "Children's Day",
+      "preview": "data/frame/402/preview",
+      "type": "Children's Day",
+      "frame": "data/frame/402/402.zip"
+    },
+    {
+      "real_name": "Children's Day",
+      "type": "Children's Day",
+      "preview": "data/frame/44/preview",
+      "frame": "data/frame/44/44.zip"
+    },
+    {
+      "real_name": "Children's Day",
+      "type": "Children's Day",
+      "preview": "data/frame/157/preview",
+      "frame": "data/frame/157/157.zip"
+    },
+    {
+      "real_name": "Children's Day",
+      "type": "Children's Day",
+      "preview": "data/frame/158/preview",
+      "frame": "data/frame/158/158.zip"
+    },
+    {
+      "real_name": "Children's Day",
+      "type": "Children's Day",
+      "preview": "data/frame/159/preview",
+      "frame": "data/frame/159/159.zip"
+    },
+    {
+      "real_name": "Children's Day",
+      "type": "Children's Day",
+      "preview": "data/frame/183/preview",
+      "frame": "data/frame/183/183.zip"
+    },
+    {
+      "real_name": "Children's Day",
+      "type": "Children's Day",
+      "preview": "data/frame/184/preview",
+      "frame": "data/frame/184/184.zip"
+    },
+    {
+      "real_name": "Children's Day",
+      "type": "Children's Day",
+      "preview": "data/frame/46/preview",
+      "frame": "data/frame/46/46.zip"
+    },
+    {
+      "real_name": "Children's Day",
+      "type": "Children's Day",
+      "preview": "data/frame/47/preview",
+      "frame": "data/frame/47/47.zip"
+    },
+    {
+      "real_name": "Children's Day",
+      "type": "Children's Day",
+      "preview": "data/frame/48/preview",
+      "frame": "data/frame/48/48.zip"
+    },
+    {
+      "real_name": "Children's Day",
+      "type": "Children's Day",
+      "preview": "data/frame/49/preview",
+      "frame": "data/frame/49/49.zip"
+    },
+    {
+      "real_name": "Easter Day",
+      "preview": "data/frame/350/preview",
+      "type": "Easter Day",
+      "frame": "data/frame/350/350.zip"
+    },
+    {
+      "real_name": "Easter Day",
+      "preview": "data/frame/351/preview",
+      "type": "Easter Day",
+      "frame": "data/frame/351/351.zip"
+    },
+    {
+      "real_name": "Easter Day",
+      "preview": "data/frame/352/preview",
+      "type": "Easter Day",
+      "frame": "data/frame/352/352.zip"
+    },
+    {
+      "real_name": "Easter Day",
+      "preview": "data/frame/353/preview",
+      "type": "Easter Day",
+      "frame": "data/frame/353/353.zip"
+    },
+    {
+      "real_name": "Valentine",
+      "type": "Festival",
+      "preview": "data/frame/168/preview",
+      "frame": "data/frame/168/168.zip"
+    },
+    {
+      "real_name": "Valentine",
+      "type": "Festival",
+      "preview": "data/frame/169/preview",
+      "frame": "data/frame/169/169.zip"
+    },
+    {
+      "real_name": "Valentine",
+      "type": "Festival",
+      "preview": "data/frame/170/preview",
+      "frame": "data/frame/170/170.zip"
+    },
+    {
+      "real_name": "Valentine",
+      "type": "Festival",
+      "preview": "data/frame/171/preview",
+      "frame": "data/frame/171/171.zip"
+    },
+    {
+      "real_name": "Valentine",
+      "type": "Festival",
+      "preview": "data/frame/185/preview",
+      "frame": "data/frame/185/185.zip"
+    },
+    {
+      "real_name": "Holi",
+      "type": "Festival",
+      "preview": "data/frame/360/preview",
+      "frame": "data/frame/360/360.zip"
+    },
+    {
+      "real_name": "Holi",
+      "type": "Festival",
+      "preview": "data/frame/361/preview",
+      "frame": "data/frame/361/361.zip"
+    },
+    {
+      "real_name": "Holi",
+      "type": "Festival",
+      "preview": "data/frame/362/preview",
+      "frame": "data/frame/362/362.zip"
+    },
+    {
+      "real_name": "Holi",
+      "type": "Festival",
+      "preview": "data/frame/363/preview",
+      "frame": "data/frame/363/363.zip"
+    },
+    {
+      "real_name": "Halloween",
+      "type": "Festival",
+      "preview": "data/frame/57/preview",
+      "frame": "data/frame/57/57.zip"
+    },
+    {
+      "real_name": "Halloween",
+      "type": "Festival",
+      "preview": "data/frame/59/preview",
+      "frame": "data/frame/59/59.zip"
+    },
+    {
+      "real_name": "Halloween",
+      "type": "Festival",
+      "preview": "data/frame/163/preview",
+      "frame": "data/frame/163/163.zip"
+    },
+    {
+      "real_name": "Halloween",
+      "type": "Festival",
+      "preview": "data/frame/164/preview",
+      "frame": "data/frame/164/164.zip"
+    },
+    {
+      "real_name": "Halloween",
+      "type": "Festival",
+      "preview": "data/frame/165/preview",
+      "frame": "data/frame/165/165.zip"
+    },
+    {
+      "real_name": "Halloween",
+      "type": "Festival",
+      "preview": "data/frame/166/preview",
+      "frame": "data/frame/166/166.zip"
+    },
+    {
+      "real_name": "Halloween",
+      "type": "Festival",
+      "preview": "data/frame/167/preview",
+      "frame": "data/frame/167/167.zip"
+    },
+    {
+      "real_name": "Halloween",
+      "type": "Festival",
+      "preview": "data/frame/186/preview",
+      "frame": "data/frame/186/186.zip"
+    },
+    {
+      "real_name": "Halloween",
+      "type": "Festival",
+      "preview": "data/frame/524/preview",
+      "frame": "data/frame/524/524.zip"
+    },
+    {
+      "real_name": "Halloween",
+      "type": "Festival",
+      "preview": "data/frame/526/preview",
+      "frame": "data/frame/526/526.zip"
+    },
+    {
+      "real_name": "Halloween",
+      "type": "Festival",
+      "preview": "data/frame/532/preview",
+      "frame": "data/frame/532/532.zip"
+    },
+    {
+      "real_name": "Halloween",
+      "type": "Festival",
+      "preview": "data/frame/538/preview",
+      "frame": "data/frame/538/538.zip"
+    },
+    {
+      "real_name": "Halloween",
+      "type": "Festival",
+      "preview": "data/frame/177/preview",
+      "frame": "data/frame/177/177.zip"
+    },
+    {
+      "real_name": "Halloween",
+      "type": "Festival",
+      "preview": "data/frame/176/preview",
+      "frame": "data/frame/176/176.zip"
+    },
+    {
+      "real_name": "Halloween",
+      "type": "Festival",
+      "preview": "data/frame/179/preview",
+      "frame": "data/frame/179/179.zip"
+    },
+    {
+      "real_name": "Halloween",
+      "type": "Festival",
+      "preview": "data/frame/178/preview",
+      "frame": "data/frame/178/178.zip"
+    },
+    {
+      "type": "Thanksgiving",
+      "preview": "data/frame/540/preview",
+      "frame": "data/frame/540/540.zip"
+    },
+    {
+      "type": "Thanksgiving",
+      "preview": "data/frame/551/preview",
+      "frame": "data/frame/551/551.zip"
+    },
+    {
+      "type": "Thanksgiving",
+      "preview": "data/frame/553/preview",
+      "frame": "data/frame/553/553.zip"
+    },
+    {
+      "type": "Thanksgiving",
+      "preview": "data/frame/554/preview",
+      "frame": "data/frame/554/554.zip"
+    },
+    {
+      "type": "Thanksgiving",
+      "preview": "data/frame/555/preview",
+      "frame": "data/frame/555/555.zip"
+    },
+    {
+      "type": "Women's Day",
+      "preview": "data/frame/610/preview",
+      "frame": "data/frame/610/610.zip"
+    },
+    {
+      "type": "Women's Day",
+      "preview": "data/frame/613/preview",
+      "frame": "data/frame/613/613.zip"
+    }
+  ],
+  "languages": {
+    "de": {
+      "Festival": "Festival",
+      "Christmas": "Weihnachten",
+      "Summer": "Sommer",
+      "Simple": "Einfach"
+    },
+    "hi": {
+      "Happy Easter Day": "हैप्पी ईस्टर",
+      "Christmas": "क्रिसमस",
+      "Summer": "गर्मी",
+      "Simple": "सरल"
+    },
+    "ru": {
+      "Festival": "Фестиваль",
+      "Happy Easter Day": "Счастливой Пасхи",
+      "Christmas": "Рождество",
+      "Summer": "Лето",
+      "Simple": "Простой"
+    },
+    "pt": {
+      "Festival": "Festival",
+      "Happy Easter Day": "Feliz Páscoa",
+      "Summer": "Verão"
+    },
+    "fr": {
+      "Festival": "Festival",
+      "Christmas": "Noël",
+      "Summer": "Eté",
+      "Simple": "Simple"
+    },
+    "zh_TW": {
+      "Campus": "校園",
+      "Festival": "節日卡通",
+      "Happy Valentine's Day": "情人節快樂",
+      "Christmas": "耶誕節",
+      "Easter Day": "復活節",
+      "Polaroid": "拍立得",
+      "Happy New Year 2025": "新年快樂2025",
+      "Summer": "夏天",
+      "Groovy": "時髦",
+      "Thanksgiving": "感恩節",
+      "Simple": "簡單",
+      "Women's Day": "婦女節",
+      "Happy Easter Day": "復活節快樂",
+      "Welcome 2025": "迎接2025",
+      "Valentine": "情人節",
+      "Happy Women's Day": "婦女節快樂"
+    },
+    "uk": {
+      "Christmas": "Різдво",
+      "Summer": "Літо",
+      "Simple": "Простой"
+    },
+    "sk": {
+      "Christmas": "Vianoce",
+      "Simple": "Jednoduché"
+    },
+    "sv": {
+      "Christmas": "Jul",
+      "Summer": "Sommar",
+      "Simple": "Enkel"
+    },
+    "ko": {
+      "Festival": "축제",
+      "Happy Easter Day": "해피 이스터",
+      "Christmas": "크리스마스",
+      "Summer": "여름",
+      "Simple": "심플"
+    },
+    "in": {
+      "Festival": "Festival",
+      "Christmas": "Natal",
+      "Summer": "Musim panas",
+      "Simple": "Sederhana"
+    },
+    "ms": {
+      "Festival": "Festival",
+      "Summer": "Musim panas"
+    },
+    "en": {
+      "Campus": "Campus",
+      "Festival": "Festival",
+      "Happy Valentine's Day": "Happy Valentine's Day",
+      "Christmas": "Christmas",
+      "Easter Day": "Easter Day",
+      "Polaroid": "Polaroid",
+      "Happy New Year 2025": "Happy New Year 2025",
+      "Summer": "Summer",
+      "Groovy": "Groovy",
+      "Thanksgiving": "Thanksgiving",
+      "Simple": "Simple",
+      "Women's Day": "Women's Day",
+      "Happy Easter Day": "Happy Easter Day",
+      "Welcome 2025": "Welcome 2025",
+      "Valentine": "Valentine",
+      "Happy Women's Day": "Happy Women's Day"
+    },
+    "it": {
+      "Festival": "Festival",
+      "Christmas": "Natale",
+      "Summer": "Estate",
+      "Simple": "Semplice"
+    },
+    "es": {
+      "Festival": "Festival",
+      "Christmas": "Navidad",
+      "Summer": "Verano",
+      "Simple": "Simple"
+    },
+    "cs": {
+      "Festival": "Festival",
+      "Christmas": "Vánoce",
+      "Summer": "Léto",
+      "Simple": "Jednoduché"
+    },
+    "ar": {
+      "Festival": "مهرجان",
+      "Happy Easter Day": "عيد فصح سعيد",
+      "Simple": "بسيط"
+    },
+    "vi": {
+      "Festival": "Lễ hội",
+      "Christmas": "Giáng sinh",
+      "Summer": "Mùa hè",
+      "Simple": "Đơn giản"
+    },
+    "th": {
+      "Festival": "งานเทศกาล",
+      "Christmas": "คริสต์มาส",
+      "Summer": "ฤดูร้อน",
+      "Simple": "อย่างง่าย"
+    },
+    "ja": {
+      "Festival": "祭り",
+      "Happy Easter Day": "ハッピーイースター",
+      "Christmas": "クリスマス",
+      "Summer": "夏",
+      "Simple": "シンプル"
+    },
+    "zh_CN": {
+      "Campus": "校园",
+      "Festival": "节日",
+      "Happy Valentine's Day": "情人节快乐",
+      "Christmas": "圣诞节",
+      "Easter Day": "复活节",
+      "Polaroid": "拍立得",
+      "Happy New Year 2025": "新年快乐2025",
+      "Summer": "夏天",
+      "Groovy": "时髦",
+      "Thanksgiving": "感恩节",
+      "Simple": "简单",
+      "Women's Day": "妇女节",
+      "Happy Easter Day": "复活节快乐",
+      "Welcome 2025": "迎接2025",
+      "Valentine": "情人节",
+      "Happy Women's Day": "妇女节快乐"
+    },
+    "pl": {
+      "Festival": "Festiwal",
+      "Christmas": "Boże narodzenie",
+      "Summer": "Lato",
+      "Simple": "Prosty"
+    },
+    "da": {
+      "Christmas": "Jul",
+      "Summer": "Sommer",
+      "Simple": "Simpel"
+    },
+    "ro": {
+      "Christmas": "Crăciun",
+      "Summer": "Vară",
+      "Simple": "Simplu"
+    },
+    "nl": {
+      "Festival": "Festival",
+      "Christmas": "Kerstmis",
+      "Summer": "Zomer",
+      "Simple": "Eenvoudig"
+    },
+    "tr": {
+      "Festival": "Festival",
+      "Christmas": "Yeni yıl",
+      "Summer": "Yaz",
+      "Simple": "Basit"
+    }
+  }
+}

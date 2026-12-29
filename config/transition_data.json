@@ -1,0 +1,784 @@
+{
+	"data": {
+		"Mix": [
+			{
+				"name": "SERIES2",
+				"resource": "transition_resource3/move_push_b"
+			},
+			{
+				"name": "SERIES9",
+				"resource": "transition_resource3/tran_pag_carton7"
+			},
+			{
+				"name": "SERIES6",
+				"resource": "transition_resource3/tran_pag_camera1"
+			},
+			{
+				"name": "SERIES12",
+				"resource": "transition_resource3/tran_pag_boom3"
+			},
+			{
+				"name": "SERIES10",
+				"resource": "transition_resource3/tran_pag_boom2"
+			},
+			{
+				"name": "SERIES1",
+				"resource": "transition_resource3/shade_square_re"
+			},
+			{
+				"name": "SERIES13",
+				"resource": "transition_resource3/tran_pag_glitch1"
+			},
+			{
+				"name": "SERIES3",
+				"resource": "transition_resource3/circlerotate"
+			},
+			{
+				"name": "SERIES11",
+				"resource": "transition_resource3/tran_pag_leaf2"
+			},
+			{
+				"name": "SERIES15",
+				"resource": "transition_resource3/tran_pag_paper2"
+			},
+			{
+				"name": "SERIES14",
+				"resource": "transition_resource3/tran_pag_flow1"
+			},
+			{
+				"name": "SERIES8",
+				"resource": "transition_resource3/tran_pag_carton5"
+			},
+			{
+				"name": "SERIES7",
+				"resource": "transition_resource3/tran_pag_carton1"
+			},
+			{
+				"name": "SERIES4",
+				"resource": "transition_resource3/shade_split"
+			},
+			{
+				"name": "SERIES5",
+				"resource": "transition_resource3/fade"
+			}
+		],
+		"Classic": [
+			{
+				"name": "READ_BOOK",
+				"resource": "transition_resource3/readbook"
+			},
+			{
+				"name": "FADE_IN",
+				"resource": "transition_resource3/fade"
+			},
+			{
+				"name": "BLUR",
+				"resource": "transition_resource3/blur"
+			},
+			{
+				"name": "FLASH_BLACK",
+				"resource": "transition_resource3/flashblack"
+			},
+			{
+				"name": "TRIANGLE",
+				"resource": "transition_resource3/triangle"
+			},
+			{
+				"name": "SHADE_REVEAL_RE",
+				"resource": "transition_resource3/shade_reveal_re"
+			},
+			{
+				"name": "CIRCLE_ROTATE",
+				"resource": "transition_resource3/circlerotate"
+			},
+			{
+				"name": "SHADE_TWO_LINE_CLOCK",
+				"resource": "transition_resource3/shade_two_clock"
+			},
+			{
+				"name": "SHADE_REVEAL",
+				"resource": "transition_resource3/shade_reveal"
+			},
+			{
+				"name": "WIPE_LEFT",
+				"resource": "transition_resource3/wipe"
+			},
+			{
+				"name": "FLASH_WHITE",
+				"resource": "transition_resource3/flashwhite"
+			},
+			{
+				"name": "SHADE_DISSOLVE",
+				"resource": "transition_resource3/shade_dissolve"
+			},
+			{
+				"name": "PAG_SHAPE1",
+				"resource": "transition_resource3/tran_pag_shape1"
+			},
+			{
+				"name": "PAG_SHAPE2",
+				"resource": "transition_resource3/tran_pag_shape2"
+			}
+		],
+		"Slide": [
+			{
+				"name": "MOVE_TOP",
+				"resource": "transition_resource3/move_top"
+			},
+			{
+				"name": "MOVE_BOTTOM",
+				"resource": "transition_resource3/move_bottom"
+			},
+			{
+				"name": "MOVE_LEFT",
+				"resource": "transition_resource3/move_left"
+			},
+			{
+				"name": "MOVE_RIGHT",
+				"resource": "transition_resource3/move_right"
+			},
+			{
+				"name": "MOVE_PUSH_L",
+				"resource": "transition_resource3/move_push_l"
+			},
+			{
+				"name": "MOVE_PUSH_B",
+				"resource": "transition_resource3/move_push_b"
+			},
+			{
+				"name": "MOVE_PUSH_T",
+				"resource": "transition_resource3/move_push_t"
+			},
+			{
+				"name": "MOVE_PUSH_R",
+				"resource": "transition_resource3/move_push_r"
+			},
+			{
+				"name": "PAG_SHAPE20",
+				"resource": "transition_resource3/tran_pag_shape20"
+			},
+			{
+				"name": "PAG_SHAPE5",
+				"resource": "transition_resource3/tran_pag_shape5"
+			},
+			{
+				"name": "PAG_SHAPE6",
+				"resource": "transition_resource3/tran_pag_shape6"
+			},
+			{
+				"name": "PAG_SHAPE7",
+				"resource": "transition_resource3/tran_pag_shape7"
+			},
+			{
+				"name": "PAG_SHAPE8",
+				"resource": "transition_resource3/tran_pag_shape8"
+			},
+			{
+				"name": "PAG_SHAPE9",
+				"resource": "transition_resource3/tran_pag_shape9"
+			}
+		],
+		"Grid": [
+			{
+				"name": "GRID_SHOP",
+				"resource": "transition_resource3/gridshop"
+			},
+			{
+				"name": "SHADE_BAR_CROSS",
+				"resource": "transition_resource3/shade_bar_croass"
+			},
+			{
+				"name": "SHADE_BAR_CROSS_Y",
+				"resource": "transition_resource3/shade_bar_croass_y"
+			},
+			{
+				"name": "SHADE_LANDSCAPE",
+				"resource": "transition_resource3/shutter_vertical"
+			},
+			{
+				"name": "SHADE_FOUR_CORNER",
+				"resource": "transition_resource3/shade_four_corner"
+			},
+			{
+				"name": "SQUARE_TWINKLE",
+				"resource": "transition_resource3/square_twinkle"
+			},
+			{
+				"name": "SHADE_PORTRAIT",
+				"resource": "transition_resource3/shutter_horizontal"
+			},
+			{
+				"name": "SHADE_FOUR_CORNER_RE",
+				"resource": "transition_resource3/shade_four_corner_re"
+			},
+			{
+				"name": "SHADE_MULTI_SQUARE",
+				"resource": "transition_resource3/shade_multi_square"
+			},
+			{
+				"name": "SHADE_MULTI_DIAMOND_RE",
+				"resource": "transition_resource3/shade_multi_diamond_re"
+			},
+			{
+				"name": "SHADE_MULTI_SQUARE_RE",
+				"resource": "transition_resource3/shade_multi_square_re"
+			},
+			{
+				"name": "SHADE_RANDOMBAR",
+				"resource": "transition_resource3/shade_randombar"
+			},
+			{
+				"name": "SHADE_MULTI_TRIANGLE",
+				"resource": "transition_resource3/shade_multi_triangle"
+			},
+			{
+				"name": "SHADE_MULTI_DIAMOND",
+				"resource": "transition_resource3/shade_multi_diamond"
+			},
+			{
+				"name": "PAG_SHAPE17",
+				"resource": "transition_resource3/tran_pag_shape17"
+			},
+			{
+				"name": "PAG_SHAPE18",
+				"resource": "transition_resource3/tran_pag_shape18"
+			},
+			{
+				"name": "PAG_SHAPE19",
+				"resource": "transition_resource3/tran_pag_shape19"
+			}
+		],
+		"Graph": [
+			{
+				"name": "SHADE_DIAMOND_RE",
+				"resource": "transition_resource3/shade_diamond_re"
+			},
+			{
+				"name": "HEART_SHAPE",
+				"resource": "transition_resource3/heart"
+			},
+			{
+				"name": "WHOLE_ZOOM",
+				"resource": "transition_resource3/wholezoom"
+			},
+			{
+				"name": "SHADE_PLUS",
+				"resource": "transition_resource3/shade_plus"
+			},
+			{
+				"name": "OVAL_ZOOM",
+				"resource": "transition_resource3/ovalzoom"
+			},
+			{
+				"name": "SHADE_PLUS_RE",
+				"resource": "transition_resource3/shade_plus_re"
+			},
+			{
+				"name": "CIRCLE_ZOOM",
+				"resource": "transition_resource3/circlerzoom"
+			},
+			{
+				"name": "SHADE_DIAMOND",
+				"resource": "transition_resource3/shade_diamond"
+			},
+			{
+				"name": "SHADE_SQUARE",
+				"resource": "transition_resource3/shade_square"
+			},
+			{
+				"name": "SHADE_SPLIT_RE",
+				"resource": "transition_resource3/shade_split_re"
+			},
+			{
+				"name": "SHADE_SQUARE_RE",
+				"resource": "transition_resource3/shade_square_re"
+			},
+			{
+				"name": "SHADE_SPLIT",
+				"resource": "transition_resource3/shade_split"
+			},
+			{
+				"name": "PAG_SHAPE3",
+				"resource": "transition_resource3/tran_pag_shape3"
+			},
+			{
+				"name": "PAG_SHAPE4",
+				"resource": "transition_resource3/tran_pag_shape4"
+			}
+		],
+		"Rock": [
+			{
+				"name": "SQUARE_3D",
+				"resource": "transition_resource3/square_3d"
+			},
+			{
+				"name": "WAVE",
+				"resource": "transition_resource3/wave"
+			},
+			{
+				"name": "SHAKE",
+				"resource": "transition_resource3/shake"
+			},
+			{
+				"name": "HAHA_MIRROR",
+				"resource": "transition_resource3/hahamirror"
+			},
+			{
+				"name": "SHADE_MOVE_SHUTTER",
+				"resource": "transition_resource3/shade_shutter_move"
+			},
+			{
+				"name": "ROTATE_AXIS_Y",
+				"resource": "transition_resource3/rotate_axis_y"
+			},
+			{
+				"name": "THUMB_MOVE",
+				"resource": "transition_resource3/thumbmove"
+			},
+			{
+				"name": "PAG_SHAPE10",
+				"resource": "transition_resource3/tran_pag_shape10"
+			},
+			{
+				"name": "PAG_SHAPE11",
+				"resource": "transition_resource3/tran_pag_shape11"
+			},
+			{
+				"name": "PAG_SHAPE12",
+				"resource": "transition_resource3/tran_pag_shape12"
+			},
+			{
+				"name": "PAG_SHAPE13",
+				"resource": "transition_resource3/tran_pag_shape13"
+			},
+			{
+				"name": "PAG_SHAPE14",
+				"resource": "transition_resource3/tran_pag_shape14"
+			},
+			{
+				"name": "PAG_SHAPE15",
+				"resource": "transition_resource3/tran_pag_shape15"
+			},
+			{
+				"name": "PAG_SHAPE16",
+				"resource": "transition_resource3/tran_pag_shape16"
+			}
+		],
+		"Interest": [
+			{
+				"name": "PAG_INTEREST_CAMERA3",
+				"resource": "transition_resource3/tran_pag_camera3"
+			},
+			{
+				"name": "PAG_INTEREST_HEART3",
+				"resource": "transition_resource3/tran_pag_heart3"
+			},
+			{
+				"name": "PAG_INTEREST_HEART2",
+				"resource": "transition_resource3/tran_pag_heart2"
+			},
+			{
+				"name": "PAG_INTEREST_HEART1",
+				"resource": "transition_resource3/tran_pag_heart1"
+			},
+			{
+				"name": "PAG_INTEREST_STAR1",
+				"resource": "transition_resource3/tran_pag_star1"
+			},
+			{
+				"name": "PAG_INTEREST_EMOJI3",
+				"resource": "transition_resource3/tran_pag_emoji3"
+			},
+			{
+				"name": "PAG_INTEREST_EMOJI2",
+				"resource": "transition_resource3/tran_interest_emoji2"
+			},
+			{
+				"name": "PAG_INTEREST_EMOJI1",
+				"resource": "transition_resource3/tran_interest_emoji1"
+			},
+			{
+				"name": "PAG_INTEREST_COMMON1",
+				"resource": "transition_resource3/tran_interest_common1"
+			},
+			{
+				"name": "PAG_INTEREST_COMMON2",
+				"resource": "transition_resource3/tran_interest_common2"
+			},
+			{
+				"name": "PAG_INTEREST_CAMERA2",
+				"resource": "transition_resource3/tran_pag_camera2"
+			},
+			{
+				"name": "PAG_INTEREST_CAMERA1",
+				"resource": "transition_resource3/tran_pag_camera1"
+			},
+			{
+				"name": "PAG_INTEREST_PAPER4",
+				"resource": "transition_resource3/tran_pag_paper4"
+			},
+			{
+				"name": "PAG_INTEREST_PAPER2",
+				"resource": "transition_resource3/tran_pag_paper2"
+			},
+			{
+				"name": "PAG_INTEREST_PAPER1",
+				"resource": "transition_resource3/tran_pag_paper1"
+			},
+			{
+				"name": "PAG_INTEREST_PAPER3",
+				"resource": "transition_resource3/tran_pag_paper3"
+			},
+			{
+				"name": "PAG_INTEREST_FACE1",
+				"resource": "transition_resource3/tran_pag_face1"
+			},
+			{
+				"name": "PAG_INTEREST_LEAF5",
+				"resource": "transition_resource3/tran_pag_leaf5"
+			},
+			{
+				"name": "PAG_INTEREST_LEAF1",
+				"resource": "transition_resource3/tran_pag_leaf1"
+			},
+			{
+				"name": "PAG_INTEREST_LEAF3",
+				"resource": "transition_resource3/tran_pag_leaf3"
+			},
+			{
+				"name": "PAG_INTEREST_LEAF4",
+				"resource": "transition_resource3/tran_pag_leaf4"
+			},
+			{
+				"name": "PAG_INTEREST_LEAF2",
+				"resource": "transition_resource3/tran_pag_leaf2"
+			},
+			{
+				"name": "PAG_PEN6",
+				"resource": "transition_resource3/tran_pag_pen6"
+			},
+			{
+				"name": "PAG_PEN2",
+				"resource": "transition_resource3/tran_pag_pen2"
+			},
+			{
+				"name": "PAG_PEN3",
+				"resource": "transition_resource3/tran_pag_pen3"
+			},
+			{
+				"name": "PAG_PEN8",
+				"resource": "transition_resource3/tran_pag_pen8"
+			},
+			{
+				"name": "PAG_PEN1",
+				"resource": "transition_resource3/tran_pag_pen1"
+			},
+			{
+				"name": "PAG_PEN4",
+				"resource": "transition_resource3/tran_pag_pen4"
+			},
+			{
+				"name": "PAG_PEN7",
+				"resource": "transition_resource3/tran_pag_pen7"
+			},
+			{
+				"name": "PAG_PEN5",
+				"resource": "transition_resource3/tran_pag_pen5"
+			}
+		],
+		"Mg": [
+			{
+				"name": "PAG_MG19",
+				"resource": "transition_resource3/tran_pag_mg19"
+			},
+			{
+				"name": "PAG_MG18",
+				"resource": "transition_resource3/tran_pag_mg18"
+			},
+			{
+				"name": "PAG_MG17",
+				"resource": "transition_resource3/tran_pag_mg17"
+			},
+			{
+				"name": "PAG_MG15",
+				"resource": "transition_resource3/tran_pag_mg15"
+			},
+			{
+				"name": "PAG_MG16",
+				"resource": "transition_resource3/tran_pag_mg16"
+			},
+			{
+				"name": "PAG_MG9",
+				"resource": "transition_resource3/tran_pag_mg9"
+			},
+			{
+				"name": "PAG_MG7",
+				"resource": "transition_resource3/tran_pag_mg7"
+			},
+			{
+				"name": "PAG_MG14",
+				"resource": "transition_resource3/tran_pag_mg14"
+			},
+			{
+				"name": "PAG_MG11",
+				"resource": "transition_resource3/tran_pag_mg11"
+			},
+			{
+				"name": "PAG_MG8",
+				"resource": "transition_resource3/tran_pag_mg8"
+			},
+			{
+				"name": "PAG_MG12",
+				"resource": "transition_resource3/tran_pag_mg12"
+			},
+			{
+				"name": "PAG_MG13",
+				"resource": "transition_resource3/tran_pag_mg13"
+			},
+			{
+				"name": "PAG_MG10",
+				"resource": "transition_resource3/tran_pag_mg10"
+			},
+			{
+				"name": "PAG_CARTON2",
+				"resource": "transition_resource3/tran_pag_carton2"
+			},
+			{
+				"name": "PAG_CARTON4",
+				"resource": "transition_resource3/tran_pag_carton4"
+			},
+			{
+				"name": "PAG_CARTON1",
+				"resource": "transition_resource3/tran_pag_carton1"
+			},
+			{
+				"name": "PAG_CARTON3",
+				"resource": "transition_resource3/tran_pag_carton3"
+			},
+			{
+				"name": "PAG_CARTON5",
+				"resource": "transition_resource3/tran_pag_carton5"
+			},
+			{
+				"name": "PAG_CARTON9",
+				"resource": "transition_resource3/tran_pag_carton9"
+			},
+			{
+				"name": "PAG_CARTON6",
+				"resource": "transition_resource3/tran_pag_carton6"
+			},
+			{
+				"name": "PAG_CARTON7",
+				"resource": "transition_resource3/tran_pag_carton7"
+			},
+			{
+				"name": "PAG_CARTON10",
+				"resource": "transition_resource3/tran_pag_carton10"
+			},
+			{
+				"name": "PAG_CARTON11",
+				"resource": "transition_resource3/tran_pag_carton11"
+			},
+			{
+				"name": "PAG_CARTON8",
+				"resource": "transition_resource3/tran_pag_carton8"
+			},
+			{
+				"name": "PAG_FLOW1",
+				"resource": "transition_resource3/tran_pag_flow1"
+			},
+			{
+				"name": "PAG_FLOW2",
+				"resource": "transition_resource3/tran_pag_flow2"
+			},
+			{
+				"name": "PAG_MG3",
+				"resource": "transition_resource3/tran_pag_mg3"
+			},
+			{
+				"name": "PAG_MG1",
+				"resource": "transition_resource3/tran_pag_mg1"
+			},
+			{
+				"name": "PAG_MG2",
+				"resource": "transition_resource3/tran_pag_mg2"
+			},
+			{
+				"name": "PAG_MG6",
+				"resource": "transition_resource3/tran_pag_mg6"
+			},
+			{
+				"name": "PAG_MG5",
+				"resource": "transition_resource3/tran_pag_mg5"
+			},
+			{
+				"name": "PAG_MG4",
+				"resource": "transition_resource3/tran_pag_mg4"
+			},
+			{
+				"name": "PAG_GRAPH3",
+				"resource": "transition_resource3/tran_pag_graph3"
+			},
+			{
+				"name": "PAG_GRAPH1",
+				"resource": "transition_resource3/tran_pag_graph1"
+			},
+			{
+				"name": "PAG_GRAPH2",
+				"resource": "transition_resource3/tran_pag_graph2"
+			},
+			{
+				"name": "PAG_GRAPH5",
+				"resource": "transition_resource3/tran_pag_graph5"
+			},
+			{
+				"name": "PAG_GRAPH4",
+				"resource": "transition_resource3/tran_pag_graph4"
+			}
+		],
+		"Particle": [
+			{
+				"name": "PAG_LINE1",
+				"resource": "transition_resource3/tran_pag_line1"
+			},
+			{
+				"name": "PAG_LINE2",
+				"resource": "transition_resource3/tran_pag_line2"
+			},
+			{
+				"name": "PAG_PARTICLE2",
+				"resource": "transition_resource3/tran_pag_particle2"
+			},
+			{
+				"name": "PAG_COLOR_HEART",
+				"resource": "transition_resource3/tran_pag_heart"
+			},
+			{
+				"name": "PAG_BOOM3",
+				"resource": "transition_resource3/tran_pag_boom3"
+			},
+			{
+				"name": "PAG_BOOM2",
+				"resource": "transition_resource3/tran_pag_boom2"
+			},
+			{
+				"name": "PAG_BOOM1",
+				"resource": "transition_resource3/tran_pag_boom1"
+			},
+			{
+				"name": "PAG_BOOM5",
+				"resource": "transition_resource3/tran_pag_boom5"
+			},
+			{
+				"name": "PAG_BOOM4",
+				"resource": "transition_resource3/tran_pag_boom4"
+			},
+			{
+				"name": "PAG_PARTICLE1",
+				"resource": "transition_resource3/tran_pag_particle1"
+			},
+			{
+				"name": "PAG_HALO1",
+				"resource": "transition_resource3/tran_pag_halo1"
+			},
+			{
+				"name": "PAG_HALO6",
+				"resource": "transition_resource3/tran_pag_halo6"
+			},
+			{
+				"name": "PAG_HALO3",
+				"resource": "transition_resource3/tran_pag_halo3"
+			},
+			{
+				"name": "PAG_HALO7",
+				"resource": "transition_resource3/tran_pag_halo7"
+			},
+			{
+				"name": "PAG_HALO2",
+				"resource": "transition_resource3/tran_pag_halo2"
+			},
+			{
+				"name": "PAG_HALO4",
+				"resource": "transition_resource3/tran_pag_halo4"
+			},
+			{
+				"name": "PAG_HALO9",
+				"resource": "transition_resource3/tran_pag_halo9"
+			},
+			{
+				"name": "PAG_HALO8",
+				"resource": "transition_resource3/tran_pag_halo8"
+			},
+			{
+				"name": "PAG_HALO5",
+				"resource": "transition_resource3/tran_pag_halo5"
+			}
+		],
+		"Glitch": [
+			{
+				"name": "PAG_INTEREST_GLITCH12",
+				"resource": "transition_resource3/glitch12"
+			},
+			{
+				"name": "PAG_INTEREST_GLITCH13",
+				"resource": "transition_resource3/glitch13"
+			},
+			{
+				"name": "PAG_INTEREST_GLITCH9",
+				"resource": "transition_resource3/glitch9"
+			},
+			{
+				"name": "PAG_INTEREST_GLITCH8",
+				"resource": "transition_resource3/glitch8"
+			},
+			{
+				"name": "PAG_INTEREST_GLITCH14",
+				"resource": "transition_resource3/glitch14"
+			},
+			{
+				"name": "PAG_INTEREST_GLITCH11",
+				"resource": "transition_resource3/glitch11"
+			},
+			{
+				"name": "PAG_INTEREST_GLITCH16",
+				"resource": "transition_resource3/glitch16"
+			},
+			{
+				"name": "PAG_INTEREST_GLITCH15",
+				"resource": "transition_resource3/glitch15"
+			},
+			{
+				"name": "PAG_INTEREST_GLITCH10",
+				"resource": "transition_resource3/glitch10"
+			},
+			{
+				"name": "PAG_INTEREST_GLITCH5",
+				"resource": "transition_resource3/tran_pag_glitch5"
+			},
+			{
+				"name": "PAG_INTEREST_GLITCH1",
+				"resource": "transition_resource3/tran_pag_glitch1"
+			},
+			{
+				"name": "PAG_INTEREST_GLITCH4",
+				"resource": "transition_resource3/tran_pag_glitch4"
+			},
+			{
+				"name": "PAG_INTEREST_GLITCH2",
+				"resource": "transition_resource3/tran_pag_glitch2"
+			},
+			{
+				"name": "PAG_INTEREST_GLITCH7",
+				"resource": "transition_resource3/tran_pag_glitch7"
+			},
+			{
+				"name": "PAG_INTEREST_GLITCH6",
+				"resource": "transition_resource3/tran_pag_glitch6"
+			},
+			{
+				"name": "PAG_INTEREST_GLITCH3",
+				"resource": "transition_resource3/tran_pag_glitch3"
+			}
+		]
+	}
+}
