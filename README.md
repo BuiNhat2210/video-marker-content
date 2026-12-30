@@ -1,6 +1,5 @@
 # ijoysoft Video Maker — Remote data dump
 
-Tải từ CDN của app mẫu `video.maker.photo.music.slideshow` (`com.ijoysoft.videoeditor`).
 Ngày tải: 2026-12-29. Tổng: **7.276 file tài nguyên (~1.8 GB)** + 22 file config.
 
 ## Cấu trúc thư mục
